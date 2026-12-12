@@ -10,9 +10,9 @@ Daspit fired four torpedoes and then two more. Two of them exploded, and the tan
 
 He brought the submarine in close, about a thousand yards from the tanker's side, which is about nine football pitches. He fired one torpedo. He watched it through the periscope, the tube with mirrors that lets a submarine see above the water. It hit the ship. Nothing happened.
 
-He fired another. It hit. Nothing happened. He fired again and again, one at a time, for two hours, and wrote each one down. Most of the lines in his report are the same four words: "Hit. No apparent effect."
+He fired another. It hit. Nothing happened. He fired again and again, one at a time, for two hours, and wrote each one down. Line after line in his report says the same thing: "Hit. No apparent effect." Or just: "Hit. No effect."
 
-Then a Japanese warship came racing towards him. Daspit fired two more torpedoes, heard them both hit without exploding, and dived deep to hide. He had fired fifteen. Thirteen had hit. Only the first few had exploded.
+Then a Japanese warship came racing towards him. Daspit fired two more torpedoes. Both hit, and neither exploded. Then he dived deep to hide. He had fired fifteen. Thirteen had hit. Only two had worked.
 
 He had one torpedo left, and he did not fire it. He wrote: "Had already decided to retain one torpedo for examination by base." He carried it more than three thousand miles home so that somebody could find out what was wrong with it.
 
@@ -30,7 +30,7 @@ From the first month of the war, the captains said the torpedo did not work. The
 
 ## Tests that could not fail
 
-The Mark 14 was very expensive. One torpedo cost about ten thousand dollars, which was more than the price of a house. So the people at Newport tested it in ways that would not break it or lose it.
+The Mark 14 was very expensive. One torpedo cost about ten thousand dollars, which was as much as a house. So the people at Newport tested it in ways that would not break it or lose it.
 
 In a practice shot, the explosive at the front was taken off and a practice head was put on instead. At the end of the run the torpedo floated up to be collected and used again. And it was aimed to pass *under* the target ship, not to hit it, because hitting a ship would damage the torpedo.
 
@@ -72,7 +72,7 @@ But when the torpedoes were set to run at the right depth, a second fault appear
 
 From a periscope, an early explosion looks like a hit. There is a great splash of water. So captains thought they had sunk ships that sailed away.
 
-In the spring of 1943, two submarines got close to Japanese aircraft carriers, the most valuable ships of all, and fired sixteen torpedoes between them. Neither carrier sank. After that Lockwood went to his own chief, Admiral Nimitz, and on June 24th 1943 the order went out to switch the magnetic exploder off. From then on the torpedo was meant simply to hit the side of the ship and explode.
+In the spring of 1943, two submarines got close to Japanese aircraft carriers, the most valuable ships of all, and fired sixteen torpedoes between them. None of the carriers sank. After that Lockwood went to his own chief, Admiral Nimitz, and on June 24th 1943 the order went out to switch the magnetic exploder off. From then on the torpedo was meant simply to hit the side of the ship and explode.
 
 ## The third fault
 
