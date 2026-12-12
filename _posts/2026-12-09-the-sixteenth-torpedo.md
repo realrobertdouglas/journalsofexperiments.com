@@ -4,6 +4,12 @@ title:  "The Sixteenth Torpedo"
 subtitle: "The story of the Mark 14 torpedo, 1941 to 1943: the weapon that had passed every test its makers gave it, the fishing net and the cliff where the men who fired it ran their own, and the one torpedo a captain brought home unfired."
 date:   2026-12-09 00:00:00 +0000
 young: young/the-sixteenth-torpedo.md
+audio: https://audio.journalsofexperiments.com/the-sixteenth-torpedo.mp3
+audio_length: 15424694
+audio_duration: "32:07"
+audio_young: https://audio.journalsofexperiments.com/the-sixteenth-torpedo-young.mp3
+audio_young_length: 6884385
+audio_young_duration: "14:20"
 categories: [experiments]
 comments: false
 ---
