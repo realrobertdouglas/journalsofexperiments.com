@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Read marks: the three treatments side by side (mock-up)</title>
+  <script src="mock-head.js"></script>
+  <style>
+    body { margin: 0; padding: 20px 24px 60px; background: #ece8dc; color: #3d3a32; font: 14px/1.5 ui-monospace, Menlo, Consolas, monospace; }
+    h1 { margin: 0 0 4px; font-size: 16px; }
+    p { margin: 0 0 14px; max-width: 70em; }
+    a { color: #2d7f43; }
+    button { font: inherit; padding: 3px 10px; border: 1px solid #b9b4a8; border-radius: 3px; background: #fbf9f3; cursor: pointer; }
+    h2 { margin: 26px 0 10px; font-size: 14px; }
+    .row { display: flex; flex-wrap: wrap; gap: 18px; }
+    figure { margin: 0; }
+    figcaption { margin-bottom: 6px; font-size: 12px; }
+    iframe { display: block; width: 375px; height: 620px; border: 1px solid #b9b4a8; border-radius: 10px; background: #fff; }
+  </style>
+</head>
+<body>
+  <h1>Read marks: the three treatments side by side, at phone width</h1>
+  <p>Every frame is the mock-up's real page, 375 pixels wide, sharing one set of marks.
+    <button type="button" id="sample">Fill with the sample marks</button>
+    <button type="button" id="none">Clear them (a first visit)</button>
+    &nbsp; <a href="index.html">About this mock-up</a> · <a href="list.html">The list at full width</a></p>
+
+  <h2>A · Margin note</h2>
+  <div class="row">
+    <figure><figcaption>light</figcaption><iframe src="list.html?t=a&amp;theme=light&amp;bare=1#home" title="A, light"></iframe></figure>
+    <figure><figcaption>dark</figcaption><iframe src="list.html?t=a&amp;theme=dark&amp;bare=1#home" title="A, dark"></iframe></figure>
+    <figure><figcaption>dark, showing only what is not yet read</figcaption><iframe src="list.html?t=a&amp;theme=dark&amp;bare=1&amp;f=unread#home" title="A, filtered"></iframe></figure>
+  </div>
+
+  <h2>B · Ticks</h2>
+  <div class="row">
+    <figure><figcaption>light</figcaption><iframe src="list.html?t=b&amp;theme=light&amp;bare=1#home" title="B, light"></iframe></figure>
+    <figure><figcaption>dark</figcaption><iframe src="list.html?t=b&amp;theme=dark&amp;bare=1#home" title="B, dark"></iframe></figure>
+    <figure><figcaption>light, showing only what is not yet read</figcaption><iframe src="list.html?t=b&amp;theme=light&amp;bare=1&amp;f=unread#home" title="B, filtered"></iframe></figure>
+  </div>
+
+  <h2>C · Shelf</h2>
+  <div class="row">
+    <figure><figcaption>light</figcaption><iframe src="list.html?t=c&amp;theme=light&amp;bare=1#home" title="C, light"></iframe></figure>
+    <figure><figcaption>dark</figcaption><iframe src="list.html?t=c&amp;theme=dark&amp;bare=1#home" title="C, dark"></iframe></figure>
+  </div>
+
+  <h2>An entry's page (the same in all three)</h2>
+  <div class="row">
+    <figure><figcaption>read and listened, light</figcaption><iframe src="entry.html?e=three-eggs&amp;theme=light&amp;bare=1" title="Entry, read and listened"></iframe></figure>
+    <figure><figcaption>stopped part way through reading, dark</figcaption><iframe src="entry.html?e=seven-feet&amp;theme=dark&amp;bare=1" title="Entry, started"></iframe></figure>
+    <figure><figcaption>stopped part way through listening, dark</figcaption><iframe src="entry.html?e=ship-twenty-nine&amp;theme=dark&amp;bare=1" title="Entry, listening"></iframe></figure>
+  </div>
+
+  <script src="data/site.js"></script>
+  <script src="marks.js"></script>
+  <script src="mock.js"></script>
+  <script>
+    function reload() { Array.prototype.forEach.call(document.querySelectorAll('iframe'), function (f) { f.contentWindow.location.reload(); }); }
+    document.getElementById('sample').addEventListener('click', function () { MockPage.sample(); reload(); });
+    document.getElementById('none').addEventListener('click', function () {
+      Marks.forgetAll();
+      Object.keys(localStorage).forEach(function (k) { if (k.indexOf('listening-position:') === 0) localStorage.removeItem(k); });
+      reload();
+    });
+  </script>
+</body>
+</html>

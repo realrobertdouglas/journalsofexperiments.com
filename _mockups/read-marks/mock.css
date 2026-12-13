@@ -1,0 +1,26 @@
+/* Mock-up only: the control bar, the stand-in for a text the mock-up does not carry, and the cover pages.
+   Deliberately unlike the site (monospace, dashed) so it is never mistaken for part of the design. */
+.mock-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; padding: 7px 12px; border-bottom: 1px dashed #b9b4a8; background: #f3efe4; color: #5a5548; font: 11px/1.4 ui-monospace, Menlo, Consolas, monospace; }
+.mock-bar__home { font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #5a5548 !important; text-decoration: underline !important; }
+.mock-bar__group { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 3px; }
+.mock-bar button { font: inherit; padding: 2px 7px; border: 1px solid #c9c3b4; border-radius: 3px; background: #fbf9f3; color: inherit; cursor: pointer; }
+.mock-bar button:hover { border-color: #5a5548; }
+.mock-bar button[aria-pressed="true"] { border-color: #5a5548; background: #5a5548; color: #fbf9f3; }
+html[data-theme="dark"] .mock-bar { border-color: #4a4f55; background: #24282c; color: #a9adb2; }
+html[data-theme="dark"] .mock-bar__home { color: #a9adb2 !important; }
+html[data-theme="dark"] .mock-bar button { border-color: #454a50; background: #1b1e21; }
+html[data-theme="dark"] .mock-bar button:hover { border-color: #a9adb2; }
+html[data-theme="dark"] .mock-bar button[aria-pressed="true"] { border-color: #a9adb2; background: #a9adb2; color: #1b1e21; }
+.mock-stub { padding: 12px 14px; border: 1px dashed #c9c3b4; font: 13px/1.6 ui-monospace, Menlo, Consolas, monospace; }
+html[data-theme="dark"] .mock-stub { border-color: #454a50; }
+
+/* The more-in strip's styles sit inline in _layouts/post.html; repeated here for the mock-up's entry page */
+.more-in{padding:12px 10px 14px;border-bottom:1px solid #f0f0f0}
+.more-in__label{font-size:14px;color:#888;margin-bottom:4px}
+.more-in ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;align-items:baseline;row-gap:2px}
+.more-in li{font-size:15px}
+.more-in li+li::before{content:"•";color:#aaa;margin:0 10px}
+.PageNavigation{padding-top:4px}
+html[data-theme="dark"] .more-in{border-color:#2e3236}
+html[data-theme="dark"] .more-in__label{color:#7d7d7d}
+html[data-theme="dark"] .more-in li+li::before{color:#5a5f64}

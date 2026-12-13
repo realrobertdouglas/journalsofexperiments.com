@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Read marks: a mock-up for the Journal of Experiments</title>
+  <script src="mock-head.js"></script>
+  <link href="https://fonts.googleapis.com/css?family=Roboto+Condensed:400,300italic,300,400italic,700&amp;subset=latin,latin-ext" rel="stylesheet" type="text/css">
+  <link rel="stylesheet" href="../../static/css/fonts.css">
+  <style>
+    html { background: #fafaf8; }
+    body { margin: 0 auto; padding: 30px 22px 80px; max-width: 46em; font: 300 17px/1.6 "Roboto Condensed", Arial, sans-serif; color: #555; }
+    h1 { margin: 0 0 4px; font-size: 27px; font-weight: 400; color: #444; }
+    h2 { margin: 34px 0 8px; font-size: 21px; font-weight: 400; color: #444; }
+    p, ul, ol, table { margin: 0 0 12px; }
+    li { margin-bottom: 5px; }
+    a { color: #2d7f43; }
+    code { font: 13px ui-monospace, Menlo, Consolas, monospace; background: #f0eee6; padding: 1px 4px; border-radius: 3px; }
+    pre { font: 13px/1.5 ui-monospace, Menlo, Consolas, monospace; background: #f0eee6; padding: 10px 12px; border-radius: 4px; overflow-x: auto; }
+    .lede { font-size: 19px; color: #777; }
+    .open { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 6px; }
+    .open a { padding: 6px 14px; border: 1px solid #2d7f43; border-radius: 999px; text-decoration: none; font-weight: 400; }
+    table { border-collapse: collapse; width: 100%; font-size: 15px; line-height: 1.45; }
+    th, td { text-align: left; vertical-align: top; padding: 7px 10px 7px 0; border-top: 1px solid #e6e3da; }
+    th { font-weight: 400; color: #444; }
+    td:first-child { width: 30%; color: #444; font-weight: 400; }
+    .quiet { color: #8c8c8c; font-size: 15px; }
+    html[data-theme="dark"] { background: #16181a; color-scheme: dark; }
+    html[data-theme="dark"] body { color: #b8b8b8; }
+    html[data-theme="dark"] h1, html[data-theme="dark"] h2, html[data-theme="dark"] th, html[data-theme="dark"] td:first-child { color: #e0e0e0; }
+    html[data-theme="dark"] a { color: #5cc474; }
+    html[data-theme="dark"] .open a { border-color: #5cc474; }
+    html[data-theme="dark"] code, html[data-theme="dark"] pre { background: #26292d; }
+    html[data-theme="dark"] th, html[data-theme="dark"] td { border-color: #2e3236; }
+    html[data-theme="dark"] .lede, html[data-theme="dark"] .quiet { color: #7d7d7d; }
+  </style>
+</head>
+<body>
+  <h1>Read marks</h1>
+  <p class="lede">A mock-up of how a reader of the Journal of Experiments could see what they have already read or listened to. Nothing here is on the live site.</p>
+
+  <div class="open">
+    <a href="list.html?t=a">A · Margin note</a>
+    <a href="list.html?t=b">B · Ticks</a>
+    <a href="list.html?t=c">C · Shelf</a>
+    <a href="sheet.html">All three at phone width, light and dark</a>
+  </div>
+  <p class="quiet">The pages are the site's own stylesheets and its own player and toggle scripts, untouched, with three new scripts and one stylesheet beside them. The marks are real: they are kept in this browser's storage, as they would be live. The strip across the top of each page is the mock-up's own and switches treatment, sample marks, light and dark, the date wording, and the clock.</p>
+
+  <h2>Things to try</h2>
+  <ol>
+    <li>Open a list. With no marks it is the front page exactly as it is today. Press <strong>Sample</strong> in the strip: eleven entries now carry every state.</li>
+    <li>Open <a href="entry.html?e=ship-twenty-nine">Ship Twenty-Nine</a>. The site's own player says "Resume · 16:29 left". Press play, pause, go back to the list: the minutes left have changed. Drag the bar to the last few seconds and play: it becomes "listened today".</li>
+    <li>Open <a href="entry.html?e=the-sixteenth-torpedo">The Sixteenth Torpedo</a>, scroll to Sources and stay five seconds (the real rule is five minutes for this entry; the strip switches between them). The foot of the text says "Marked as read". Press "Mark as unread" to take it back.</li>
+    <li>Open <a href="entry.html?e=seven-feet">Seven Feet</a>: "You stopped at 'The second heating' 2 days ago · Carry on from there".</li>
+    <li>In the strip, press <strong>14 months on</strong>, then switch the date wording, to see how the labels age.</li>
+    <li>In B, press "Tick off several": the way to mark a run of entries heard in a podcast app.</li>
+  </ol>
+  <p class="quiet">Three entries carry their full text (The Sixteenth Torpedo, Ship Twenty-Nine, Seven Feet); the other eighty have their real narration and the by-hand press. The narration plays from the live audio bucket, so it needs the network.</p>
+
+  <h2>The three treatments</h2>
+  <table>
+    <tr><td>A · Margin note</td><td>A quiet note after the title, on the same line: "read on 30 November", "listened 3 days ago", "16 min left to hear". One sentence above the list counts and filters: "You have read 9 of 83. · Show the other 74". The closest to what was first proposed, and the only one that says when.</td></tr>
+    <tr><td>B · Ticks</td><td>No words. A tick takes the place of the row's number, the title goes from link green to grey, a half-filled ring marks one that is started. Pills filter: All, Not yet read, Started. The date is on the entry's own page. The quietest; it cannot say "x days ago" on the list.</td></tr>
+    <tr><td>C · Shelf</td><td>The list regrouped the way a podcast app does it: Carry on (with a bar and the minutes left), Not yet read, Read (latest first). No filter is needed because the grouping is the filter. The most useful for a regular reader and the furthest from the plain list: entries move, and the order by date is lost.</td></tr>
+  </table>
+  <p>The entry's page is the same in all three: one line under the header once there is something to say ("You read this on 9 December and listened to it 3 days ago."), and at the foot of the text the by-hand press. The list was first proposed with a line under each title. The front page is eighty-three titles at one line each, so a second line would double its length; the note sits after the title instead.</p>
+
+  <h2>What was changed after looking at it</h2>
+  <ul>
+    <li>"Started · as far as 'The second heating'" wrapped on a phone and read badly aloud. Started entries now say what a podcast app says: "16 min left to hear", "about 14 min left to read". The heading is kept for the entry's own page, where there is room.</li>
+    <li>"You have finished 9 of 83" became "You have read 9 of 83". "Read" is the plain word for both ways of finishing; the press says "Mark as read" too.</li>
+    <li>"x days ago" is right for a week and wrong after it: "7 weeks ago" makes the reader do arithmetic and "2 months ago" is vague. The default is now today, yesterday, 2 to 6 days ago, then the date ("on 30 November"), then the month once it is most of a year old ("in October 2026"). The strip still shows the other wording.</li>
+    <li>A first-time visitor sees nothing new on the list in any treatment, and on an entry only the press at the foot. The counting sentence, the pills and the shelves appear with the first mark.</li>
+    <li>On a phone the shelf's bar and its words now take a line of their own under the title.</li>
+  </ul>
+
+  <h2>The site as it is</h2>
+  <ul>
+    <li><strong>The lists.</strong> The front page is <code>&lt;ol class="posts"&gt;</code> of bare title links; the category page is the same with a date. Neither row names its entry, so a build adds <code>data-entry="{{ post.slug }}"</code> to each.</li>
+    <li><strong>The entry.</strong> All 83 entries have the headings <code>#what-it-taught</code> and <code>#sources</code>; all 83 younger versions have <code>#what-it-teaches</code> and no Sources. The 176 companion pieces use the same player and toggle but have no fixed headings.</li>
+    <li><strong>The player</strong> is a custom card over a hidden <code>&lt;audio&gt;</code>. It already keeps where the reader stopped, per file, under <code>listening-position:&lt;file&gt;</code>, and forgets it within three seconds of the end. The marks script listens to the same element's <code>timeupdate</code>, <code>pause</code> and <code>ended</code>; the player's script is not changed.</li>
+    <li><strong>The toggle</strong> keeps <code>reading = young</code> for the whole browser, puts <code>#young</code> in the address, and announces each switch as <code>reader:change</code>, which is all the marks script needs to know which text is showing.</li>
+    <li><strong>Storage in use today:</strong> <code>theme</code>, <code>reading</code>, <code>listening-speed</code>, <code>listening-position:*</code>, and two values for the visit in the feedback row. No cookies, no analytics, no third-party script. The only requests off the site are the Google Fonts stylesheet, the audio, and the feedback worker when a reader answers.</li>
+    <li><strong>Hosting.</strong> GitHub Pages serves the pages directly; Cloudflare holds the DNS but does not sit in front. There is no server of the site's own behind a page.</li>
+  </ul>
+
+  <h2>The proposed rules, tested</h2>
+  <table>
+    <tr><th>Rule as proposed</th><th>What the site says</th></tr>
+    <tr><td>Read: reaches "What it taught" after a believable time</td><td>Holds, moved one heading on. Reaching the heading means the lesson is still unread, and the lesson is the point. The mock-up marks when the <em>end</em> of the lesson is in the window (the Sources heading; in the younger text, the end of the text) and the reader has spent a quarter of the time the text takes at 250 words a minute: about 5 minutes for The Sixteenth Torpedo, 2 minutes 20 for its younger version. Time counts only while the tab shows, the narration is not playing, and the reader has moved in the last three minutes; two sittings add up.</td></tr>
+    <tr><td>Listened: past about 90% of the audio</td><td>Does not hold. "What it taught" is the last 5 to 23 per cent of an entry's narrated words (12 per cent in the middle entry), so 90% falls before the lesson or inside it. The narration ends with a sign-off ("That was …, from Journal of Experiments …") of about ten seconds. The mock-up marks when the file plays into its last fifteen seconds. Dragging to the end and pressing play counts, as it does in a podcast app.</td></tr>
+    <tr><td>Started, with the position kept</td><td>Holds for listening with no new work: the player keeps the position, and the mark keeps a copy for the list ("16 min left to hear"). Added for reading: the furthest heading passed, so the page can offer "Carry on from there".</td></tr>
+    <tr><td>A by-hand press</td><td>Holds. It sits at the foot of the text. B adds "Tick off several" on the list, for a run of entries heard elsewhere.</td></tr>
+    <tr><td>One state per entry, either text, either way</td><td>Holds. The mark records which text; the entry's page says "the younger version" and the list does not. Reading it again, or the other text, does not undo "read". A browser shared by a parent and a child is one reader to the site.</td></tr>
+    <tr><td>Private window</td><td>Marks work until the window is closed, then they are gone. Nothing warns the reader, because a page cannot tell.</td></tr>
+    <tr><td>Cleared storage</td><td>Everything is gone and there is no way back. This is the limit of keeping it in the browser.</td></tr>
+    <tr><td>Two devices</td><td>Two separate sets of marks. The record is shaped so that two copies merge cleanly later (each field carries its time; the later wins).</td></tr>
+  </table>
+
+  <h2>Safari forgets</h2>
+  <p>This is the finding that most changes the plan. WebKit's tracking-prevention page says that Safari deletes everything a site's scripts have stored, this kind of storage included, "after 7 days of no user interaction with the website", counted in days on which Safari is used. A click or a tap counts; scrolling does not. A site added to the home screen is exempt. The rule is not limited to sites Safari thinks are trackers.</p>
+  <p>So on an iPhone a reader who comes back within the week keeps their marks, and one who comes back after a month has probably lost them, along with the player's resume position and the light or dark choice, which are kept the same way today. Chrome, Firefox and Edge keep them until the reader clears them. This should be tried on a real iPhone over eight days before it is relied on either way.</p>
+
+  <h2>What cannot be known</h2>
+  <ul>
+    <li><strong>Listening in a podcast app.</strong> The feed hands the app the audio file's address and the site never hears of it again. The answers are the by-hand press, "Tick off several", or nothing.</li>
+    <li><strong>Whether anyone read it.</strong> The rules measure a window and a clock. They are for the reader's own memory, not a record of attention.</li>
+    <li><strong>Who the reader is.</strong> Nothing here identifies anyone, to the site or to its owner.</li>
+  </ul>
+
+  <h2>Across devices: a sync code, sketched and not built</h2>
+  <p>The reader presses "Keep these on my other devices". The browser makes a random code (sixteen characters, 80 bits) and shows it with a private link, <code>journalofexperiments.com/about/#marks=K7QF-M2XD-9RTB-4HNC</code>. Opening the link or typing the code on another device joins it. No email, no name.</p>
+  <ul>
+    <li><strong>Where:</strong> a second Cloudflare Worker beside the feedback one, with one KV namespace. Three requests, the code in an <code>Authorization</code> header, allowed only from the site's origins:
+<pre>GET    /marks   → 200 { v: 1, e: { "&lt;slug&gt;": { read, heard, reading, listening, cleared } } }  or 404
+PUT    /marks   ← the browser's copy;  → the merged copy (per field, the later time wins)
+DELETE /marks   → forgets the code and everything under it</pre></li>
+    <li><strong>What is stored:</strong> the same record the browser keeps, under a hash of the code: entry slugs, times, which text, where the reader stopped. About 150 bytes an entry. No address, no device, no IP. A code unused for two years expires.</li>
+    <li><strong>When it talks:</strong> one read when a page opens, one write when a mark changes or the page is left. A browser without a code never calls it.</li>
+    <li><strong>Cost:</strong> the free plan allows 100,000 requests and 100,000 KV reads a day and 1,000 KV writes a day, which is several hundred syncing visits a day. Past that it is the 5 dollars a month paid plan (a million writes a month).</li>
+    <li><strong>Safari:</strong> the code itself is kept in the same storage Safari clears, so the private link, bookmarked, is what brings a Safari reader's marks back. That makes the sync step matter sooner than it first looked.</li>
+    <li><strong>The privacy line it needs:</strong> "The journal keeps what you have read in this browser and nowhere else. If you make a sync code, that list and its dates are also kept on the journal's server under the code, with no name or address. Anyone with the code can see and change the list. 'Forget this code' deletes it."</li>
+  </ul>
+
+  <h2>Questions that are yours</h2>
+  <ol>
+    <li><strong>Who is to know?</strong> Everything here assumes "identifies users" means a reader seeing their own history. If it means you seeing who reads and what, that is analytics: a different build, with a different privacy line, and it should not ride on this one unannounced.</li>
+    <li><strong>Which treatment</strong>, A, B or C, or a mix (A's notes with B's "Tick off several", say).</li>
+    <li><strong>The words.</strong> "Listened" or "heard"; "3 weeks ago" or "on 21 November".</li>
+    <li><strong>Marking without being asked.</strong> The mock-up marks as the reader reads. The other course is by hand only. Either way the About page should carry a line saying what is kept, a switch to stop it and "Forget everything".</li>
+    <li><strong>Companion pieces.</strong> Marks on the 176 "Go deeper" pieces and in each entry's list of them, now or later.</li>
+    <li><strong>The sister sites.</strong> Captain's Notes and douglas.lol share the theme; whether they share this.</li>
+  </ol>
+
+  <h2>If you say go</h2>
+  <ol>
+    <li>Move <code>marks.js</code>, <code>marks-list.js</code> and <code>marks-entry.js</code> to <code>static/js/</code> with only the chosen treatment left in, and the styles into <code>main.css</code>.</li>
+    <li>Three small layout edits: name each row on <code>index.html</code> and the category page; give <code>post.html</code> the entry's slug, its two word counts and the two empty lines the script fills; load the scripts. The player and the toggle are not touched.</li>
+    <li>A section on the About page: what is kept, how many entries, a switch, "Forget everything".</li>
+    <li>Measure the sign-off on a few narrations to settle the fifteen seconds; try it on an iPhone for eight days, in a private window, and in two tabs at once.</li>
+    <li>A pull request for you to read and merge.</li>
+    <li>Later, and only if wanted: the Worker and the sync code.</li>
+  </ol>
+
+  <p class="quiet">Files: <code>marks.js</code>, <code>marks-list.js</code>, <code>marks-entry.js</code> and <code>marks.css</code> are the part that would ship. <code>mock*.js</code>, <code>mock.css</code>, <code>list.html</code>, <code>entry.html</code>, <code>sheet.html</code> and <code>data/site.js</code> stand in for Jekyll; <code>build.py</code> rewrites the data from <code>_posts</code> and the live site. The folder's name begins with an underscore, so Jekyll never publishes it.</p>
+</body>
+</html>

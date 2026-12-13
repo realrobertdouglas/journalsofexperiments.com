@@ -5,9 +5,15 @@ layout: default
 <div id="home">
   <h2 class="section-title">Experiments</h2>
 
+  {% comment %}Marks: what this reader has read or listened to, kept in their browser (static/js/marks.js). Each row names
+  its entry; marks-list.js adds a quiet note after a marked title and fills the line above the list, which counts
+  and filters. A reader with no marks sees the list as it is here.{% endcomment %}
+  <p class="marks-count" id="js-marks-count" hidden></p>
   <ol class="posts">
     {% for post in site.posts %}
-      <li><a href="{{ post.url }}">{{ post.title }}</a></li>
+      <li data-entry="{{ post.slug }}"><a href="{{ post.url }}">{{ post.title }}</a></li>
     {% endfor %}
   </ol>
 </div><!-- end #home -->
+<script src="/static/js/marks.js" defer></script>
+<script src="/static/js/marks-list.js" defer></script>
