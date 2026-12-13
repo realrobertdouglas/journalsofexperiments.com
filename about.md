@@ -19,3 +19,11 @@ My own lessons from the field and from expeditions are kept separately, in [Capt
   </div>
 </fieldset>
 <script src="/static/js/theme-toggle.js"></script>
+
+<fieldset class="marks-about" id="js-marks-about" hidden>
+  <legend>What you have read</legend>
+  <p>The journal notes which entries you have read or listened to, so that the list of entries can say so. The notes are kept in this browser and nowhere else: nothing is sent to the journal or to anyone. Clearing your browser's data clears them, and Safari may clear them itself if you stay away for more than a week.</p>
+  <p class="marks-about__state" id="js-marks-about-state" aria-live="polite"></p>
+</fieldset>
+<script src="/static/js/marks.js"></script>
+<script src="/static/js/marks-about.js"></script>

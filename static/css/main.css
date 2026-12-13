@@ -653,3 +653,30 @@ html[data-theme="dark"] .improve__cancel, html[data-theme="dark"] .improve__revi
 html[data-theme="dark"] .improve-pop { background: #1e2124; border-color: #34383c; color: #d6d6d6; }
 html[data-theme="dark"] .improve-pop__quote { color: #9a9a9a; }
 html[data-theme="dark"] mark.improve-mark { background: #1f2d24; box-shadow: 0 0 0 2px #1f2d24; }
+
+/* Marks: what a reader has read or listened to, kept in their browser and nowhere else (static/js/marks.js).
+   marks-list.js: a note after a marked title on index.html and the category page, and the line above the list that
+   counts and filters. marks-entry.js: a line under an entry's header and the press at the foot of its text.
+   marks-about.js: the About page's section. Small grey type in the sizes of the site's other quiet lines
+   (.reader-toggle); the only colour is the link green on a press. */
+.marks-press { font: inherit; padding: 0; border: 0; background: none; color: #2d7f43; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+.marks-press:hover, .marks-press:focus { color: #2f8f4a; }
+.marks-sep { margin: 0 6px; }
+.marks-then { white-space: nowrap; }
+.marks-note { margin-left: 10px; font-size: 13px; line-height: 1; color: #8c8c8c; }
+.marks-count { margin: 0 0 8px; font-size: 13px; color: #777; }
+.posts.is-ticking li { list-style: none; }   /* "Tick off several": a checkbox where the row's number or bullet was */
+.posts .marks-check { width: 14px; height: 14px; margin: 0 .55em 0 -1.75em; vertical-align: -2px; accent-color: #2d7f43; }
+.marks-line { display: flex; flex-wrap: wrap; align-items: baseline; margin: 0 0 10px; font-size: 13px; color: #777; }
+.marks-foot { display: flex; flex-wrap: wrap; align-items: baseline; margin: 28px 0 0; font-size: 14px; color: #777; }
+.marks-foot__hint { margin-left: 8px; }
+.marks-count[hidden], .marks-line[hidden], .marks-foot[hidden], .marks-about[hidden] { display: none; }
+.marks-about { margin: 26px 0 10px; padding: 0; border: 0; }
+.marks-about legend { margin-bottom: 8px; border: 0; font-size: 13px; color: #999; }
+.marks-about p { max-width: 34em; margin: 0 0 8px; font-size: 15px; }
+.marks-about .marks-about__state { font-size: 14px; color: #777; }
+html[data-theme="dark"] .marks-press { color: #5cc474; }
+html[data-theme="dark"] .marks-press:hover, html[data-theme="dark"] .marks-press:focus { color: #8fd9a0; }
+html[data-theme="dark"] .marks-note, html[data-theme="dark"] .marks-count, html[data-theme="dark"] .marks-line,
+html[data-theme="dark"] .marks-foot, html[data-theme="dark"] .marks-about .marks-about__state { color: #7d7d7d; }
+html[data-theme="dark"] .posts .marks-check { accent-color: #5cc474; }

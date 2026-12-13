@@ -8,6 +8,9 @@ layout: default
   {% endif %}
   {% include audio-player.html %}
   {% include reader-toggle.html %}
+  {% comment %}Marks (static/js/marks-entry.js): this line says "You read this on 9 December." once the reader has, or offers to
+  carry on from the heading they reached; empty and hidden otherwise.{% endcomment %}
+  <p class="marks-line" id="js-marks-line" hidden></p>
 </header>
 
 <span class="time">{{ page.date | date: '%B %Y' }}</span>
@@ -17,15 +20,21 @@ layout: default
   </span>
 {% endif %}
 
-<div class="content">
+{% comment %}Marks: what this reader has read or listened to, kept in their browser (static/js/marks.js, marks-entry.js).
+The entry is named here; each text carries its length up to Sources as data-words, which sets how long a reader must
+have spent with it before reaching the end of the lesson counts as having read it.{% endcomment %}
+{% assign marks_words = content | split: '<h2 id="sources">' | first | strip_html | number_of_words %}
+<div class="content" id="js-marks-entry" data-entry="{{ page.slug }}">
   {% if page.young %}
   {% comment %}Two texts, swapped by the reader toggle (_includes/reader-toggle.html): the full one shows by default, the one for younger readers comes from the `young:` include.{% endcomment %}
-  <div class="post" id="reader-full">{{ content }}</div>
+  <div class="post" id="reader-full" data-words="{{ marks_words }}">{{ content }}</div>
   {% capture young %}{% include {{ page.young }} %}{% endcapture %}
-  <div class="post post--young" id="reader-young" hidden>{{ young | markdownify }}</div>
+  <div class="post post--young" id="reader-young" data-words="{{ young | number_of_words }}" hidden>{{ young | markdownify }}</div>
   {% else %}
-  <div class="post">{{ content }}</div>
+  <div class="post" data-words="{{ marks_words }}">{{ content }}</div>
   {% endif %}
+  {% comment %}Marks: "Mark as read" by hand (for an entry heard in a podcast app), or what the page marked and "Mark as unread".{% endcomment %}
+  <p class="marks-foot" id="js-marks-foot" hidden></p>
   {% comment %}Companions: _deeper/<this entry's slug>/*.md, in their `order`, each with its subtitle (layout: deeper.html; styles: main.css .go-deeper){% endcomment %}
   {% assign deeper = site.deeper | where: "parent", page.slug | sort: "order" %}
   {% if deeper.size > 0 %}
@@ -41,6 +50,8 @@ layout: default
   {% endif %}
   {% include improve-entry.html %}
 </div>
+<script src="/static/js/marks.js" defer></script>
+<script src="/static/js/marks-entry.js" defer></script>
 
 {% comment %}More in this post's first category: up to three titles, newest first.{% endcomment %}
 {% assign more_cat = page.categories | first %}
