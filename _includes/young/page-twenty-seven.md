@@ -10,7 +10,7 @@ Pollard told him. In 1932 people had come to his part of the country offering fr
 
 They gave him a certificate too. It thanked him for "25 years of active participation in the Tuskegee medical research study."
 
-Nobody had told him what the study was. He thought the doctors were trying to make him better. He found out the truth forty years after it began, when a reporter walked up to him while he was unloading cows.
+Nobody had told him what the study was. He thought the doctors were trying to make him better. He found out forty years after it began. A woman walked up to him while he was unloading cows and asked if he had been in it, and that evening he read about it in the newspaper.
 
 <figure>
   <img src="/static/img/page-twenty-seven/certificate-1958.jpg" alt="A certificate headed U.S. Public Health Service, with a large 25 in a circle, a blank where the name should be, and the signature of the Surgeon General">
@@ -33,11 +33,11 @@ The United States Public Health Service is the government's health service. Its 
 
 He had just been part of a project in Macon County, Alabama, a poor farming county where most of the people were Black. Doctors had tested about 3,700 people there for syphilis and found it in about 1,500 of them. Nearly all of those were given treatment. The project showed that it could be done. But this was the Depression, a time when there was very little money anywhere, and nobody paid to carry on.
 
-Clark thought that the county could be useful in another way. Here were hundreds of men who had syphilis and had never been treated. What if doctors just watched, to see what the disease did?
+Clark thought that the county could be useful in another way. He believed that there were still hundreds of men there who had syphilis and had never been treated. What if doctors just watched, to see what the disease did?
 
 He wrote to another doctor: "You will observe that our plan has nothing to do with treatment."
 
-Many doctors at that time believed that syphilis was almost a different disease in Black people and in white people. That was one of the reasons they gave for the study. The head of the whole Service wrote that it might even show that hidden syphilis did not need to be treated at all.
+Many doctors at that time believed that syphilis was almost a different disease in Black people and in white people. That was one of the reasons doctors gave for the study. The head of the whole Service wrote that it might even show that hidden syphilis did not need to be treated at all.
 
 It was meant to last six months.
 
@@ -50,8 +50,8 @@ The men were not told what the study was for. They were told that they had "bad 
 Then came the needle in the back. It is called a spinal puncture. It takes out a little of the fluid around the nerves so that doctors can test it. It does not treat anything, and it hurts. The letter that asked the men to come did not say so. It said it was a "very special" examination, and it ended in capital letters: "REMEMBER THIS IS YOUR LAST CHANCE FOR SPECIAL FREE TREATMENT. BE SURE TO MEET THE NURSE."
 
 <figure>
-  <img src="/static/img/page-twenty-seven/last-chance-letter.jpg" alt="A typed letter on the letterhead of the Macon County Health Department, ending in capitals: Remember this is your last chance for special free treatment. Be sure to meet the nurse">
-  <figcaption>The letter sent to the men in the spring of 1933. National Archives, by way of Wikimedia Commons. Public domain.</figcaption>
+  <img src="/static/img/page-twenty-seven/nurse-rivers.jpg" alt="Four men in hats and work clothes stand in the shade beside a wooden building, talking with a woman in a dark dress who holds a paper">
+  <figcaption>Nurse Eunice Rivers with some of the men, about 1953. National Archives at Atlanta. Public domain.</figcaption>
 </figure>
 
 After that the study should have been over. But Vonderlehr thought that much more could be learned if they kept watching. And another of the doctors wrote: "As I see it, we have no further interest in these patients until they die."
@@ -68,9 +68,9 @@ The first paper was read out loud on May 15th 1936 at a big meeting of doctors i
 
 Then two things happened.
 
-The first was the Second World War. The army tested young men's blood, and some of the men in the study got letters telling them to start treatment at once. The Service sent the army's local office a list of 256 names and asked for those men to be left alone. The office agreed.
+The first was the Second World War. The army tested men's blood, and some of the men in the study got letters telling them to start treatment at once. The Service sent the local office that chose men for the army a list of 256 names and asked for those men to be left alone. The office agreed.
 
-The second was penicillin. In December 1943 the Service's own magazine printed the first report of syphilis being treated with this new drug. It took eight days instead of two years.
+The second was penicillin. In December 1943 the Service's own magazine printed the first report of syphilis being treated with this new drug. It was tried on four people who had caught the disease not long before, and it took eight days instead of as long as two years.
 
 In February 1946 the same magazine printed a new paper about the men in Alabama. It covered twelve years. About 25 out of every 100 men with syphilis had died. In the other group it was about 14 out of every 100. A young man of 25 with untreated syphilis could expect to live about eight years less than a man of the same age without it.
 
@@ -98,22 +98,24 @@ To the men it looked like being looked after.
 
 They met under an oak tree at Shiloh School. The doctor took some blood. They got pills, and a tonic to take after meals. Later there was a government car to ride in, and some of the men liked to wave to their neighbours from it. "They said I had bad blood," Pollard told the senator, "and they was working on it."
 
-Lester Scott, another man from the study, sat beside him in Washington. "I thought I was being treated then," he said. If they had told him the truth, he said, he would have gone to another doctor.
+Lester Scott, another man from the study, sat at the same table in Washington. "I thought I was being treated then," he said. If they had told him the truth, he said, he would have gone to another doctor.
 
 Pollard also remembered the time when penicillin came. People in the county were being sent by bus to the city of Birmingham to be treated. He was booked to go. "But the nurse told me I wasn't able to go up there," he said. "So they turned me down."
 
-The rule did not begin with the nurse. The Service had asked the local doctors not to treat the men, and had given them lists of names. We do not know for certain how much she understood about what untreated syphilis would do to them. She had known them for years. They trusted her.
+The rule did not begin with the nurse. The Service had asked the local doctors not to treat the men, and had given them lists of names. A historian who read the old letters, Allan Brandt, thought that she did not fully understand the dangers. She had known them for years. They trusted her.
 
 <figure>
   <img src="/static/img/page-twenty-seven/blood-draw.jpg" alt="A doctor in a short-sleeved shirt draws blood from the arm of a man in a denim jacket, outdoors, while a woman in a headscarf and a man in a hat and braces look on">
-  <figcaption>A blood sample being taken outdoors. Nobody wrote down the date. National Archives at Atlanta. Public domain.</figcaption>
+  <figcaption>A blood sample being taken outdoors. The date is not known. National Archives at Atlanta. Public domain.</figcaption>
 </figure>
 
 ## The people who objected
 
-The papers kept coming, in 1950, 1953, 1954, 1955 and 1956. By then the magazine could say that it had more than 16,000 readers a month. The doctors who did the study kept saying what it had found: the men with syphilis were dying sooner.
+The papers kept coming, in other magazines too, in 1950, 1953, 1954, 1955 and 1956. When the old magazine closed, in December 1951, it said that it was going out to more than 16,000 people a month. Several of the papers said the same thing again: the men with syphilis were dying sooner.
 
-In 1965 a young heart doctor in Detroit, Irwin Schatz, read one of the papers and could not believe it. He wrote a letter with three sentences in it. He said he was "utterly astounded" that doctors would let people stay untreated when there was a treatment that worked. One of the people who had written the paper sent a note about it to her bosses: "This is the first letter of this type we have received. I do not plan to answer this letter."
+In 1955 a young doctor in Virginia wrote to one of the authors to ask whether the study was right. His name was Count Gibson. (Count was his first name.) Older doctors warned him to leave it alone, and he did.
+
+In 1965 a young heart doctor in Detroit, Irwin Schatz, read one of the papers and could not believe it. He wrote a letter with three sentences in it. He said he was "utterly astounded" that doctors would let people stay untreated when there was a treatment that worked. One of the people who had written the paper sent a note about it to the people in charge: "This is the first letter of this type we have received. I do not plan to answer this letter." It was really at least the second.
 
 In 1966 a man named Peter Buxtun, who worked for the Service in San Francisco, heard about the study and wrote to his bosses to say that it was wrong. They called him to a meeting and told him off.
 
@@ -132,7 +134,7 @@ In 1974 a new law said that anyone who wanted the Service's money to do research
 On May 16th 1997 President Bill Clinton invited the last men to the White House. Eight were still alive, and five of them came. Charlie Pollard was one. "What was done cannot be undone," the President said. He said that what the government had done "was shameful, and I am sorry."
 
 <figure>
-  <img src="/static/img/page-twenty-seven/white-house-1997.jpg" alt="President Clinton clasps the hands of an elderly man in a dark suit with a white flower in the lapel, while other elderly men sit behind them">
+  <img src="/static/img/page-twenty-seven/white-house-1997.jpg" alt="President Clinton clasps the hands of an elderly man in a dark suit with a white flower in the lapel; other elderly men sit behind them, and a tall bearded man with a blue folder stands at the right">
   <figcaption>President Clinton greets a survivor of the study, May 16th 1997. Sharon Farmer, White House Photograph Office. Public domain.</figcaption>
 </figure>
 
@@ -142,12 +144,12 @@ What does this story teach? A few plain things.
 
 **Telling some people is not the same as telling the people it is about.** The doctors did not hide the study from other doctors. They printed it over and over. But the men it was happening to were never told, and they were the only ones who could have got up and walked out.
 
-**Reading is not the same as asking.** Thousands of people could read those papers. They could see that the numbers were right. For a very long time almost nobody asked the next question: if we know this, why are we still doing it?
+**Reading is not the same as asking.** Thousands of people could read those papers. They could see what the numbers said. For a very long time almost nobody asked the next question: if we know this, why are we still doing it?
 
 **When you have your answer, stop.** The study was meant to find out what happened to people who were not treated. By page 27 its own editors had written the answer down. After that, every year it went on cost the men something and taught very little that was new.
 
 **People in a study must know what it is and be free to say no.** That is called informed consent. The men agreed to have their blood tested. They did not agree to be left without treatment, because nobody told them that was what was happening. You cannot say yes to something you have not been told.
 
-**One person asking can matter, even if it takes years.** Dr. Schatz wrote one letter and got no answer. Peter Buxtun kept at it for six years. The study ended because he would not let it go.
+**One person asking can matter, even if it takes years.** Dr. Gibson and Dr. Schatz each wrote a letter, and nothing changed. Peter Buxtun asked in 1966, and he had not forgotten it in 1972. The study ended after he told a reporter.
 
 So the lesson is simple. If you find out that something is hurting people, it is not enough to write it down correctly. You have to tell them, and you have to stop.
