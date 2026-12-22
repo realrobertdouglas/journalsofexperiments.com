@@ -4,6 +4,12 @@ title:  "The Other Hand"
 subtitle: "The story of Clarence Dally and Edison's X-ray tubes, 1896 to 1904: the glassworker who tested each tube by holding his hand in front of it, the warning that was in print before the first year was out, and what was done when the hand went bad."
 date:   2026-12-22 06:25:00 +0000
 young: young/the-other-hand.md
+audio: https://audio.journalsofexperiments.com/the-other-hand.mp3
+audio_length: 16336488
+audio_duration: "34:01"
+audio_young: https://audio.journalsofexperiments.com/the-other-hand-young.mp3
+audio_young_length: 6240019
+audio_young_duration: "12:59"
 categories: [experiments]
 comments: false
 ---
