@@ -4,6 +4,12 @@ title:  "Option Three"
 subtitle: "The story of the Sergeant York gun, 1977 to 1985: the weapon ordered before its field test had been read, the prices that expired by the calendar, and the third order that was never placed."
 date:   2026-12-21 10:00:00 +0000
 young: young/option-three.md
+audio: https://audio.journalsofexperiments.com/option-three.mp3
+audio_length: 19875236
+audio_duration: "41:24"
+audio_young: https://audio.journalsofexperiments.com/option-three-young.mp3
+audio_young_length: 7390095
+audio_young_duration: "15:23"
 categories: [experiments]
 comments: false
 ---
