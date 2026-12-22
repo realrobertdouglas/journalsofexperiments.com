@@ -4,6 +4,12 @@ title:  "Five Hours"
 subtitle: "The story of Otto Lilienthal and his gliders, 1891 to 1896: the flights made to learn balance before the engine, the controls he tried for a summer and put aside, and what five years in the air came to when somebody added it up."
 date:   2026-12-22 06:00:00 +0000
 young: young/five-hours.md
+audio: https://audio.journalsofexperiments.com/five-hours.mp3
+audio_length: 16517536
+audio_duration: "34:24"
+audio_young: https://audio.journalsofexperiments.com/five-hours-young.mp3
+audio_young_length: 7095959
+audio_young_duration: "14:46"
 categories: [experiments]
 comments: false
 ---
