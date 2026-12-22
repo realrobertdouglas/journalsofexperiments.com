@@ -4,6 +4,12 @@ title:  "Ordinary Water"
 subtitle: "The story of cold fusion, Utah, 1989 to 1991: the heat that was too large to be chemistry, the neutrons that should have come with it, and the plain-water cell that everyone asked about and nobody was shown for a year."
 date:   2026-12-22 05:00:00 +0000
 young: young/ordinary-water.md
+audio: https://audio.journalsofexperiments.com/ordinary-water.mp3
+audio_length: 17140776
+audio_duration: "35:42"
+audio_young: https://audio.journalsofexperiments.com/ordinary-water-young.mp3
+audio_young_length: 6932947
+audio_young_duration: "14:26"
 categories: [experiments]
 comments: false
 ---
