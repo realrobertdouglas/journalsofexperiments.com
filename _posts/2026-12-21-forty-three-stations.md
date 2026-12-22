@@ -4,6 +4,12 @@ title:  "Forty-Three Stations"
 subtitle: "The story of the biological warfare trials at San Francisco, 1950 to 1983: a cloud of bacteria followed across a city by forty-three sampling stations, and the hospital laboratory that was measuring too and had not been told what."
 date:   2026-12-21 08:00:00 +0000
 young: young/forty-three-stations.md
+audio: https://audio.journalsofexperiments.com/forty-three-stations.mp3
+audio_length: 17450484
+audio_duration: "36:21"
+audio_young: https://audio.journalsofexperiments.com/forty-three-stations-young.mp3
+audio_young_length: 7285855
+audio_young_duration: "15:10"
 categories: [experiments]
 comments: false
 ---
