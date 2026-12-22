@@ -4,6 +4,12 @@ title:  "Twenty Million Nickels"
 subtitle: "The story of Charles Ponzi and the international reply coupon, 1919 to 1920: the few coupons he said he had tried, the millions there would have had to be, and the office in Berne that had already counted them."
 date:   2026-12-21 05:00:00 +0000
 young: young/twenty-million-nickels.md
+audio: https://audio.journalsofexperiments.com/twenty-million-nickels.mp3
+audio_length: 16000120
+audio_duration: "33:19"
+audio_young: https://audio.journalsofexperiments.com/twenty-million-nickels-young.mp3
+audio_young_length: 6806627
+audio_young_duration: "14:10"
 categories: [experiments]
 comments: false
 ---
