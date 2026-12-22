@@ -4,6 +4,12 @@ title:  "Seven Peaks"
 subtitle: "The story of the 28-hour day in Mammoth Cave, 1938 to 1999: two men went underground to see whether the body's day could be changed, and the answer was in the record of the one who could not change his."
 date:   2026-12-21 23:00:00 +0000
 young: young/seven-peaks.md
+audio: https://audio.journalsofexperiments.com/seven-peaks.mp3
+audio_length: 14448930
+audio_duration: "30:05"
+audio_young: https://audio.journalsofexperiments.com/seven-peaks-young.mp3
+audio_young_length: 6512077
+audio_young_duration: "13:33"
 categories: [experiments]
 comments: false
 ---
