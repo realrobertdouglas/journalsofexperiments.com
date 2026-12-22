@@ -4,6 +4,12 @@ title:  "Ninety-Three Grams"
 subtitle: "The story of the caesium source of Goiânia, 1971 to 1997: the machine that a file said was still at work, the silence that was read as safety, and the first meter, which was taken back as broken."
 date:   2026-12-22 06:20:00 +0000
 young: young/ninety-three-grams.md
+audio: https://audio.journalsofexperiments.com/ninety-three-grams.mp3
+audio_length: 16849136
+audio_duration: "35:06"
+audio_young: https://audio.journalsofexperiments.com/ninety-three-grams-young.mp3
+audio_young_length: 6962139
+audio_young_duration: "14:30"
 categories: [experiments]
 comments: false
 ---
