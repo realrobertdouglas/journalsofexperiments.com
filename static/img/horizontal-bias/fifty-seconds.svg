@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Roboto Condensed, Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1600" height="900" fill="#ffffff"/>
+  <rect x="0.5" y="0.5" width="1599" height="899" fill="none" stroke="#bbbbbb"/>
+  <text x="120.0" y="80" font-size="40" text-anchor="start" font-weight="bold" fill="#222222">The alignment routine</text>
+  <rect x="120.0" y="110" width="1087.8" height="80" fill="#8a8a8a"/>
+  <rect x="1207.8" y="110" width="282.2" height="80" fill="#ffffff" stroke="#8a8a8a" stroke-width="3" stroke-dasharray="10 8"/>
+  <text x="663.9" y="163" font-size="38" text-anchor="middle" font-weight="normal" fill="#ffffff">running</text>
+  <text x="1348.9" y="163" font-size="34" text-anchor="middle" font-weight="normal" fill="#555555">ten seconds left</text>
+  <text x="120.0" y="270" font-size="40" text-anchor="start" font-weight="bold" fill="#222222">The rocket</text>
+  <rect x="120.0" y="300" width="287.7" height="80" fill="#e4e4e4"/>
+  <rect x="407.7" y="300" width="863.1" height="80" fill="#c9c9c9"/>
+  <text x="263.85" y="353" font-size="36" text-anchor="middle" font-weight="normal" fill="#222222">on the pad</text>
+  <text x="839.25" y="353" font-size="36" text-anchor="middle" font-weight="normal" fill="#222222">in the air</text>
+  <line x1="120.0" y1="460" x2="1520.0" y2="460" stroke="#222222" stroke-width="4"/>
+  <line x1="202.2" y1="460" x2="202.2" y2="474" stroke="#222222" stroke-width="3"/>
+  <line x1="339.2" y1="460" x2="339.2" y2="474" stroke="#222222" stroke-width="3"/>
+  <line x1="476.2" y1="460" x2="476.2" y2="474" stroke="#222222" stroke-width="3"/>
+  <line x1="613.2" y1="460" x2="613.2" y2="474" stroke="#222222" stroke-width="3"/>
+  <line x1="750.2" y1="460" x2="750.2" y2="474" stroke="#222222" stroke-width="3"/>
+  <line x1="887.2" y1="460" x2="887.2" y2="474" stroke="#222222" stroke-width="3"/>
+  <line x1="1024.2" y1="460" x2="1024.2" y2="474" stroke="#222222" stroke-width="3"/>
+  <line x1="1161.2" y1="460" x2="1161.2" y2="474" stroke="#222222" stroke-width="3"/>
+  <line x1="1298.2" y1="460" x2="1298.2" y2="474" stroke="#222222" stroke-width="3"/>
+  <line x1="1435.2" y1="460" x2="1435.2" y2="474" stroke="#222222" stroke-width="3"/>
+  <text x="750.2" y="512" font-size="32" text-anchor="middle" font-weight="normal" fill="#555555">20</text>
+  <text x="1024.2" y="512" font-size="32" text-anchor="middle" font-weight="normal" fill="#555555">30</text>
+  <text x="1468.1" y="512" font-size="32" text-anchor="end" font-weight="normal" fill="#555555">seconds</text>
+  <line x1="202.2" y1="392" x2="202.2" y2="572" stroke="#222222" stroke-width="2.5"/>
+  <text x="222.2" y="606" font-size="36" text-anchor="middle" font-weight="normal" fill="#222222"><tspan font-weight="bold">0</tspan>  ignition</text>
+  <line x1="407.7" y1="392" x2="407.7" y2="642" stroke="#222222" stroke-width="2.5"/>
+  <text x="427.7" y="676" font-size="36" text-anchor="middle" font-weight="normal" fill="#222222"><tspan font-weight="bold">7.5</tspan>  lift-off</text>
+  <line x1="531.0" y1="392" x2="531.0" y2="712" stroke="#222222" stroke-width="2.5"/>
+  <text x="511.0" y="746" font-size="36" text-anchor="start" font-weight="normal" fill="#222222"><tspan font-weight="bold">12</tspan>  begins to tilt</text>
+  <line x1="1207.8" y1="392" x2="1207.8" y2="572" stroke="#222222" stroke-width="2.5"/>
+  <text x="1203.8" y="606" font-size="36" text-anchor="end" font-weight="normal" fill="#222222"><tspan font-weight="bold">36.7</tspan>  both guidance units stop</text>
+  <line x1="1216.0" y1="392" x2="1216.0" y2="642" stroke="#222222" stroke-width="2.5"/>
+  <text x="1226.0" y="676" font-size="36" text-anchor="end" font-weight="normal" fill="#222222"><tspan font-weight="bold">37</tspan>  nozzles hard over</text>
+  <line x1="1270.8" y1="392" x2="1270.8" y2="712" stroke="#222222" stroke-width="2.5"/>
+  <text x="1290.8" y="746" font-size="36" text-anchor="middle" font-weight="normal" fill="#222222"><tspan font-weight="bold">39</tspan>  breaks up</text>
+  <line x1="1490.0" y1="198" x2="1490.0" y2="778" stroke="#777777" stroke-width="2.5" stroke-dasharray="4 6"/>
+  <text x="1570" y="812" font-size="36" text-anchor="end" font-weight="normal" fill="#222222"><tspan font-weight="bold">47</tspan>  the routine was due to end</text>
+</svg>
