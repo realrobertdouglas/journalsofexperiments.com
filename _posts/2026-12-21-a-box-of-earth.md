@@ -4,6 +4,12 @@ title:  "A Box of Earth"
 subtitle: "The story of the French canal at Panama, 1879 to 1889: the sea-level cut planned as a second Suez, the river that answered six weeks before the first blow of the pick, and the figures the shareholders were sent instead."
 date:   2026-12-21 20:00:00 +0000
 young: young/a-box-of-earth.md
+audio: https://audio.journalsofexperiments.com/a-box-of-earth.mp3
+audio_length: 17673768
+audio_duration: "36:49"
+audio_young: https://audio.journalsofexperiments.com/a-box-of-earth-young.mp3
+audio_young_length: 7803283
+audio_young_duration: "16:15"
 categories: [experiments]
 comments: false
 ---
