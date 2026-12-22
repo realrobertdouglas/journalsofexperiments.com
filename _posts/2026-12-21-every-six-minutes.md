@@ -4,6 +4,12 @@ title:  "Every Six Minutes"
 subtitle: "The story of Tektite and Great Lameshur Bay, 1969 to 1970: the four men and the sixty days that everyone read about, and the card punched every six minutes that was the point."
 date:   2026-12-21 12:00:00 +0000
 young: young/every-six-minutes.md
+audio: https://audio.journalsofexperiments.com/every-six-minutes.mp3
+audio_length: 19866990
+audio_duration: "41:23"
+audio_young: https://audio.journalsofexperiments.com/every-six-minutes-young.mp3
+audio_young_length: 7788697
+audio_young_duration: "16:13"
 categories: [experiments]
 comments: false
 ---

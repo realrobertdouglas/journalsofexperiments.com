@@ -4,6 +4,9 @@ subtitle: "Thirty-two questions about the first nineteen years of a life, asked 
 parent: every-six-minutes
 order: 1
 date:   2026-12-21 12:00:00 +0000
+audio: https://audio.journalsofexperiments.com/every-six-minutes-the-questionnaire.mp3
+audio_length: 6386709
+audio_duration: "13:18"
 ---
 
 Roland Radloff opened his section of the Tektite II report with a truism and a complaint. "One of the most widely accepted truisms in psychology is that, 'The best predictor of future behavior is past behavior.'" High school grades predict college grades; past income predicts success at selling life insurance; finishing high school predicts finishing Navy service school. In Sealab II in 1965, he and Robert Helmreich had found that facts about the divers' lives predicted how they performed on the bottom, "especially in contrast with personality and interest inventory data." And yet, he wrote, nobody had built the instrument. Buros's *Mental Measurements Yearbook* of 1965 listed 196 personality tests and reviewed 125 of them; the Minnesota Multiphasic Personality Inventory alone had a bibliography of nearly 1,400 references by 1964. The yearbook listed a few biographical forms, mostly interview sheets for counsellors, reviewed none of them, and gave no reliability or validity figures for any. Biographical data, Radloff wrote, "have been used because they work," one or two items at a time, by investigators who seldom asked why. Birth order had been studied by hundreds of investigators since 1959, nearly always on its own, with little understanding of what it measured.
