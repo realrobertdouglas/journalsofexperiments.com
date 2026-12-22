@@ -10,7 +10,7 @@ Then he went off the hill.
 
 At first he flew almost level. Then a gust of wind lifted him, and he stopped in the air, high above the grass, and hung there. That had often happened before. But this time he could not get moving again. Beylich put the watch in his pocket and began to run.
 
-Nobody wrote down how long that flight was. But somebody else, on the other side of the ocean, later worked out how long all his flights had been, added together. The answer is the name of this story.
+Beylich told the story of that day several times. None of the versions we have says what the watch showed. But somebody else, on the other side of the ocean, later worked out how long all his flights had been, added together. The answer is the name of this story.
 
 ## Who he was
 
@@ -54,14 +54,14 @@ A machine like his is called a glider. It has wings but no engine. It slides dow
   <figcaption>One of his first flights, near Potsdam, 1891. Photograph by Carl Kassner. Public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-He flew every summer, usually on Sundays. In 1894 he had his own hill made, near his house, out of the earth from a brickworks. It was fifteen metres high, about as tall as a house with four floors, with a room in the top to keep the gliders in. For longer flights he went to the Rhinow hills, where the Gollenberg is. There he could fly more than 200 metres.
+He flew every year, in his free time. In 1894 he had his own hill made, near his house, out of the earth from a brickworks. It was fifteen metres high, about as tall as a house with four floors, with a room in the top to keep the gliders in. For longer flights he went to the Rhinow hills, where the Gollenberg is. There he could fly more than 200 metres.
 
 The wings were made of willow sticks and cotton cloth. They folded up like a bat's. Open, they were seven metres from tip to tip. He put his arms through the frame and held on to a bar, and his legs hung down underneath.
 
 And how did he steer? With his legs. If the left wing went up, he swung his legs to the left, and his weight brought the wing down. If the front went up, he swung his legs forward. There was nothing else. No levers and no pedals. Only a man, throwing his legs about in the sky.
 
 <figure>
-  <img src="/static/img/five-hours/weight-shift-1894.jpg" alt="A glider seen from below and behind, tilted steeply with its right wing high, the pilot's legs swung out to the raised side">
+  <img src="/static/img/five-hours/weight-shift-1894.jpg" alt="A glider in the air, tilted steeply, one wing much higher than the other, with the pilot's legs swung out towards the raised side">
   <figcaption>One wing has gone up, so he has thrown his legs towards it. September 14th 1894. Photograph by Ottomar Anschütz. Public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
@@ -77,32 +77,32 @@ He was flying at the Rhinow hills, about twenty metres up. He had leant too far 
 
 He lived. He had a cut on his head and a sprained hand. What had saved him was a bow made of willow wood, fixed to the front of the glider like a bumper on a car. It hit the ground first and broke into splinters. It was the first day he had ever used it.
 
-He wrote about the fall honestly, so that other people could learn from it. And he said what he thought it meant. He could have avoided it, he wrote, "if I had been more careful".
+He wrote about the fall honestly, so that other people could learn from it. He said he could have avoided it by being more careful. And he worked out what had gone wrong. The bar he held on to was in the wrong place. So he moved it. Then he put pads behind his arms, so that he could never fall so far back again.
 
-That is one way to look at it. There is another. His arms got tired, as anybody's arms do. And when they did, there was nothing else on the glider that could steer.
+That was sensible. He had found the fault and mended it. When a magazine in America printed his story in English, it left that part out, so readers there saw only that he should have been "more careful".
 
-## The better idea
+But there was a bigger question. The way he held on was better now. The way he steered was still the same: a man throwing his legs about.
 
-The next year, 1895, he built something new.
+## The other idea
 
-It was a bigger glider, and it had controls. The wings could be twisted with wires. The tail could turn. There were flaps along the front, to stop it from diving. And he worked the controls with his hips, by pushing a sliding bar from side to side.
+He thought about that question too. The next year, 1895, he built something new.
+
+It was a bigger glider, and it had controls. The wings could be twisted with wires. The tail could turn. There were flaps along the front, which moved by themselves, to stop it from diving. He worked the wings and the tail with his hips, by pushing a sliding bar from side to side.
 
 In August he wrote to another inventor, Alois Wolfmüller, that twisting the wings was "the very surest means of all" of keeping level. Birds did it too, he said.
 
 <figure>
   <img src="/static/img/five-hours/controls-1895.jpg" alt="A man standing in a wide glider on a field, with white labels and arrows marking the rudder wire, the control rods through the wings, the leading edge flap, the wishbone levers and the hip cradle">
-  <figcaption>The glider with controls, 1895. Somebody has added the labels in our own time to show how it worked. Photograph by Richard Neuhauss, labelled by Beilich, CC BY 4.0, via Wikimedia Commons.</figcaption>
+  <figcaption>The glider with controls, 1895. Somebody has added the labels in our own time to show how it worked. The man inside is probably Beylich, the mechanic. Photograph by Richard Neuhauss, labelled by Beilich, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-Six weeks later, on October 3rd 1895, he wrote to Wolfmüller again. He had changed his mind. He was not so very pleased with the new controls. If your body can move freely and quickly, he said, you can do more in a simpler way. And then: "The main thing is always practice."
+Six weeks later, on October 3rd 1895, he wrote to Wolfmüller again. Now he was not so very pleased with the new controls. If your body can move freely and quickly, he said, you can do more in a simpler way. And then: "The main thing is always practice."
 
-It is easy to see why he thought so. He had been swinging his legs for four years, and he was better at it than anyone alive. The new controls were strange to him.
-
-He had also found another trick. He put one set of wings on top of the other. A machine like that is called a biplane. It had more wing without being any wider, so his legs could still manage it. He went higher in it than he ever had before.
+He had also found another trick. He put one set of wings on top of the other. A machine like that is called a biplane. It had more wing without being any wider, so his legs could still manage it. He could fly it in stronger winds, and sometimes the wind lifted him higher than the top of the hill he had started from.
 
 So he had two ways to be safe, practice and a better machine. That autumn he chose practice.
 
-In the spring of 1896 he changed his mind once more. He wrote to America that he was building a glider with wings that could be moved in the air, so that he would not have to balance with his body. It would be safer, he said. But it was not ready yet, and he went on flying the ones he had.
+In the spring of 1896 he changed his mind. He wrote to America that he was building a glider with wings that could be moved in the air, so that he would not have to balance with his body. It would be safer, he said. But it was not ready yet, and he went on flying the ones he had.
 
 ## The Sunday before
 
@@ -122,7 +122,7 @@ Lilienthal hung in the air, and pushed the front of his wings down, and at last 
 
 He was knocked out, but he woke up. He told Beylich that they would rest a little and then go on flying. But he could not move his legs. His back was broken. The next day he was taken to Berlin on a train, and that evening, on August 10th 1896, he died.
 
-People have told the story of that day in different ways. Some said it was a biplane and some said it was not. Some said he was fifteen metres up and some said thirty. Beylich said something else, years later. A new glider had been finished on the Saturday, the day before. It was made to prevent just this kind of fall. They were going to try it on the Monday.
+People have told the story of that day in different ways. Some said it was a biplane and some said it was not. Some said he was fifteen metres up and some said thirty. And there is a story, written down much later, that Beylich said something else. A new glider had been finished on the Saturday, the day before. It was made to prevent just this kind of fall. They were going to try it on the Monday.
 
 ## The two brothers who read about him
 
@@ -136,11 +136,11 @@ Five years of work, and only about five hours in the air.
 
 Imagine learning to ride a bicycle for ten seconds at a time, Wilbur said, for five hours altogether, and then riding down a crowded street. Nobody would call that safe. The wonder, he said, was "not that he had done so little, but that he had accomplished so much".
 
-It is only a guess, because nobody has found a list of the flights. But suppose he made twice as many, and suppose each was twice as long. It would still be less than one day.
+It is only a guess, because we have not found a list of the flights. But suppose he made twice as many, and suppose each was twice as long. It would still be less than one day.
 
 So the Wright brothers did two things differently. First, they went to a windy beach with soft sand, where they could stay low and practise for much longer. In two months in 1902 they made nearly a thousand glides. Second, they did not balance with their weight. The pilot lay on his front, and when he moved his body to the side, wires twisted the wings.
 
-It was very like the idea that Lilienthal had tried in 1895 and put away. The Wrights had thought of it for themselves, by watching birds. There was hardly anything about his in the books they had. He had written one sentence, to say that he would not describe it.
+It was very like the idea that Lilienthal had tried in 1895 and put away. The Wrights had thought of it for themselves, by watching birds. In the American book they read, he had given his own idea only a sentence or two, to say that he would not describe it.
 
 On December 17th 1903 they put an engine on, and flew. The first flight lasted twelve seconds. That is about as long as one of Lilienthal's.
 
@@ -156,8 +156,8 @@ What does this story teach? A few plain things.
 
 **Count the right thing.** He had made thousands of flights, and that sounds like a lot of practice. But each was only a few seconds long. The number of flights was big and the number of hours was small, and it was the hours that he needed.
 
-**A near miss is a message.** When something almost goes wrong and you are all right, it is easy to say that you must be more careful, or that you have learned something. Both may be true. But ask one more question. Is there something about the machine that ought to change?
+**When something almost goes wrong, ask two questions.** The first is: what broke, and how do I mend it? Lilienthal asked that, and mended it well. The second is harder: is this whole way of doing it strong enough? A man's legs are only so strong, however well he uses them.
 
-**A better way can feel worse at first.** He had the better control in his hands. It felt awkward, because it was new, and the old way felt easy, because he had practised it for years. That does not tell you which one is better.
+**It is hard to leave something you are good at.** He had another way to steer, and he had built it himself. He went back to the old one because he could do more with it. That may have been true. But he had practised the old way for four years and the new way for one summer. When you compare two ways of doing a thing, remember which one you have had more practice at.
 
 So the lesson is simple. Practice matters, and he proved it. But when practice keeps bringing you close to the edge, it may be time to change the thing you are practising with.
