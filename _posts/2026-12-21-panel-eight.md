@@ -4,6 +4,12 @@ title:  "Panel Eight"
 subtitle: "The story of the Space Shuttle and its foam, 1981 to 2003: the pieces that were never supposed to fall, the wing they were said to be too light to break, and the shot in Texas that put the question five months late."
 date:   2026-12-21 02:00:00 +0000
 young: young/panel-eight.md
+audio: https://audio.journalsofexperiments.com/panel-eight.mp3
+audio_length: 17555874
+audio_duration: "36:34"
+audio_young: https://audio.journalsofexperiments.com/panel-eight-young.mp3
+audio_young_length: 6904333
+audio_young_duration: "14:22"
 categories: [experiments]
 comments: false
 ---
