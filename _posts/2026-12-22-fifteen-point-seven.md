@@ -5,8 +5,8 @@ subtitle: "The story of the tsunami calculation at Fukushima Daiichi, 2008 to 20
 date:   2026-12-22 06:15:00 +0000
 young: young/fifteen-point-seven.md
 audio: https://audio.journalsofexperiments.com/fifteen-point-seven.mp3
-audio_length: 15715378
-audio_duration: "32:44"
+audio_length: 15813682
+audio_duration: "32:56"
 audio_young: https://audio.journalsofexperiments.com/fifteen-point-seven-young.mp3
 audio_young_length: 6947549
 audio_young_duration: "14:28"
