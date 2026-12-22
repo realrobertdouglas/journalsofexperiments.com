@@ -68,18 +68,18 @@ The first four died during the operation. The fifth lived for twelve hours. The 
 
 The seventh calf was kept going for forty-four hours. That is nearly two days.
 
-Forty-four hours sounds good. It was the number that Mr Karp was told. But think about what it counts. It counts how long the machine ran. It does not say how the calf was.
+Forty-four hours sounds good. What Mr Karp was told was "more than forty hours". But think about what it counts. It counts how long the machine ran. It does not say how the calf was.
 
 Later, in court, someone asked Cooley. He said that the seventh calf had shown that the machine was ready to be used in people. But he did not remember whether the calves had been able to eat or stand up.
 
-DeBakey's laboratory wrote a report about the very same calves. People who have read it say that the seventh calf had never woken up at all. The machine was pushing blood around the body of an animal that was already dead in every way that mattered.
+DeBakey's laboratory wrote a report about the very same calves. By then the two sides were arguing. Later writers say what was in it. They say that the seventh calf never woke up at all, and that the machine was pushing blood around a body that was already dead.
 
-So the same calf had two stories. In one story, it lived for forty-four hours. In the other, only the machine kept going.
+So the same calf had two stories, and we cannot go back and look. In one story, it lived for forty-four hours. In the other, only the machine kept going.
 
-It was possible to do better than a number. In the same year, a scientist named Tetsuzo Akutsu was trying an artificial heart of his own on sheep, in Mississippi. His sheep did not last as long as forty-four hours. The best of these lasted eighteen. But Akutsu wrote down what the sheep did. That one woke up, stood on its feet, and drank some water. He took a photograph of it with its food.
+It was possible to do better than a number. In the same year, a scientist named Tetsuzo Akutsu was trying an artificial heart of his own on sheep, in Mississippi. The sheep in his report did not last as long as forty-four hours. The best of them lasted eighteen. But Akutsu wrote down what the sheep did. That one woke up, stood firmly, and drank some water. He took a photograph of it with its food. Wide bands of cloth held it up, so that it was comfortable.
 
 <figure>
-  <img src="/static/img/the-seventh-calf/a-sheep-on-the-pump.jpg" alt="A dark-faced sheep stands in a wooden frame with its head lowered over a box of feed. Tubes and wires run from its side to clamps and equipment on the floor">
+  <img src="/static/img/the-seventh-calf/a-sheep-on-the-pump.jpg" alt="A dark-faced sheep is held in a frame with its head lowered over a box of feed. Tubes and wires run from its side to clamps and equipment on the floor">
   <figcaption>One of Akutsu's sheep, with its head down over its food. An artificial heart had been working inside it for ten hours. From a US government report, 1969. Public domain, scanned by the Internet Archive.</figcaption>
 </figure>
 
@@ -89,7 +89,7 @@ Eighteen is a smaller number than forty-four. Which animal would you rather hear
 
 Mr Karp lived in Illinois. He had a wife, Shirley, and three sons. He worked out prices for a printing company. He had been ill for ten years and had had four heart attacks.
 
-He did not want a transplant. He wanted his own heart mended. Cooley agreed to try, and they talked about what to do if it did not work. Mr Karp told a friend, a rabbi who visited him, that he was proud that he might be the first person to have a mechanical heart.
+He did not want a transplant. He wanted his own heart mended. Cooley agreed to try, and they talked about what to do if it did not work. Mr Karp told a rabbi who visited him that he was proud that he might be the first person to have a mechanical heart.
 
 His wife remembered it differently. She said that she had been told the machine would be used for only about half an hour, and that a new heart was ready. Cooley said that he had not told her that. By the time a court asked them, Mr Karp was not there to settle it.
 
@@ -97,7 +97,7 @@ On the next day, April 4th 1969, Mr Karp got much worse. When he came to the ope
 
 Cooley tried to mend the heart. It was nearly all scar, and it would not pump. So he took it out. He and Liotta sewed in the machine, and the big box was switched on.
 
-It worked. A few minutes after they had finished, Mr Karp began to wake up. He moved his fingers and toes when he was asked to. That night the breathing tube came out of his throat, and he said a few words. He had already done more than the seventh calf did.
+It worked. A few minutes after they had finished, Mr Karp began to wake up. He moved his fingers and toes when he was asked to. That night the breathing tube came out of his throat, and he said a few words. If the story about the seventh calf is right, he had already done more than it ever did.
 
 Cooley asked him, as a joke, if he would like to get up and play golf.
 
@@ -111,7 +111,7 @@ His wife went on television and asked for one. A woman in Massachusetts was dyin
 
 On April 7th, after about sixty-four hours, the machine was taken out and the new heart was put in. The new heart worked. But Mr Karp had a bad infection in his lungs, and his kidneys had stopped. He died the next day.
 
-Did the machine kill him? The doctors who examined him said it was mostly the infection. One said that the machine might have helped to harm his kidneys. All of them said that without it he would have died on the day of the operation.
+Did the machine kill him? The doctors who examined him said it was mostly the infection. One said that the machine might have helped to harm his kidneys. The doctors who had been at the operation said that without it he would have died that same day.
 
 ## The argument
 
@@ -121,7 +121,7 @@ The college held an inquiry, which is an official way of finding out what happen
 
 At first Mrs Karp praised Cooley. Later she read more about it, and she took him to court. She said that her husband had been used for an experiment and had not been told enough.
 
-She lost. In Texas at that time, only another doctor could tell a court what a patient ought to be told. Nine doctors spoke, and none of them did. DeBakey told the judge in private that the machine had not been ready for people. The jury never heard him, and they never had to decide about the seventh calf.
+She lost. In Texas at that time, only another doctor could tell a court what a patient ought to be told. Nine doctors spoke, and none of them said that Cooley should have told him more. Some said that it can be kinder not to tell a patient things that would frighten him. DeBakey told the judge in private that the machine had not been ready for people. The jury never heard him, and they never had to decide about the seventh calf.
 
 For twelve years nobody tried it again. Then in 1981 Cooley put in another artificial heart. The man who had designed it was Akutsu, whose sheep had stood up.
 
@@ -137,8 +137,8 @@ What does this story teach? A few plain things.
 
 **If you think the answer will be no, that is a good reason to ask.** Cooley and Liotta were afraid that they would be stopped, so they did not ask. Perhaps the people who said no would have been wrong. But then everyone could have looked at the reasons together, before the operation and not after it.
 
-**Tell the whole result to the person who has to take the risk.** Mr Karp was brave, and he might have said yes anyway. He had no other chance. But it was his body, and he should have been able to choose knowing about all seven calves.
+**Tell the whole result to the person who has to take the risk.** Mr Karp was brave, and he might have said yes anyway. The judges said that nobody had shown he would have said no. But it was his body, and it seems right that he should have known about all seven calves when he chose.
 
-**A good idea can be tried too early.** The idea of a bridge was right. That does not tell us whether that machine was ready on that day. And Cooley was not a bad man. He had a patient who was dying in front of him, and he did not want to stand and watch.
+**A good idea can be tried too early.** The idea of a bridge was right. That does not tell us whether that machine was ready on that day. Cooley had a patient who was dying in front of him, and he did not want to stand and watch.
 
 So the lesson is simple. When somebody tells you how long, or how many, or how fast, ask one more question. Ask how the calf was.
