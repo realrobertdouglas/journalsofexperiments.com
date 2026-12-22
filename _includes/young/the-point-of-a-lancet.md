@@ -77,13 +77,13 @@ On October 1st he tried to get out of bed and fell. He could not believe it. The
 
 This is what he said: "Until today I had believed that I was only in the invasion of the verruga," which means the early part of the wart disease. "But now I am firmly persuaded that I am attacked by the fever of which our friend Orihuela died." Orihuela was a friend who had died of Oroya fever. And so, he said, here was the proof that the fever and the warts "have the same origin."
 
-Think about how hard that was. If he had the wart disease, he was going to live. If he had the fever, he might well die, although he told his friends he trusted them to save him. He looked at the evidence, which was his own body, and he chose the answer he did not want, because it was the true one.
+Think about how hard that was. If he had the wart disease, he would almost certainly live. If he had the fever, he might well die, although he told his friends he trusted them to save him. He looked at the evidence, which was his own body, and he chose the answer he did not want, because it was the true one.
 
 ## The number
 
 The next day a doctor came with a microscope and counted the red cells in his blood. Red cells carry oxygen round the body. A healthy person has four or five million of them in a drop the size of a pinhead. Carrión had about one million.
 
-It was the number he had written that he did not know.
+Here was the number that he had never been able to find.
 
 <figure>
   <img src="/static/img/the-point-of-a-lancet/page-46-1886.jpg" alt="A page of Spanish text numbered 46, from a book printed in 1886">
