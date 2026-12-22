@@ -98,7 +98,7 @@ He was looking for that as well. In 1895 he built a larger glider, nearly nine m
 
 <figure>
   <img src="/static/img/five-hours/controls-1895.jpg" alt="A man standing in a wide glider on a field, with white labels and arrows marking the rudder wire, the control rods through the wings, the leading edge flap, the wishbone levers and the hip cradle">
-  <figcaption>The machine with controls, 1895. The labels are modern: they mark the flap along the front edge, the rods through the wings, the wire to the rudder and the cradle at the hips. The museum names the man in Neuhauss's picture of this machine as Paul Beylich, the mechanic. Photograph by Richard Neuhauss, labelled by Beilich, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The machine with controls, 1895. The labels are modern: they mark the flap along the front edge, the rods through the wings, the wire to the rudder and the cradle at the hips. The museum names the man in Neuhauss's picture of this machine as Paul Beylich, the mechanic. Photograph by Richard Neuhauss, labelled by Beilich, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, reduced in size, via Wikimedia Commons.</figcaption>
 </figure>
 
 Six weeks later, on 3 October 1895, he wrote to Wolfmüller again, and that side had won. He described the levers, the turning tail and the surfaces at the tips, and how his hips moved them. Then he said, in my translation: "But I am not really so very taken with these innovations; for if the body is quite free to shift the centre of gravity quickly enough, one can in the end achieve more in a simpler way. The main thing is always practice."

@@ -93,7 +93,7 @@ In August he wrote to another inventor, Alois Wolfmüller, that twisting the win
 
 <figure>
   <img src="/static/img/five-hours/controls-1895.jpg" alt="A man standing in a wide glider on a field, with white labels and arrows marking the rudder wire, the control rods through the wings, the leading edge flap, the wishbone levers and the hip cradle">
-  <figcaption>The glider with controls, 1895. Somebody has added the labels in our own time to show how it worked. The man inside is probably Beylich, the mechanic. Photograph by Richard Neuhauss, labelled by Beilich, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The glider with controls, 1895. Somebody has added the labels in our own time to show how it worked. The man inside is probably Beylich, the mechanic. Photograph by Richard Neuhauss, labelled by Beilich, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, reduced in size, via Wikimedia Commons.</figcaption>
 </figure>
 
 Six weeks later, on October 3rd 1895, he wrote to Wolfmüller again. Now he was not so very pleased with the new controls. If your body can move freely and quickly, he said, you can do more in a simpler way. And then: "The main thing is always practice."
