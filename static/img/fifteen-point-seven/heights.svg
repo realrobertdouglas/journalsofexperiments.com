@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 930" width="1600" height="930" font-family="Roboto Condensed, Helvetica Neue, Arial, sans-serif">
+<rect width="1600" height="930" fill="#ffffff"/>
+<line x1="150" y1="770.0" x2="1560" y2="770.0" stroke="#191919" stroke-width="2"/>
+<text x="132" y="781.0" text-anchor="end" font-size="31" fill="#5c5c5c">0</text>
+<line x1="150" y1="656.0" x2="1560" y2="656.0" stroke="#e3e3e3" stroke-width="1.5"/>
+<text x="132" y="667.0" text-anchor="end" font-size="31" fill="#5c5c5c">3</text>
+<line x1="150" y1="542.0" x2="1560" y2="542.0" stroke="#e3e3e3" stroke-width="1.5"/>
+<text x="132" y="553.0" text-anchor="end" font-size="31" fill="#5c5c5c">6</text>
+<line x1="150" y1="428.0" x2="1560" y2="428.0" stroke="#e3e3e3" stroke-width="1.5"/>
+<text x="132" y="439.0" text-anchor="end" font-size="31" fill="#5c5c5c">9</text>
+<line x1="150" y1="314.0" x2="1560" y2="314.0" stroke="#e3e3e3" stroke-width="1.5"/>
+<text x="132" y="325.0" text-anchor="end" font-size="31" fill="#5c5c5c">12</text>
+<line x1="150" y1="200.0" x2="1560" y2="200.0" stroke="#e3e3e3" stroke-width="1.5"/>
+<text x="132" y="211.0" text-anchor="end" font-size="31" fill="#5c5c5c">15</text>
+<line x1="150" y1="86.0" x2="1560" y2="86.0" stroke="#e3e3e3" stroke-width="1.5"/>
+<text x="132" y="97.0" text-anchor="end" font-size="31" fill="#5c5c5c">18</text>
+<text x="40" y="45" font-size="31" fill="#5c5c5c">Metres above the harbour datum</text>
+<path d="M218.0,770.0 V659.4 q0,-8 8,-8 H274.0 q8,0 8,8 V770.0 Z" fill="#257de0"/>
+<text x="292.0" y="681.4" font-size="38" font-weight="600" fill="#191919">3.1</text>
+<text x="250" y="815" text-anchor="middle" font-size="30" fill="#191919">Highest tide on</text>
+<text x="250" y="851" text-anchor="middle" font-size="30" fill="#191919">record, permit</text>
+<text x="250" y="887" text-anchor="middle" font-size="30" fill="#191919">of 1966</text>
+<path d="M423.0,770.0 V561.4 q0,-8 8,-8 H479.0 q8,0 8,8 V770.0 Z" fill="#257de0"/>
+<text x="455" y="539.4" text-anchor="middle" font-size="38" font-weight="600" fill="#191919">5.7</text>
+<text x="455" y="815" text-anchor="middle" font-size="30" fill="#191919">Re-estimate</text>
+<text x="455" y="851" text-anchor="middle" font-size="30" fill="#191919">of 2002</text>
+<text x="455" y="887" text-anchor="middle" font-size="30" fill="#191919"></text>
+<path d="M628.0,770.0 V546.2 q0,-8 8,-8 H684.0 q8,0 8,8 V770.0 Z" fill="#257de0"/>
+<text x="660" y="524.2" text-anchor="middle" font-size="38" font-weight="600" fill="#191919">6.1</text>
+<text x="660" y="815" text-anchor="middle" font-size="30" fill="#191919">Re-estimate</text>
+<text x="660" y="851" text-anchor="middle" font-size="30" fill="#191919">of 2009</text>
+<text x="660" y="887" text-anchor="middle" font-size="30" fill="#191919"></text>
+<path d="M873.0,770.0 V424.6 q0,-8 8,-8 H929.0 q8,0 8,8 V770.0 Z" fill="#f47230"/>
+<text x="947.0" y="446.6" font-size="38" font-weight="600" fill="#191919">9.3</text>
+<text x="905" y="815" text-anchor="middle" font-size="30" fill="#191919">Calculation of</text>
+<text x="905" y="851" text-anchor="middle" font-size="30" fill="#191919">2008: sea front,</text>
+<text x="905" y="887" text-anchor="middle" font-size="30" fill="#191919">Units 1 to 4</text>
+<path d="M1098.0,770.0 V181.1 q0,-8 8,-8 H1154.0 q8,0 8,8 V770.0 Z" fill="#f47230"/>
+<text x="1130" y="159.1" text-anchor="middle" font-size="38" font-weight="600" fill="#191919">15.7</text>
+<text x="1130" y="815" text-anchor="middle" font-size="30" fill="#191919">Calculation of</text>
+<text x="1130" y="851" text-anchor="middle" font-size="30" fill="#191919">2008: south side</text>
+<text x="1130" y="887" text-anchor="middle" font-size="30" fill="#191919">of the site</text>
+<rect x="1383.0" y="181.0" width="64" height="152.0" rx="8" fill="#00b894"/>
+<text x="1415" y="167.0" text-anchor="middle" font-size="38" font-weight="600" fill="#191919">15.5</text>
+<text x="1415" y="373.0" text-anchor="middle" font-size="38" font-weight="600" fill="#191919">11.5</text>
+<text x="1415" y="815" text-anchor="middle" font-size="30" fill="#191919">Flood marks round</text>
+<text x="1415" y="851" text-anchor="middle" font-size="30" fill="#191919">Units 1 to 4,</text>
+<text x="1415" y="887" text-anchor="middle" font-size="30" fill="#191919">11 March 2011</text>
+<line x1="150" y1="390.0" x2="1560" y2="390.0" stroke="#5c5c5c" stroke-width="3" stroke-dasharray="12 8"/>
+<line x1="150" y1="618.0" x2="1560" y2="618.0" stroke="#5c5c5c" stroke-width="3" stroke-dasharray="12 8"/>
+<text x="158" y="376.0" font-size="31" fill="#191919">Ground under Units 1 to 4: 10</text>
+<text x="1560" y="604.0" text-anchor="end" font-size="31" fill="#191919" stroke="#ffffff" stroke-width="8" paint-order="stroke">Seawater pumps: 4</text>
+</svg>
