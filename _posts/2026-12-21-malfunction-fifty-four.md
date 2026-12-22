@@ -4,6 +4,12 @@ title:  "Malfunction Fifty-Four"
 subtitle: "The story of the Therac-25, 1985 to 1987: the radiation machine whose makers left out some of the old interlocks and trusted the program, the six people it overdosed, and the fault that showed itself only to someone who typed quickly."
 date:   2026-12-21 16:00:00 +0000
 young: young/malfunction-fifty-four.md
+audio: https://audio.journalsofexperiments.com/malfunction-fifty-four.mp3
+audio_length: 17793976
+audio_duration: "37:04"
+audio_young: https://audio.journalsofexperiments.com/malfunction-fifty-four-young.mp3
+audio_young_length: 7187555
+audio_young_duration: "14:58"
 categories: [experiments]
 comments: false
 ---
