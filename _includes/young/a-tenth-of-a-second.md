@@ -2,7 +2,7 @@ This is the same story as the full entry, told more plainly. The button at the t
 
 ## A computer that was counting
 
-On the evening of February 25th 1991, a computer in Saudi Arabia was counting. It sat in a van in the desert, near a town called Dhahran. Ten times every second it added one. It had been doing that for more than four days without a stop, and it had got past three and a half million.
+On the evening of February 25th 1991, a computer in Saudi Arabia was counting. It sat in a van at a place called Dhahran. Ten times every second it added one. It had been doing that for more than four days without a stop, and it had got past three and a half million.
 
 The computer was part of a Patriot. A Patriot is a set of machines that protects a place from things that fly. It has a radar, which finds things in the sky by sending out radio waves and catching the ones that bounce back. It has a computer, which works out where those things are going. And it has missiles of its own, which it can fire to knock them down.
 
@@ -30,9 +30,9 @@ The fourth group came along after the war. They worked for the General Accountin
 
 The Patriot had been built to shoot down aeroplanes. A Scud is much harder. It falls out of the sky about five times faster than sound, more than twice as fast as the fastest thing the Patriot had been made to stop.
 
-The army had been teaching the Patriot this new job for years, but it was not finished. There were only three of the new missiles in the whole world. They were being used for tests. They were sent to Saudi Arabia with the word "experimental" still painted on their sides.
+The army had been teaching the Patriot this new job for years, but it was not finished. There were only three of the new missiles in the whole world. They were being used for tests. They were sent to Saudi Arabia with the word "experimental" still painted on their sides. By the time the fighting began, the factories had made more than 500.
 
-So the war turned into the test. Every time a Scud came over, the army learned a bit more, and the people in Alabama changed the program again.
+So the war turned into the test. Every time a Scud came over, the army learned a bit more, and the people in Alabama kept changing the program.
 
 But it was very hard to tell whether it had worked.
 
@@ -43,9 +43,9 @@ But it was very hard to tell whether it had worked.
 
 On January 18th a Patriot at Dhahran fired at something it took for a Scud, and a general told the world that the Scud had been destroyed. Years later the records were checked. There had not been a Scud there that day. The radar had been fooled.
 
-But at the time everybody believed that the Patriot was nearly perfect. The President of the United States said that it had stopped 41 Scuds out of 42.
+But at the time many people believed that the Patriot was nearly perfect. The President of the United States said that it had intercepted 41 Scuds out of 42. To intercept something is to catch it on its way.
 
-There was one more thing that nobody had tested. The Patriot had been designed to move about. It was meant to stop somewhere, run for a few hours, then pack up and drive off before an enemy could find it. In the desert it stayed in one place, and it might be left on for days. The people in Alabama did not think that anyone would do that. And the crews in the desert did not know that it mattered.
+There was one more thing that nobody had tested. The Patriot had been designed to move about. It was meant to stop somewhere, run for a few hours, then pack up and drive off before an enemy could find it. In the desert it stayed in one place, and it might be left on for days. The people in Alabama did not think that anyone would do that.
 
 ## The little window in the sky
 
@@ -99,9 +99,9 @@ And there was an easy cure. You could switch the Patriot off and on again. That 
 
 Alpha Battery's machine seemed to be working. The crew had already used it against six Scuds. When it was checked, it passed.
 
-They had a neighbour, another battery that could also protect that part of the sky. But the neighbour's radar was being mended. So Alpha Battery could not take a rest. It stayed on for one day, two days, three days, four days. The crew were trying to be careful. Nobody had told them that staying on was the dangerous part.
+They had a neighbour, another battery that could also protect that part of the sky. But the neighbour's radar was being mended. So Alpha Battery could not take a rest. It stayed on for one day, two days, three days, four days. The message had not said how long was too long.
 
-In a suburb of the town was a big metal building. It had been a warehouse, and now soldiers slept in it. Many of them had only just arrived. One group of 69 came from Pennsylvania. They were not full-time soldiers. They had ordinary jobs at home, and their work in the army was making water clean enough to drink. They had been in the country for six days.
+In a suburb of Dhahran was a big metal building. It had been a warehouse, and now soldiers slept in it. Many of them had only just arrived. One group of 69 came from Pennsylvania. They were not full-time soldiers. They had ordinary jobs at home, and their work in the army was making water clean enough to drink. They had been in the country for six days.
 
 At first the sirens frightened them. After a few nights they got used to it. "We never really thought we were in danger of a Scud hitting," one of them said later.
 
@@ -113,7 +113,7 @@ The next day, the new computer program arrived at Dhahran.
 
 ## Finding out
 
-At first people thought that the Patriot had not fired because the Scud had fallen to bits in the air. Scuds often did. It was a sensible guess, and it was wrong.
+At first people thought that the Patriot had not fired because the Scud had fallen to bits in the air. Scuds often did. It was a sensible guess, but it was not the reason.
 
 The army looked into it. The machines were not broken. The crew had done everything right. In June 1991 the army said that the cause was most likely a sum that the computer had got slightly wrong.
 
@@ -121,14 +121,14 @@ The next year the General Accounting Office told the whole story: the Israeli re
 
 Then a university teacher called Robert Skeel noticed something strange. The clock was wrong, he said, but it was always wrong in the same way. If two clocks are both a minute slow, you can still use them to time a race. So why did it matter? He found out that the program had been improved for the new job. Somebody had put in a better way of working out the time. But they had put it in at some places in the program and missed others. So the computer was using a good clock for one end of the race and a poor clock for the other. If he was right, half of an improvement had made things worse.
 
-People also went back to the question of how many Scuds the Patriots had really stopped. It was not 41 out of 42. When the army checked again, it was very sure about only one in four, and the General Accounting Office found really strong proof for only about one in eleven. Nobody will ever know the true number, because so little had been recorded.
+People also went back to the question of how many Scuds the Patriots had really stopped. The 41 out of 42 were Scuds that had been intercepted, which is not the same as destroyed. When the army checked again, it was very sure that it had destroyed only one in four, and the General Accounting Office found really strong proof for only about one in eleven. Nobody will ever know the true number, because so little had been recorded.
 
 <figure>
   <img src="/static/img/a-tenth-of-a-second/memorial-fort-lee-2016.jpg" alt="Soldiers standing in two groups on either side of a path that leads to a granite marker with a plaque, where an officer speaks at a lectern">
   <figcaption>Soldiers at the memorial to the water group, twenty-five years afterwards. Photograph by Lesley Atkinson, US Army.</figcaption>
 </figure>
 
-The memorial stands at the place where the army teaches soldiers to clean water. On February 25th 2026 one of the people who had been in the building came to speak to them. Her name is Angela Betton. "If you speak the name," she said, "you'll never forget who they are."
+The memorial stands at the place where the army teaches soldiers to clean water. On February 25th 2026 one of the people who had been in the building came to speak to them. Her name is Angela Betton. "If you speak the name," she said that day, "you'll never forget who they are."
 
 ## What it teaches
 
@@ -138,12 +138,12 @@ What does this story teach? A few plain things.
 
 **Tiny mistakes can add up.** A mistake too small to notice is still a mistake. If it happens once, forget it. If it happens 36,000 times an hour, do the sum and see how big it gets.
 
-**Say what you are taking for granted.** The people in Alabama were sure that nobody ran a Patriot for days. The crews were running them for days. One question would have been enough: how long do you leave it on?
+**Say what you are taking for granted.** The people in Alabama took it for granted that nobody ran a Patriot for days. This crew ran one for four days. One question would have been enough: how long do you leave it on?
 
 **"I can't see anything" does not mean that nothing is there.** The Patriot's window was empty, but only because it was pointing at the wrong piece of sky. When you find nothing, check that you are looking in the right place.
 
 **It is worth keeping a record, even when it is a nuisance.** The recorders were awkward, and they may even have caused trouble. But they were how the fault was found, two weeks before the Scud came.
 
-It would not be fair to say that anyone was lazy or did not care. The office fixed the program in five days. The crew kept their machine on because they wanted to protect people. And even if the clock had been right, the Patriot might have missed. But it never got the chance to try.
+It would not be fair to say that anyone was lazy or did not care. The office fixed the program in five days. The crew kept their machine on because the other one was broken. And even if the clock had been right, the Patriot might have missed. But it never got the chance to try.
 
 So the lesson is simple. When you find out that something can go wrong, do not just say that it can. Work out when, and tell the people who need to know.
