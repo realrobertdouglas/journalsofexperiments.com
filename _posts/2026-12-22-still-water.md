@@ -4,6 +4,12 @@ title:  "Still Water"
 subtitle: "The story of the welded ships, 1942 to 1947: the tanker that broke in two at her pier, the test that called her steel brittle, and the sentence beside it that said nobody was asking for that test."
 date:   2026-12-22 04:00:00 +0000
 young: young/still-water.md
+audio: https://audio.journalsofexperiments.com/still-water.mp3
+audio_length: 16048290
+audio_duration: "33:25"
+audio_young: https://audio.journalsofexperiments.com/still-water-young.mp3
+audio_young_length: 6267277
+audio_young_duration: "13:03"
 categories: [experiments]
 comments: false
 ---
