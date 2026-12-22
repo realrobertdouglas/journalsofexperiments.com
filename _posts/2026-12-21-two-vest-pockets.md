@@ -4,6 +4,12 @@ title:  "Two Vest Pockets"
 subtitle: "The story of the New Jersey dial painters and the breath test, 1917 to 1928: the gas that showed what was in the bones, and the instrument that was set up where it could hardly see."
 date:   2026-12-21 06:00:00 +0000
 young: young/two-vest-pockets.md
+audio: https://audio.journalsofexperiments.com/two-vest-pockets.mp3
+audio_length: 18048364
+audio_duration: "37:35"
+audio_young: https://audio.journalsofexperiments.com/two-vest-pockets-young.mp3
+audio_young_length: 7199831
+audio_young_duration: "14:59"
 categories: [experiments]
 comments: false
 ---
