@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Roboto Condensed, Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1600" height="900" fill="#ffffff"/>
+  <rect x="0.5" y="0.5" width="1599" height="899" fill="none" stroke="#bbbbbb"/>
+  <!-- load 0 to 40, 16.5 px a unit, y 760 to 100; 11:30 p.m. to 2:30 a.m., 7.333 px a minute, x 200 to 1520 -->
+  <g stroke="#dddddd" stroke-width="2">
+    <line x1="200" y1="100" x2="1520" y2="100"/>
+    <line x1="200" y1="265" x2="1520" y2="265"/>
+    <line x1="200" y1="430" x2="1520" y2="430"/>
+    <line x1="200" y1="595" x2="1520" y2="595"/>
+  </g>
+  <!-- the usual evening load, 0.5 to 2 -->
+  <rect x="200" y="727" width="1320" height="24.8" fill="#c9c9c9"/>
+  <rect x="235" y="128" width="56" height="26" fill="#c9c9c9"/>
+  <text x="306" y="153" font-size="34" fill="#222222">the usual load at that hour, 0.5 to 2</text>
+  <!-- events -->
+  <g stroke="#888888" stroke-width="2" stroke-dasharray="8 8">
+    <line x1="339.3" y1="545" x2="339.3" y2="760"/>
+    <line x1="904" y1="345" x2="904" y2="760"/>
+    <line x1="1006.7" y1="225" x2="1006.7" y2="760"/>
+    <line x1="1219.3" y1="390" x2="1219.3" y2="760"/>
+  </g>
+  <g font-size="34" fill="#222222">
+    <text x="339.3" y="494" text-anchor="middle">11:49</text>
+    <text x="339.3" y="532" text-anchor="middle">infected</text>
+    <text x="890" y="332" text-anchor="end">1:06, the table of 100 processes is full</text>
+    <text x="992" y="212" text-anchor="end">1:20, copies killed by hand</text>
+    <text x="1236" y="420" text-anchor="start">1:49, shut</text>
+    <text x="1236" y="460" text-anchor="start">down</text>
+  </g>
+  <!-- axes -->
+  <g stroke="#222222" stroke-width="3" fill="none">
+    <line x1="200" y1="100" x2="200" y2="760"/>
+    <line x1="200" y1="760" x2="1520" y2="760"/>
+  </g>
+  <g font-size="34" fill="#222222" text-anchor="end">
+    <text x="180" y="772">0</text>
+    <text x="180" y="605">10</text>
+    <text x="180" y="440">20</text>
+    <text x="180" y="275">30</text>
+    <text x="180" y="110">40</text>
+  </g>
+  <text x="90" y="430" font-size="34" fill="#222222" text-anchor="middle" transform="rotate(-90 90 430)">Load average on cs.utah.edu</text>
+  <!-- readings: 12:21 5, 12:41 7, 1:01 16, 1:41 27, 2:21 37 -->
+  <g stroke="#222222" stroke-width="6">
+    <line x1="574" y1="677.5" x2="574" y2="760"/>
+    <line x1="720.7" y1="644.5" x2="720.7" y2="760"/>
+    <line x1="867.3" y1="496" x2="867.3" y2="760"/>
+    <line x1="1160.7" y1="314.5" x2="1160.7" y2="760"/>
+    <line x1="1454" y1="149.5" x2="1454" y2="760"/>
+  </g>
+  <g fill="#222222">
+    <circle cx="574" cy="677.5" r="13"/>
+    <circle cx="720.7" cy="644.5" r="13"/>
+    <circle cx="867.3" cy="496" r="13"/>
+    <circle cx="1160.7" cy="314.5" r="13"/>
+    <circle cx="1454" cy="149.5" r="13"/>
+  </g>
+  <g font-size="44" fill="#222222" text-anchor="middle" font-weight="bold">
+    <text x="574" y="650">5</text>
+    <text x="720.7" y="617">7</text>
+    <text x="846" y="468">16</text>
+    <text x="1160.7" y="287">27</text>
+    <text x="1408" y="166">37</text>
+  </g>
+  <!-- x labels -->
+  <g stroke="#222222" stroke-width="3">
+    <line x1="420" y1="760" x2="420" y2="774"/>
+    <line x1="640" y1="760" x2="640" y2="774"/>
+    <line x1="860" y1="760" x2="860" y2="774"/>
+    <line x1="1080" y1="760" x2="1080" y2="774"/>
+    <line x1="1300" y1="760" x2="1300" y2="774"/>
+  </g>
+  <g font-size="34" fill="#222222" text-anchor="middle">
+    <text x="420" y="812">midnight</text>
+    <text x="640" y="812">12:30</text>
+    <text x="860" y="812">1:00</text>
+    <text x="1080" y="812">1:30</text>
+    <text x="1300" y="812">2:00</text>
+    <text x="860" y="866">Eastern time, the night of 2 to 3 November 1988</text>
+  </g>
+</svg>
