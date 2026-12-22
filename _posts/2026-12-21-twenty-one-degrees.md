@@ -4,6 +4,12 @@ title:  "Twenty-One Degrees"
 subtitle: "The story of the turret ship HMS Captain, 1866 to 1870: the inclining experiment that showed how far she could lean, the fifteen days her curve lay finished in an office, and the captain who asked for the angle and had not been given the figure to set beside it."
 date:   2026-12-21 11:00:00 +0000
 young: young/twenty-one-degrees.md
+audio: https://audio.journalsofexperiments.com/twenty-one-degrees.mp3
+audio_length: 18166832
+audio_duration: "37:50"
+audio_young: https://audio.journalsofexperiments.com/twenty-one-degrees-young.mp3
+audio_young_length: 6996699
+audio_young_duration: "14:34"
 categories: [experiments]
 comments: false
 ---
