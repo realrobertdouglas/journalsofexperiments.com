@@ -16,7 +16,7 @@ They were right. They did not know yet how right they were.
 
 ## Who did the testing
 
-The laboratory belonged to West Virginia University. Its engineers were experts in exhaust, which is the gas that comes out of an engine's tailpipe. Most of their work was on lorries. Five people did this study: Gregory Thompson, Daniel Carder, Marc Besch, Arvind Thiruvengadam and Hemanth Kappanna. Three of them were still students when they did the driving.
+The laboratory belonged to West Virginia University. Its engineers were experts in exhaust, which is the gas that comes out of a car's exhaust pipe. Most of their work was on lorries. Five people did this study: Gregory Thompson, Daniel Carder, Marc Besch, Arvind Thiruvengadam and Hemanth Kappanna. Three of them were still students when they did the driving.
 
 A small group called the International Council on Clean Transportation paid for the work. California's own clean-air office, the Air Resources Board, helped by lending its test station, where the rollers were. We will call it the Board.
 
@@ -40,7 +40,7 @@ The engineers needed to measure exhaust while the car was moving. So they put th
 
 <figure>
   <img src="/static/img/vehicle-a/portable-laboratory.jpg" alt="The open back of a blue car, filled with grey steel instrument boxes, hoses and cables">
-  <figcaption>A laboratory in the back of a car. This one belonged to the Board in California, in May 2014. It is not the one in the story, but it does the same job. California Air Resources Board, CC BY 2.0, via Wikimedia Commons.</figcaption>
+  <figcaption>A laboratory in the back of a car. The Board in California showed this one in May 2014. It is not the one in the story, but it does the same job. California Air Resources Board, CC BY 2.0, via Wikimedia Commons.</figcaption>
 </figure>
 
 At first they planned to drive from West Virginia to Florida. But they could not find diesel cars to hire there. In California they could, and, one of them said, "the weather was better and fish tacos were nearby." So the whole experiment moved to the other side of the country.
@@ -60,17 +60,17 @@ Vehicle A gave off fifteen to thirty-five times the limit, depending on the road
 
 Vehicle C, the BMW, stayed close to the limit almost everywhere. Only the hill was too much for it. That mattered a great deal. It showed that a diesel car could be fairly clean on a real road.
 
-Why were A and B so different indoors and outdoors? The engineers did not know. They wrote down their numbers and said so. They also said that they had tested only three cars, so nobody should decide too much from them. Then they showed the results at a meeting in San Diego, where people from the government were listening.
+Why were A and B so different indoors and outdoors? The engineers did not know. They wrote down their numbers and said so. They also said that they had tested only three cars, so nobody should decide too much from them. That spring they showed their results at a meeting in San Diego, where people from the government were listening.
 
-## A year of excuses
+## A year of explanations
 
 The Board asked Volkswagen what was going on. Volkswagen gave reasons. It was the way people drive. It was a technical problem. They sounded like good reasons. Later the company admitted that they were false.
 
 In December 2014 Volkswagen offered to fix about 500,000 cars by changing their computer programs. The Board said yes, but it added one thing: we will test the fixed cars ourselves.
 
-It began on May 6th 2015. On the road the fixed car was a little better, but still much too dirty.
+It began on May 6th 2015. On the road the fixed car was a little better, but still much too dirty. Now it failed some of the indoor tests as well.
 
-Now the Board had a puzzle. On the road there are hills and wind and traffic, and any of them can be blamed. Indoors there is nothing to blame, but indoors the car behaved itself. How could it find out why?
+Now the Board had a puzzle. On the road there are hills and wind and traffic, and any of them can be blamed. Indoors there is no hill and no wind. But the official indoor test had been passing these cars for years. How could the Board find out what was going on?
 
 This is what the Board did. It took the middle part of the official test, about fourteen minutes of slow town driving. It put the car on the rollers and drove that part. When it came to the end, the driver did not stop. The driver went back and drove the same part again. And again.
 
@@ -79,9 +79,11 @@ This is what the Board did. It took the middle part of the official test, about 
   <figcaption>Top: the official test. It goes up and down with the speed of the car, and then it ends. Bottom: the Board's own test, the middle part driven over and over. The Board did not say how many times; four are drawn here. Drawn for this story from the government's published test.</figcaption>
 </figure>
 
-Nothing in it was new. The speeds were the same and so were the rollers. But this time the test did not end when it should have.
+Every piece of it came from the official test. The speeds were the same and so were the rollers. Only the order was different. There was no beginning part and no end part, just the middle, again and again.
 
-At first the car kept its exhaust clean. Then, as the driving went on, it stopped trying hard enough. The gases rose and rose. The car that passed indoors had turned into the car from the road, right there on the rollers.
+When the engine started, the car worked harder at cleaning its exhaust than it had before it was fixed. But as the driving went on it did not work hard enough. The gases rose and rose. The dirty exhaust from the road had turned up indoors, right there on the rollers.
+
+Why did it work? The Board did not say. But other scientists later read the computer program in cars like this one. They found that it compared how far the car had gone with how long it had been going. If that did not fit the official test, the program decided that the car was on a real road. The middle part on its own does not fit. So that is probably the reason.
 
 ## The secret
 
@@ -91,7 +93,7 @@ In 2006 Volkswagen was building a new diesel engine to sell in America. The peop
 
 Some engineers inside the company said that this was wrong. They said it in 2006. They were told to go on with it, and not to get caught.
 
-In 2012 something odd happened. Parts of the exhaust began to break in some of the cars. The engineers thought they knew why. Some of the cars were making a mistake. They thought that ordinary drives were tests, so they stayed clean for too long, and the parts were not made for that. Being clean was wearing them out.
+In 2012 something odd happened. Parts began to break in some of the cars. The engineers thought they knew why. They suspected that the program was making a mistake. It was taking ordinary drives for tests, so the car stayed clean for too long, and it had not been built for that. Being clean, they thought, was wearing it out.
 
 So the program was made better at spotting a test. It was given one more clue, the steering wheel. On rollers nobody needs to steer. If the wheel never turns, it is probably a test. Again some engineers were worried and said so. Again it went ahead.
 
@@ -105,7 +107,7 @@ On September 18th 2015 the American government told the world. There were nearly
 
 The head of Volkswagen in America said sorry in front of Congress. "We have broken the trust of our customers," he said. The government's own testers had to answer a hard question too: why had they not found it themselves? "We wish we had found it sooner," one of them said. He said that from now on they would test cars in ways that nobody could guess.
 
-In 2017 Volkswagen pleaded guilty in an American court. That means it told the judge that it had broken the law. It was fined 2.8 billion dollars. Two people who had worked for the company were sent to prison in America, and in 2025 a court in Germany found four former managers guilty as well. Their lawyers said the German court was wrong and that they would appeal, which means asking a higher court to look again. The names are left out here, because the story can be told without them.
+In 2017 Volkswagen pleaded guilty in an American court. That means it told the judge that it had broken the law. It was fined 2.8 billion dollars. Two people who had worked for the company were sent to prison in America, and in 2025 a court in Germany found four former managers guilty as well. Lawyers for the four said that they would appeal, which means asking a higher court to look again. The names are left out here, because the story can be told without them.
 
 Volkswagen also had to offer to buy the cars back. Most of the owners who were given the choice said yes.
 
@@ -117,7 +119,7 @@ What does this story teach? A few plain things.
 
 **Passing a test is not the same as being good at the thing.** The cars passed the test and were dirty on the road. The test was right about what it saw. It only saw the cars while they were being tested.
 
-**If you want to know how something behaves, look when it does not know you are looking.** The Board found the answer by changing one small thing: it did not stop when it was supposed to. The car did not know what to do with that.
+**If you want to know how something behaves, look when it does not know you are looking.** The Board found the answer by changing one small thing. It used a piece of the old test, but not in the old order. That was enough to show what the old order had hidden.
 
 **Have something to compare with.** Without the BMW, people could have said that all diesel cars are dirty on real roads. The BMW was on the same roads with the same machine, and it was much cleaner.
 
