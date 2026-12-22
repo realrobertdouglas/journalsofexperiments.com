@@ -4,6 +4,12 @@ title:  "The Point of a Lancet"
 subtitle: "The story of Daniel Carrión and the Peruvian wart, 1885 to 1937: the student who had himself inoculated to learn how a disease begins, and the answer he got to a question he had not asked."
 date:   2026-12-21 22:00:00 +0000
 young: young/the-point-of-a-lancet.md
+audio: https://audio.journalsofexperiments.com/the-point-of-a-lancet.mp3
+audio_length: 17371190
+audio_duration: "36:11"
+audio_young: https://audio.journalsofexperiments.com/the-point-of-a-lancet-young.mp3
+audio_young_length: 7199841
+audio_young_duration: "14:59"
 categories: [experiments]
 comments: false
 ---
