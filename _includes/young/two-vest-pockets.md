@@ -38,9 +38,9 @@ They glowed. When they stood in a dark room their hair shone, and their hands, a
 
 There were two ideas about the paint.
 
-The first idea was that it was safe. There was so little radium in it, people said, that it could not hurt anybody. And that kind of radium hardly dissolves, so if you swallowed some it would go straight through you and out again. Besides, look at the chemists who made the paint. They worked with much stronger radium every day, and they were fine.
+The first idea was that the radium could not be the trouble. There was so little of it, people said, that it could not hurt anybody. And that kind of radium hardly dissolves, so if you swallowed some it would go straight through you and out again. Besides, look at the chemists who made the paint. They worked with much stronger radium every day, and they seemed to be fine.
 
-One of the people who said this was Dr Sabin von Sochocky. He had invented the paint. He had left the company by then, and he was trying to help find out what was wrong.
+One of the people who pointed to the chemists was Dr Sabin von Sochocky. He had invented the paint. He had left the company by then, and he was trying to help find out what was wrong. He thought that the paint might be part of the trouble, together with other things. But he did not think that so little radium could do it by itself.
 
 The second idea was that some of the radium did not go through. A little of it stayed behind, in the bones, and kept on shooting out its rays, year after year. That was why the painters were getting ill.
 
@@ -68,11 +68,11 @@ Dr Martland tried both with the woman in the hospital. The box standing near her
 
 When you do a test like this, you need something to compare it with. You test the people who are ill. Then you test some people who are well, to be sure that their breath does not move the thread. The people you compare with are called the control.
 
-One of the people who blew into the box as a control was Dr von Sochocky, the inventor of the paint. He was there, he was helping, and he was one of those chemists who were supposed to be fine.
+One of the people who blew into the box as a control was Dr von Sochocky, the inventor of the paint. He was there, he was helping, and he was one of those chemists.
 
 His breath had more of the gas in it than the breath of any of the sick women.
 
-Everybody had said that the paint must be safe, because the chemists were healthy. But nobody had checked the chemists. Now somebody had. He had radium in his body too. It had not made him very ill yet.
+One of the reasons for not blaming the radium had been that the chemists were healthy. But nobody had checked the chemists for radium. Now somebody had. He had it in his body too. He had been ill some years before, and had thought that he was better.
 
 He understood what it meant. Dr Martland wrote that he was very brave about it. He went on helping other people who had the disease until he died of it himself, three years later.
 
@@ -87,17 +87,17 @@ There was another surprise. One of the women that Dr Martland tested was 26 year
 
 Dr Martland's discovery was printed in December 1925. You might think that this settled it. It did not.
 
-The company had asked another scientist, Professor Frederick Flinn, to study the painters. He worked hard. He tested about two thirds of all the women who were painting dials in the whole country. He found no radium in them, and he wrote that the work was not dangerous.
+The company had asked another scientist, Professor Frederick Flinn, to study the painters. He worked hard. He examined about two thirds of all the women who were painting dials in the whole country, and tested some of them for radium. He found none, and he wrote that the work was not dangerous.
 
-How could he be so wrong? There was one big reason. He had tested the women who were still at work. The women who were ill had gone home. If you want to know whether a job makes people sick, you cannot only ask the people who are well enough to be doing it.
+How could that be? One reason was this. He had looked at the women who were still at work. The women who were ill had gone home. If you want to know whether a job makes people sick, you cannot only ask the people who are well enough to be doing it.
 
-Later on two more painters fell ill in another state, and Professor Flinn changed his mind and said so in print.
+Before his report was even printed he heard of two more ill painters, in another state. He tested one of them himself, close up, and found a great deal of radium. Professor Flinn changed his mind, and the next year he said so in print.
 
 Some other companies had tested their own painters and found radium. They kept it secret. They did not even tell the women.
 
 ## The test in the chair
 
-In 1927 five of the women took the company to court. Their names were Grace Fryer, Katherine Schaub, Edna Hussman, Quinta McDonald and Albina Larice. Two of them could no longer walk by themselves.
+In 1927 five of the women took the company to court. Their names were Grace Fryer, Katherine Schaub, Edna Hussman, Quinta McDonald and Albina Larice.
 
 The company said that they were too late. The law gave people only two years to complain about an injury. But the women had not known that they were injured. The illness had taken longer than that to show itself.
 
@@ -105,26 +105,34 @@ And did they really have radium in them? A scientist called Elizabeth Hughes had
 
 On Sunday April 22nd 1928, the company's experts did their own test. They sat each woman in a chair in front of a measuring box, and waited for rays to come out of her.
 
-It was the first kind of test, the one that Dr Martland had given up. He was in the room, and he saw what was wrong. Most of the rays could not get out through the women's bodies at all. The box had thick metal walls. And the women's legs, where a lot of the radium would be, were two or three feet away from it. Nobody asked them to breathe into anything.
+It was the first kind of test, the one that Dr Martland had given up. He was in the room, and he saw what was wrong. Most of the rays could not get out through the women's bodies at all. The box had metal walls. And the women's legs, where a lot of the radium would be, were two or three feet away from it. Nobody asked them to breathe into anything.
 
 The experts decided that the women had no radium in them.
 
-<figure>
-  <img src="/static/img/two-vest-pockets/gamma-test-1933.jpg" alt="A seated woman, her face masked by a square of paper, close against a table on which a small cylindrical instrument stands, while a man bends to read it">
-  <figcaption>The same kind of test done more carefully five years later, with the woman sitting right up against the box. U.S. Public Health Service, 1933; public domain.</figcaption>
-</figure>
-
-Then one of the experts did something clever. He put a small amount of radium in one pocket of his vest, and the same amount in the other pocket. He sat down in the same chair. Now everybody knew for certain that there was radium in the chair. What would the box say?
+Then one of the experts, probably Professor Schlundt from Missouri, did something clever. He put a small amount of radium in one pocket of his vest, and the same amount in the other pocket. He sat down in the same chair. Now everybody knew for certain that there was radium in the chair. What would the box say?
 
 It gave a reading no bigger than it had given for one of the women.
 
 Think about what that means. Perhaps the box could not notice the radium in his pockets. Then it could not notice radium in the women either, and the test was no use. Or perhaps the box did notice it. Then it had noticed just as much in one of the women. Either way, nobody could say that the test had shown there was no radium in them.
 
-He had done exactly the right check, and it had given a clear answer. But Dr Martland, who wrote it down, does not say that anybody changed their mind.
+He had done exactly the right check, and it had given a clear answer. But it came after they had tested the women, when it should have come before. Dr Martland, who wrote it all down, does not say that anybody changed their mind that day.
 
 A little later, Dr von Sochocky had an idea. Mrs Hughes made some small screens coated with clean zinc sulphide, the powder that shines when radiation hits it. She looked at them in the dark through a microscope, to be sure that they were not sparkling already. Then each of the five women breathed on a screen.
 
 All five screens sparkled.
+
+## Turning the chair round
+
+The company's experts did not trust the sparkling screens. But they did something useful. They went back to their own test and made it better.
+
+They tried the box in different places. In the end they turned the chair round, so that the person sat with her back to the table, and the box was right behind her backbone. Then they did what had been done with the vest pockets, over and over again. They took people who had no radium in them, put small amounts in their pockets, and wrote down what the box said each time. Now they knew what it could see.
+
+<figure>
+  <img src="/static/img/two-vest-pockets/gamma-test-1929.jpg" alt="A woman with bobbed hair sits on a chair with her back against the edge of a table, on which a small electroscope stands almost touching her spine">
+  <figcaption>The test after the chair had been turned round. The box is right behind the woman's back. From the experts' own report, April 1929; public domain, via archive.org.</figcaption>
+</figure>
+
+In November 1928 the same kind of test was done again on the five women. This time it found radium in all of them.
 
 ## Afterwards
 
@@ -138,9 +146,9 @@ In 1941 there was another big war, and thousands of glowing dials were needed ag
 
 What does this story teach? A few plain things.
 
-**When a test finds nothing, ask what it could have found.** The box by the chair said that there was no radium. But it would have said much the same about a man with radium in his pockets. Before you believe a "no", try the test on something where you already know that the answer is "yes".
+**When a test finds nothing, ask what it could have found.** The box by the chair seemed to say that there was no radium. But nobody had found out first what it could see. Before you believe a "no", try the test on something where you already know that the answer is "yes".
 
-**Check the people you are comparing with.** Everybody pointed at the healthy chemists. Nobody had tested them. When somebody did, they turned out to have the same thing wrong with them.
+**Check the people you are comparing with.** People pointed at the healthy chemists. Nobody had tested them for radium. When somebody did, the first ones had it in them too.
 
 **Remember the people who are missing.** If you only ask the people who are still there, you will not hear from the ones who had to leave.
 
