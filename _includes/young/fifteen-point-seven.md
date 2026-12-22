@@ -37,11 +37,13 @@ The first way was to look at the past. Use the earthquakes that people have writ
 The second way was to ask what could happen, even if it had not happened yet. In 1896 a strange earthquake struck further north in Japan. The ground shook only gently. People hardly worried. Then, thirty-five minutes later, a huge wave came and killed nearly twenty-two thousand people.
 
 <figure>
-  <img src="/static/img/fifteen-point-seven/kamaishi-1896.jpg" alt="Old photograph of a flattened Japanese coastal town, with splintered timber and wreckage spread across open ground below a hillside">
+  <img src="/static/img/fifteen-point-seven/kamaishi-1896.jpg" alt="Old photograph of a wooden house tipped over on its side, its broken roof reaching the ground, with someone digging in the rubble in front and a propped-up house and a steep hill behind">
   <figcaption>The town of Kamaishi after the tsunami of June 1896. Photograph by Matsuchi Nakajima. Public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-In 2002 the government's earthquake scientists said that an earthquake like that one could happen anywhere along a deep trench in the sea bed. The trench runs past Fukushima. No such earthquake had ever been written down near Fukushima. The scientists said that this did not prove it was safe there. They also said that they were not very sure.
+In 2002 the government's earthquake scientists said that an earthquake like that one could happen anywhere along a deep trench in the sea bed. The trench runs past Fukushima. No such earthquake had ever been written down near Fukushima. The scientists said that this did not prove it was safe there. The next year they added that they were not very sure.
+
+The government office that checks power stations told the company to work out how high such a wave would be. The company's engineer argued against it, and the sum was not done. It would be six years before anybody did it.
 
 So there was a question. Was the empty place on the map really safe? Or had nothing happened there yet?
 
@@ -55,10 +57,10 @@ If the ordinary electricity fails, there are big diesel engines that make more. 
 
 <figure>
   <img src="/static/img/fifteen-point-seven/site-1975.jpg" alt="Aerial photograph of a power station on a straight coast: a row of four square reactor buildings with long turbine buildings in front of them, a fifth and a building site further right, and two breakwaters closing a harbour">
-  <figcaption>The power station from the air in 1975. The sea is at the bottom. The first four reactors are on the left, on ground ten metres high. Copyright © National Land Image Information (Color Aerial Photographs), Ministry of Land, Infrastructure, Transport and Tourism.</figcaption>
+  <figcaption>The power station from the air in 1975. The sea is at the bottom. The first four reactors are on the left, on ground ten metres high. Made based on National Land Image Information (Color Aerial Photographs), Ministry of Land, Infrastructure, Transport and Tourism, <a href="https://commons.wikimedia.org/wiki/File:Fukushima_I_NPP_1975.jpg">via Wikimedia Commons</a>.</figcaption>
 </figure>
 
-In 2006 the company and the government had worked out, on paper, what would happen if the sea came higher than ten metres. The answer was plain. The pumps would stop. Then the water would get into the buildings, and the electricity would fail, all of it at once.
+In 2006 the company and the government had worked out, on paper, what would happen if the sea came too high. The answer was plain. First the pumps by the harbour would stop. Then, if the water rose over the ground where a reactor stood, it would get into the buildings, and the electricity would fail, all of it at once.
 
 Nobody said that this would happen. It was a "what if".
 
@@ -72,12 +74,12 @@ In front of the reactors the water came up to about nine metres. That was just u
 
 <figure>
   <img src="/static/img/fifteen-point-seven/heights.svg" alt="Bar chart of tsunami heights in metres: 3.1 in the permit of 1966, 5.7 in the re-estimate of 2002, 6.1 in 2009, 9.3 and 15.7 in the calculation of 2008, and flood marks from 11.5 to 15.5 on 11 March 2011, with lines at 4 metres for the pumps and 10 for the ground">
-  <figcaption>The heights side by side. Blue bars are what the station was officially ready for. Orange bars are what the computer said in 2008. The green bar is where the real water left its marks in 2011. Drawn for this entry.</figcaption>
+  <figcaption>The heights side by side. Blue bars are what the station was officially ready for. Orange bars are what the computer said in 2008. The green bar is where the real water left most of its marks in 2011. Drawn for this entry.</figcaption>
 </figure>
 
-On June 10th 2008 the engineers showed this to one of the leaders of the company. They told him about walls. To keep that wave out, they would need a wall about ten metres high, on top of ground that was ten metres high already. Everyone was surprised by the number.
+On June 10th 2008 the engineers showed this to one of the leaders of the company. They told him about walls. To keep that wave out, they would need a wall about ten metres high, on top of ground that was ten metres high already. The leader and the people from the other offices were surprised by the number.
 
-They met again on July 31st. A long barrier in the sea would cost a very great deal of money and take about four years. And somebody was worried that it might push the water toward the villages next door.
+They met again on July 31st. A long barrier in the sea would cost a very great deal of money and take about four years. And the managers worried that it might push the water toward the villages next door.
 
 The leader listened. Then he said that he was not sure about the earthquake they had used. Nobody had ever seen one there. He wanted experts outside the company to study it first. If they said that it was right, the company would build. Until then, the station would go on using the old number, 5.7.
 
@@ -87,11 +89,11 @@ The engineers had come to ask about a wall. They went home with a question about
 
 It is easy to be cross with these people. We know what came next. They did not.
 
-To them it looked like being careful. The number came from an earthquake that had been moved to a place where none was known. The scientists themselves were not very sure. Some other experts thought that the plan was all right. And the company was very busy, because an earthquake in 2007 had shut down its biggest power station, on the other side of Japan.
+To them it looked like being careful. The number came from an earthquake that had been moved to a place where none was known. The scientists themselves were not very sure. Most of the experts they asked did not object to the plan. And the company was very busy, because an earthquake in 2007 had shut down another of its power stations, on the other side of Japan.
 
 But one expert told them something important. You may protect yourself against the wave, the expert said, or you may ignore it. "But positive evidence is required for ignoring it." That means: you need a good reason to do nothing, just as you need a good reason to do something.
 
-After that the number went from desk to desk.
+The engineers wrote that whatever could be done should be done without waiting. But nothing was decided. After that the number went from desk to desk.
 
 In 2009, at a big meeting, Masao Yoshida said that some people thought a wave of fourteen metres could come. Nobody asked who, or why.
 
@@ -111,7 +113,7 @@ About fifty minutes after the earthquake, the great wave arrived. It was about t
 
 <figure>
   <img src="/static/img/fifteen-point-seven/control-room-1999.jpg" alt="A wide room with a pale green wall of dials, switches and small red lamps, two operators in blue overalls at a central desk, their faces blurred">
-  <figcaption>A control room at the station in 1999. On the day of the wave, the lamps and dials in one like it went dark. Photograph by Takuo Kawamoto, CC BY 2.0, via Wikimedia Commons.</figcaption>
+  <figcaption>A control room at the station in 1999. On the day of the wave, the lamps and dials in one like it went dark. <a href="https://commons.wikimedia.org/wiki/File:Fukushima_1_Power_Plant_control_room.jpg">Photograph</a> by Takuo Kawamoto, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 A control room is the place where people watch over a reactor. In the control room for the first two reactors, alarms rang and then stopped. The lights went out and the dials went dead. It was quiet. Then a worker ran in, soaking wet, and shouted, "There's seawater rushing in!"
@@ -120,22 +122,22 @@ They read their instructions by torchlight. The instructions did not say what to
 
 Without electricity they could not cool the reactors well enough. Over the next three days the metal inside three of them grew so hot that it melted. Gas built up, and there were explosions in the buildings. Radioactive dust blew out over the land. This is dust that gives off invisible rays, which can harm people if there is too much of it.
 
-About 146,000 people had to leave their homes. Many could not go back for years. Some old and very ill people died because they had to be moved in such a hurry.
+About 146,000 people had to leave their homes. Some old and very ill people died because they had to be moved in such a hurry.
 
 One generator went on working. It was cooled by air and not by seawater, so it did not need the pumps. It stood on the ground floor of a building of its own. It saved the fifth and sixth reactors.
 
 <figure>
   <img src="/static/img/fifteen-point-seven/unit-6-diesel.jpg" alt="Inspectors in white suits, yellow helmets and respirators stand beside a large dark green generator in a machine hall">
-  <figcaption>The generator that kept working. The people in white are inspectors who came to see it in May 2011. Photograph by Greg Webb, IAEA Imagebank, CC BY-SA 2.0.</figcaption>
+  <figcaption>The generator that kept working. The people in white are inspectors who came to see it in May 2011. <a href="https://www.flickr.com/photos/35068899@N03/5764773077/">Photograph</a> by Greg Webb, IAEA Imagebank, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.</figcaption>
 </figure>
 
 ## Afterwards
 
-People soon noticed the two numbers. The computer had said 15.7 metres. The real water left its highest marks round the first four reactors at about 15.5. It looked as if the computer had seen the future.
+People soon noticed the two numbers. The computer had said 15.7 metres. The real water left marks as high as 15.5 round most of the first four reactors, and higher still in one corner. It looked as if the computer had seen the future.
 
 It had not. The real wave came from a much bigger earthquake. It came from the front, and the computer's wave came round the side. A wall built for the one might not have stopped the other.
 
-Would anything have helped? Judges in Japan have argued about this. Some said that no wall they could have planned would have been enough. Others said that strong, tight doors would have kept the machines dry, and that doors are much quicker to make than a wall.
+Would anything have helped? Judges in Japan have argued about this. Some said that the wall the company would probably have built would not have been enough. Others said that strong, tight doors would have kept the machines dry, and that doors are much quicker to make than a wall. And others answered that before the accident, experts did not rely on doors without a wall.
 
 Three leaders of the company were put on trial. The courts found them not guilty. They said that the leaders had not been given good enough reason to believe that such a wave would really come. One of the judges agreed, but added that the company should have told the government about the number straight away. It had waited almost three years.
 
@@ -147,11 +149,11 @@ What does this story teach? A few plain things.
 
 **"It has never happened here" is not the same as "it cannot happen here".** Four hundred years is a long time for people. It is a short time for the sea.
 
-**A number can answer more than one question.** Everyone asked whether the wave of 15.7 metres was real. That was a fair question. But the number also showed how little would be left working if the water ever came over ten metres. That was true for any wave at all.
+**A number can answer more than one question.** Everyone asked whether the wave of 15.7 metres was real. That was a fair question. But the number also showed how little would be left working if the water ever came over the ground. That was true for any wave at all.
 
-**Ask what you will do while you wait.** It was sensible to ask experts to study the number. But the study was going to take years, and in all those years the pumps and the generators stayed where they were. Nobody was given the job of keeping things safe until the answer came.
+**Ask what you will do while you wait.** It was sensible to ask experts to study the number. But the study was going to take years, and in all those years the pumps and the generators stayed where they were. People asked what could be done in the meantime. Nobody decided.
 
-**Small protections can be better than one big one.** A tight door, or a generator up high, works against waves that nobody has thought of. You do not have to know which one is coming.
+**Have more than one kind of protection.** Most of the generators needed the same pumps by the sea, so when the pumps stopped, they all stopped. The one that went on working was a little different. It did not need the pumps, and its switches stayed dry.
 
 **Pass on bad news, even when you are not sure of it.** You can say that you are not sure. Then other people can help you think.
 
