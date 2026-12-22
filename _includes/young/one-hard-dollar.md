@@ -17,9 +17,9 @@ So this was money you could turn into silver only at a bank that did not exist, 
 
 ## Who ran it
 
-The man behind it was Gregor MacGregor, a Scottish soldier who had fought in South America. He had really been a general there. In 1820 he landed on a hot, wooded coast in what is now Honduras. It was called the Mosquito Shore, and it belonged to the Mosquito people, who are now called the Miskito. They had a king, George Frederic Augustus.
+The man behind it was Gregor MacGregor, a Scottish soldier who had fought in South America. He had really been a general there. In 1820 he came to a hot, wooded coast in Central America. It was called the Mosquito Shore, and it belonged to the Mosquito people, who are now called the Miskito. They had a king, George Frederic Augustus.
 
-The king gave MacGregor a very large piece of land to look after, about eight million acres. That part was true. The king wanted settlers to come and trade. But he did not say that MacGregor could start a country of his own there. It was still the king's country.
+The king gave MacGregor a very large piece of land to look after, about eight million acres of what is now Honduras. That part was true. The king wanted settlers to come and trade. But he also said, in writing, that he was not giving his country away. It was still his.
 
 There had once been a real town on that shore too, at a place called Black River. British people had lived there for about fifty years. Then Britain signed a treaty, which is an agreement between countries, and they had to go. The trees grew back over the houses.
 
@@ -50,7 +50,7 @@ There was a guidebook. People often say now that the book described a grand city
 
 And there was the money.
 
-The guidebook had something else in it, and hardly anyone noticed. It was a sentence about how the Mosquito people liked to be paid. They wanted guns and good knives and axes, it said. They would not take coins or notes, because money was not used there.
+The guidebook had something else in it, and nobody seems to have noticed. It was a sentence about how the Mosquito people liked to be paid. They wanted guns and good knives and axes, it said. They would not take coins or notes, because money was not used there.
 
 Two ships sailed. The *Honduras Packet* left near London in November 1822 with Colonel Hall and somewhere between forty and eighty people. One was a young doctor called James Douglas. The *Kennersley Castle* left Scotland in January 1823 with about 170 more. One of those was a man named James Hastie, whose job was sawing wood. He took his wife and children. MacGregor came on board to say goodbye, and told them the women and children could travel for nothing. They gave him three cheers.
 
@@ -62,9 +62,9 @@ They cleared some trees beside a lagoon, which is a shallow lake next to the sea
 
 A few days later a storm blew up, and the ship had to leave in a hurry with most of the food and stores and all the medicine still inside. The captain said that Poyais owed him money. He kept the stores and sold them.
 
-At first the settlers managed. The people who lived on that coast brought them meat and fish and fruit. They did not want dollars for it. They wanted rum and gunpowder. When the rum ran out, they stopped coming.
+At first the settlers managed. The people who lived on that coast brought them meat and fish and fruit. They did not want dollars for it. They wanted rum and gunpowder. In March the rum ran out, and the visitors stopped coming.
 
-Then the second ship came, on March 20th. Everyone on deck looked for the white buildings. They could see the hill from the picture. There were no houses at all.
+Then the second ship came, on March 20th. There was a hill, rather like the hill in the picture. There were no white buildings. All they found was some of the first settlers, living in tents and huts.
 
 Now there were about 200 people on the shore, and the rainy season was coming. They needed huts, quickly. Governor Hall told the men to build some. The men had been promised wages, and they said they would work when they had been paid.
 
@@ -74,11 +74,11 @@ There were thousands of dollars in that box. Hall said so himself. They were no 
 
 ## What it looked like from inside
 
-It was a hard place to be. The ground was low and sandy. The water, which they got by digging holes in the sand, was bad. Some men would not work. Some broke open the barrels. When Hastie dug the floor of his hut he found old bricks from the real town that used to be there.
+It was a hard place to be. The ground was low and sandy. They got their water by digging holes in the sand. Some men would not work. Some broke open the barrels. When Hastie dug the floor of his hut he found old bricks from the real town that used to be there.
 
 Then came the rain, and a fever. On April 20th a settler wrote, "the whole place is a hospital." Five days after that, by the doctor's count, 220 people were there and only nine were well. Some of them died, and there were children among them. Dr Douglas had almost no medicine.
 
-The king had been finding things out as well. He had learned that MacGregor had borrowed money on the king's land without asking him, and was calling it a separate country. He wrote a letter that took the land back. But he was fair to the settlers. Those who had bought land could keep it, he said, if they promised to be loyal to him. Those who had none could buy fifty acres cheaply, and take five years to pay.
+The king had been finding things out as well. He had learned that MacGregor had borrowed money on the king's land without asking him, and was calling it a separate country. He wrote a letter that took the land back. He wrote to the settlers too, with an offer and a warning. People who had bought land before that year could keep it, he said, if they promised to be loyal to him. Those who had none could buy fifty acres cheaply, and take five years to pay. But they must respect the people who lived there and keep their laws, or it might cost them their lives.
 
 The letter was read out at eight in the morning on April 22nd, with everybody listening. That was when most of them understood. They had been told that they were in a country called Poyais, and the king of the place said there was no such country.
 
@@ -88,11 +88,11 @@ Four days later a small ship came from Belize, a British settlement about two da
 
 The men on board were shocked. The sick were lying on the ground under branches. Hall decided that saving their lives mattered more than any orders he had been given, and he asked for everyone to be taken away. The ship took sixty-six of the sickest people first, and came back for about a hundred more.
 
-While this was going on, MacGregor was in London writing Hall a letter. He did not know what had happened. He said he would be coming in two months with his family, and he wanted a large house built for them in the town. He said that he had made Hall a baron. And he wrote this: "Every thing will depend upon the accounts that arrive from Poyais." An account here means a report, or news. He was right about that.
+On April 7th 1823, before any news had reached him, MacGregor had written Hall a letter from London. He said he would be coming in two months with his family, and he wanted a large house built for them in the town. He said that he had made Hall a baron. And he wrote this: "Every thing will depend upon the accounts that arrive from Poyais." An account here means a report, or news. He was right about that.
 
-The people of Belize were kind. They nursed the sick in their hospital and a chapel, and many families took settlers into their own homes. But a great many still died there. Hastie lost two of his children. Nobody ever wrote down how many people died altogether. One historian, writing about a hundred years later, thought it was nearly 200, but he was not there and we cannot be sure.
+The people of Belize were kind. They nursed the sick in their hospital and a chapel, and many families took settlers into their own homes. But a great many still died there. Hastie lost two of his children, one at Black River and one at Belize. Nobody ever wrote down how many people died altogether. One historian, writing about a hundred years later, thought it was nearly 200, but he was not there and we cannot be sure.
 
-The news took months to reach London. When it did, the bonds that people had bought for £80 were worth between £5 and £20. The people in London had found out from the newspapers what the people on the beach had found out from the dollar.
+The news took months to reach London. When it did, the bonds that had been priced at £80 were worth between £5 and £20. The people in London had found out from the newspapers what the people on the beach had found out from the dollar.
 
 ## After
 
@@ -100,7 +100,7 @@ You might expect that everyone who came home was furious with MacGregor. Many we
 
 MacGregor never went to live in Poyais. He went to France and tried again there, and he was arrested. The judges let him go. He was still selling land in Poyais in 1834, more than ten years after the settlers had left it. In the end he went back to Venezuela, where he had been a real general, and they gave him his rank back and some pay. He died there in 1845.
 
-Was it a trick from the beginning? People still disagree. Some call it one of the greatest frauds in history. A fraud is a trick to get people's money. Others have read the old contracts and think that he truly meant to build it, and that he fooled himself as well. Dr Douglas, who nearly died there, thought the men in London had not meant any harm. "They signally failed from ignorance," he said. He meant that they failed badly because they did not know enough.
+Was it a trick from the beginning? People still disagree. Some call it one of the greatest frauds in history. A fraud is a trick to get people's money. Others have gone back to the old letters and think that he truly hoped to build it. Dr Douglas, who nearly died there, said that as far as he could learn the men in London had not meant any harm. "They signally failed from ignorance," he wrote, and from other causes too. He meant that they failed badly, partly because they did not know enough.
 
 ## What it teaches
 
@@ -110,10 +110,10 @@ What does this story teach? A few plain things.
 
 **Nice printing proves nothing.** A real country can have plain banknotes, and a country that isn't there can have beautiful ones. You cannot tell which is which by looking harder at the paper.
 
-**Notice when you are filling in the gaps yourself.** The guidebook never said there was a theatre. It had a picture of some houses, and people on the ship talked, and by the time they arrived they expected a city.
+**Notice when you are filling in the gaps yourself.** The guidebook never said there was a theatre. It had a picture of some houses, and people on the ship talked, and by the time they arrived they expected a town.
 
 **Read the dull sentence too.** The book said that nobody on that coast used money. That was the most useful thing in it. Anyone who was going to be paid in banknotes needed to know it.
 
-**Send someone to look before you send the children.** Every new town starts as an idea on paper, and there is nothing wrong with that. But the first people to go should know that they are the ones finding out. These families thought it had been done already.
+**Send someone to look before you send the children.** Every new town starts as an idea on paper, and there is nothing wrong with that. But the first people to go should know that they are the ones finding out. Many of these families thought that the town was already there.
 
 So the lesson is simple. Before you trust a piece of paper that says *here*, find out where *here* is, and ask somebody who has been.
