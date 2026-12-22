@@ -4,6 +4,12 @@ title:  "Half a Walnut Shell"
 subtitle: "The story of the smallpox experiment at Newgate prison, 1721 to 1724: the six prisoners who let a surgeon put the disease into their arms in exchange for their freedom, the one of them it could not touch, and the six servants the experiment had not asked about."
 date:   2026-12-21 14:00:00 +0000
 young: young/half-a-walnut-shell.md
+audio: https://audio.journalsofexperiments.com/half-a-walnut-shell.mp3
+audio_length: 17207986
+audio_duration: "35:50"
+audio_young: https://audio.journalsofexperiments.com/half-a-walnut-shell-young.mp3
+audio_young_length: 7507805
+audio_young_duration: "15:38"
 categories: [experiments]
 comments: false
 ---
