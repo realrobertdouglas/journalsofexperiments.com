@@ -4,6 +4,12 @@ title:  "Two Water Cans"
 subtitle: "The story of the Bradley live-fire tests, 1984 to 1987: the troop carrier that was shot at with its fuel and ammunition aboard, and the argument over who should choose where the shots went."
 date:   2026-12-21 00:00:00 +0000
 young: young/two-water-cans.md
+audio: https://audio.journalsofexperiments.com/two-water-cans.mp3
+audio_length: 18166056
+audio_duration: "37:50"
+audio_young: https://audio.journalsofexperiments.com/two-water-cans-young.mp3
+audio_young_length: 8213780
+audio_young_duration: "17:06"
 categories: [experiments]
 comments: false
 ---
