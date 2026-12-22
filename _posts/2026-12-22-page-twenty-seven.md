@@ -4,6 +4,12 @@ title:  "Page Twenty-Seven"
 subtitle: "The story of the Tuskegee syphilis study, 1932 to 1972: the men in Alabama who were told they were being treated, and the page on which the doctors who watched them printed that treatment prolongs life."
 date:   2026-12-22 02:00:00 +0000
 young: young/page-twenty-seven.md
+audio: https://audio.journalsofexperiments.com/page-twenty-seven.mp3
+audio_length: 16872174
+audio_duration: "35:08"
+audio_young: https://audio.journalsofexperiments.com/page-twenty-seven-young.mp3
+audio_young_length: 7509529
+audio_young_duration: "15:38"
 categories: [experiments]
 comments: false
 ---
