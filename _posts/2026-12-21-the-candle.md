@@ -143,7 +143,7 @@ On the candle there was nothing left to dispute. "Has there been a recommendatio
 
 ## After
 
-A bulletin had gone to every operating reactor in the country on the Monday after the fire. Inspectors then went to look at the walls of the other 51 plants. At 38 of them they found the fire barriers short of what had been promised: missing, or made of the wrong thing, or opened for some reason and never closed.
+A bulletin had gone to every operating reactor in the country on the Monday after the fire. Inspectors then went to look at the walls of the other 51 plants. At 38 of them they found fire barriers that did not meet the plant's own requirements: missing, or made of the wrong thing, or opened for some reason and never closed.
 
 The fuel was taken out of both the Browns Ferry units while they were mended. Some 9,500 separate conductors had been involved, and nearly half were replaced from end to end. The burned insulation had spread a chloride-bearing soot through the building, and it had to be dry-cleaned off and then washed off with detergent. Unit 2 went back to work on 10 September 1976 and Unit 1 a fortnight later, after eighteen months.
 
