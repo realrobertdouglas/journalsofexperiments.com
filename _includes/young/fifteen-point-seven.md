@@ -153,7 +153,7 @@ What does this story teach? A few plain things.
 
 **Ask what you will do while you wait.** It was sensible to ask experts to study the number. But the study was going to take years, and in all those years the pumps and the generators stayed where they were. People asked what could be done in the meantime. Nobody decided.
 
-**Have more than one kind of protection.** Most of the generators needed the same pumps by the sea, so when the pumps stopped, they all stopped. The one that went on working was a little different. It did not need the pumps, and its switches stayed dry.
+**Have more than one kind of protection.** Ten of the thirteen generators were alike. They stood in basements, and they needed pumps by the sea. The wave stopped all ten. The one that went on working was different. It stood above the ground, it did not need the pumps, and its switches stayed dry.
 
 **Pass on bad news, even when you are not sure of it.** You can say that you are not sure. Then other people can help you think.
 
