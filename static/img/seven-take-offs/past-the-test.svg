@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 960" width="1600" height="960" font-family="Roboto Condensed, Helvetica Neue, Arial, sans-serif">
 <rect width="1600" height="960" fill="#ffffff"/><rect x="0.5" y="0.5" width="1599" height="959" fill="none" stroke="#bbbbbb"/>
 <text x="60" y="82" font-size="42" font-weight="700" fill="#0b0b0b">How far past its heaviest trial each aeroplane was loaded</text>
-<rect x="60" y="116" width="30" height="24" fill="#8a8983"/><text x="102" y="138" font-size="28" fill="#333330">heaviest weight it had lifted in a trial (set equal for all five)</text>
-<rect x="850" y="116" width="30" height="24" fill="#eb6834"/><text x="892" y="138" font-size="28" fill="#333330">weight added for the long flight</text>
+<rect x="60" y="116" width="30" height="24" fill="#8a8983"/><text x="102" y="138" font-size="28" fill="#333330">heaviest trial reported (set equal for all five)</text>
+<rect x="740" y="116" width="30" height="24" fill="#eb6834"/><text x="782" y="138" font-size="28" fill="#333330">weight added for the long flight</text>
 <text x="60" y="226" font-size="34" font-weight="700" fill="#0b0b0b">Sikorsky S-35</text>
 <text x="60" y="260" font-size="25" fill="#52514e">21 September 1926:</text><text x="60" y="290" font-size="25" fill="#52514e">burned at Roosevelt Field</text>
 <rect x="600" y="200" width="610" height="56" fill="#8a8983"/>

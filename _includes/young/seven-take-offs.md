@@ -16,7 +16,7 @@ Most experiments are run by a scientist. This one was run by a prize.
 
 A prize is a clever way to get something done. One person asks the question and puts up the money. Then other people, all over the world, try to find the answer.
 
-The person who asked was Raymond Orteig. He was born in France and came to New York in 1882. By 1919 he owned two hotels there. During the First World War he met many French pilots, and he became very interested in flying. So on May 22nd 1919 he wrote a letter to a flying club in New York. He offered $25,000 to the first pilot to fly between New York and Paris, in either direction, in one flight. The club could decide all the other details.
+The person who asked was Raymond Orteig. He was born in France and came to New York in 1882. By 1919 he owned two hotels there. Just after the First World War he met many French pilots in New York, and he became very interested in flying. So on May 22nd 1919 he wrote a letter to a flying club in New York. He offered $25,000 to the first pilot to fly between New York and Paris, in either direction, in one flight. The club could decide all the other details.
 
 These are the people in this story who tried.
 
@@ -32,7 +32,7 @@ And Charles Lindbergh was twenty-five years old. He flew an aeroplane that carri
 
 The question sounds simple. Can an aeroplane fly from New York to Paris without stopping?
 
-It is about 3,600 miles. In 1919 that was more than twice as far as any aeroplane had ever flown in one go. So the answer in 1919 was no.
+It is about 3,600 miles. In May 1919 that was more than twice as far as any aeroplane had ever flown in one go. So the answer was no.
 
 But Orteig and the club had two ideas about how a prize would change that.
 
@@ -57,7 +57,7 @@ There was one thing the form did not ask. It did not ask whether the aeroplane h
   <figcaption>The form for entering the competition. Nobody has filled this one in. Missouri Historical Society, by way of the Digital Public Library of America; no known copyright restrictions.</figcaption>
 </figure>
 
-Why does that matter? Because to fly a long way you need a lot of petrol, and petrol is heavy. In these aeroplanes more than half of the weight was petrol.
+Why does that matter? Because to fly a long way you need a lot of petrol, and petrol is heavy. In these aeroplanes the petrol weighed about as much as everything else put together.
 
 That means the hardest moment came right at the start. As an aeroplane flies, it burns its petrol and gets lighter. It would be heaviest of all in the first minute, when it had to leave the ground. If it could not go fast enough before the end of the field, it would crash with its tanks full.
 
@@ -67,22 +67,22 @@ And that was difficult to practise. You could practise flying for a long time. Y
 
 Fonck's aeroplane was called the S-35. It was built by Igor Sikorsky. It had three engines, and it was very big.
 
-They tested it with 20,000 pounds. Sikorsky had worked out beforehand that it would leave the ground after twenty-one seconds. It took exactly twenty-one seconds.
+One day they tested it with 16,000 pounds. It left the ground after twelve seconds, which was better than they had expected. Another day they tested it with 20,000 pounds. Sikorsky had worked out beforehand that it would take twenty-one seconds. It took exactly twenty-one seconds.
 
-Everyone was pleased. If the sum was right for 20,000 pounds, they thought, it would be right for 28,000 pounds as well. The sum said that it would take about fifty seconds, and that there was plenty of room.
+The pilots were pleased. If the sum was right for 20,000 pounds, they thought, it would be right for 28,000 pounds as well. The sum said that it would take about fifty seconds, and that there was plenty of room.
 
-There was one more problem. The aeroplane was now so heavy that it needed four extra wheels. Those wheels were supposed to have a test flight of their own, but when the time came the aeroplane flew without them.
+There was one more problem. The aeroplane was now so heavy that it needed four extra wheels. Those wheels were supposed to have a test flight of their own, but when the time came the aeroplane flew without them. The sum could not help with that. It was a sum about weight and wings and engines. There were no wheels in it.
 
 <figure>
   <img src="/static/img/seven-take-offs/s-35-bare.jpg" alt="A very wide aeroplane with two pairs of wings on a grass field, with a dozen men working round its wheels">
   <figcaption>The S-35 in 1926, before it was finished. Look how small the men are beside it. Spaarnestad Photo, public domain.</figcaption>
 </figure>
 
-On September 21st Fonck started down the field. The aeroplane went over a bump, and one of the extra wheels came off. Then others came off. The tail dragged along the ground. It went faster, but not fast enough to fly, and by then it was going too fast to stop. At the end of the field there was a steep bank. The aeroplane went over it and caught fire.
+On September 21st Fonck started down the field. The aeroplane went over a bump, and one of the extra wheels came off. Then others came off, and they broke part of the rudder, which is what a pilot steers with. The tail dragged along the ground nearly all the way. It went faster, but not fast enough to fly, and by then it was going too fast to stop. At the end of the field there was a steep bank. The aeroplane went over it and caught fire.
 
 Fonck and one of his crew got out. The other two men, Charles Clavier and Jacob Islamoff, were killed.
 
-Did everybody learn something useful, as the club had hoped? There was an official inquiry. It said that the crash was an accident and that nobody was to blame. A newspaper noticed that the inquiry had hardly talked about the weight at all.
+Did everybody learn something useful, as the club had hoped? Some people said that the aeroplane was too heavy. Some said that it was the wheels, or the wind, or the tail. There was an official inquiry. It said that the crash was an accident and that nobody was to blame. So nobody ever found out whether the sum was right.
 
 ## What it looked like from inside
 
@@ -96,11 +96,11 @@ He had a rule for the test, too. He chose a spot on the field. If the wheels wer
 
 The next morning Davis and Wooster started down the field. They came to the spot. The wheels were still on the ground, and they did not stop.
 
-Why not? We cannot ask them. But think how it must be. You are going very fast, and the aeroplane is almost flying. You feel that it will go up in one more second. And they were right, because it did go up. It is very hard to stop when you think you have nearly done it.
+Why not? We cannot ask them, and nobody knows. But it is always hard to stop when a thing is nearly done. An aeroplane that is about to fly gets lighter on its wheels every second, so one more second looks like enough. This time it was enough. The aeroplane went up.
 
 But it was too heavy to climb well. There were trees in front of them. They turned to go round the trees, and an aeroplane needs more strength from its wings to turn. It sank down into a marsh. Both men were killed.
 
-They had tested the aeroplane at 13,000 pounds. That morning it weighed 17,000.
+The heaviest test in the newspapers had been at 13,000 pounds. That morning the aeroplane weighed 17,000. And the experts told the newspapers that there was no clear lesson to be learned from it.
 
 Twelve days later, on May 8th 1927, it was the turn of Nungesser and Coli, in Paris. Their aeroplane was painted white and was called the White Bird. They had never tried it full either. Nungesser said that he would stop if it was not flying after 1,000 metres. It ran and ran. After 800 metres it slowly went up.
 
@@ -110,7 +110,7 @@ Now six men were dead, in less than eight months, and nobody had won the prize.
 
 ## What happened
 
-At about the same time, in California, Charles Lindbergh was doing something rather dull. He was taking off and landing, taking off and landing, all day long.
+At about the same time, in California, Charles Lindbergh was doing something rather dull. He was taking off and landing, taking off and landing, again and again, until it was dark.
 
 Lindbergh had thought hard about weight. The others had big crews or big aeroplanes. He wanted a small one with one engine, and he decided to go alone, so that he could carry petrol where a second man would have been. His aeroplane was called the Spirit of St. Louis. The engineer who designed it was Donald Hall.
 
@@ -123,15 +123,15 @@ Then Hall drew a picture of it. He put a small circle on squared paper for each 
   <figcaption>Donald Hall's drawing. The higher up the paper, the heavier the aeroplane. The further to the right, the longer it ran. The seven circles are the seven take-offs. National Advisory Committee for Aeronautics, public domain.</figcaption>
 </figure>
 
-Look at the line. It bends. Each time they added weight, the aeroplane needed more extra room than the time before. If you have only one circle, you cannot see that. With seven you can.
+Look at the line. It bends. The first time they added weight, the aeroplane needed 58 more feet. The last time, it needed 223 more feet. If you have only one or two circles, it is hard to see a bend. With seven you can.
 
-Now look at where the circles stop. After that the line goes on by itself. That part was not measured. It was a sum, just like Sikorsky's.
+Now look at where the circles stop. After that the line goes on by itself. That part was not measured. It is a kind of guess, just as Sikorsky's sum was.
 
-Lindbergh's aeroplane would weigh 5,250 pounds when he left for Paris, and that is past the last circle. So he was going to take a chance too. But he had made the chance smaller. Fonck's aeroplane was loaded with 40 per cent more than it had ever lifted. The White Bird was loaded with about 42 per cent more, and Davis's with about 31 per cent more. Lindbergh's was loaded with 25 per cent more.
+Lindbergh's aeroplane would weigh 5,250 pounds when he left for Paris, and that is past the last circle. So he was going to take a chance too. But he had made the chance smaller. Fonck's aeroplane was loaded with 40 per cent more than it had lifted in any test. The White Bird was loaded with about 42 per cent more, and Davis's with about 31 per cent more. Lindbergh's was loaded with 25 per cent more.
 
 <figure>
   <img src="/static/img/seven-take-offs/past-the-test.svg" alt="Bar chart of five aeroplanes showing how much weight was added beyond the heaviest test: S-35 40 per cent, American Legion 31 per cent, White Bird 42 per cent, Spirit of St. Louis 25 per cent, Columbia 8 per cent">
-  <figcaption>The grey part is the most each aeroplane had lifted in a test. The orange part is what was added for the long flight. The American Legion was Davis's aeroplane. Drawn for this entry.</figcaption>
+  <figcaption>The grey part is the most each aeroplane had lifted in a test. The orange part is what was added for the long flight. The American Legion was Davis's aeroplane. The Columbia flew from New York to Germany two weeks after Lindbergh. Drawn for this entry.</figcaption>
 </figure>
 
 On May 20th 1927 he was ready. It had rained in the night and the field was soft and muddy. No test had been done in mud. He started from the edge of the same bank where Fonck's aeroplane had burned.
@@ -146,7 +146,7 @@ On June 16th 1927 Orteig gave Lindbergh his prize. That same evening Lindbergh m
 
 That was the question that was not on the form.
 
-Two months later there was another race, from California to Hawaii. This time there was a committee. It checked that every aeroplane had enough petrol to get there, with some to spare. But two of the aeroplanes crashed on the runway, and others were lost over the sea. Ten people died, counting the ones who were killed getting ready and two who went out to search.
+Two months later there was a race from California to Hawaii, for another prize. This one had a committee. It checked that every aeroplane had enough petrol to get there, with some to spare. The government's experts said that everybody needed two more weeks to get ready. They got four days. Two of the aeroplanes crashed on the runway, and others were lost over the sea. Ten people died, counting the ones who were killed getting ready and two who went out to search.
 
 The White Bird has never been found. But you can still see its wheels, the ones that were dropped after it took off. They are in a museum at Le Bourget, the airfield where the flight began.
 
@@ -163,12 +163,12 @@ What does this story teach? A few plain things.
 
 **Look at what the rules forget to ask.** The rules made sure that nobody could cheat about landing. They did not ask whether the aeroplane could take off. Four of the six men who died never got far from the airfield.
 
-**One right answer is not enough.** Sikorsky's sum was perfect at 20,000 pounds, and that made everybody trust it at 28,000. A sum can be right in one place and wrong in another.
+**A sum only knows what you put in it.** Sikorsky's sum was perfect at 20,000 pounds, and it may even have been right at 28,000. But it was about lifting, and the thing that broke was a wheel. When you have worked something out, ask what you left out.
 
 **Take small steps.** Davis had the right idea, and he was brave and careful. But his last step was a very big one. When you are testing something dangerous, the last step should be the smallest.
 
 **Decide when you will stop, and then stop.** It is easy to choose the spot before you start. It is much harder when you are rushing past it and you think you are nearly there.
 
-**Write it down.** Lindbergh was lucky as well as careful. But he had seven circles on a piece of paper, and he knew exactly where they ended.
+**Write it down.** Lindbergh was lucky as well as careful. But he had measured seven times, and he knew exactly where his measuring ended.
 
 So the lesson is simple. Find out how far you have really tested a thing. After that you are guessing, so make the guess as small as you can.
