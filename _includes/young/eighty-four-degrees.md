@@ -6,9 +6,9 @@ Late one night in March 1970, in Florida, somebody was watching a temperature on
 
 The temperature came from inside a tank. The tank was in the side of a spacecraft, and the spacecraft was on top of a rocket, and the rocket was going to the Moon in two weeks. In the tank was liquid oxygen, which is so cold that it boils at almost 300 degrees below zero on the Fahrenheit scale Americans use. The oxygen was not wanted any more that night, and it would not come out. So the people at the launch pad had switched on two electric heaters inside the tank, to boil it away.
 
-For three hours the number climbed. Then, at ten minutes to one in the morning on March 28th 1970, it reached 84 degrees Fahrenheit and stopped. That is as warm as a hot summer day. The number stayed at 84, perfectly steady. The people watching thought that was good. It looked as if the tank had reached a safe temperature and was staying there.
+For three hours the number climbed. Then, at ten minutes to one in the morning on March 28th 1970, it reached 84 degrees Fahrenheit and stopped. That is as warm as a hot summer day. The number stayed at 84, perfectly steady. One of the leaders of the Moon programme said later that the people watching thought this was good. It looked to them as if the tank had reached a safe temperature and was staying there.
 
-But 84 was not how hot the tank was. It was the highest number the gauge could show. Inside the tank, parts of the heater were on their way to about a thousand degrees.
+But 84 was not how hot the tank was. It was the highest number the gauge could show. Inside the tank, parts of the heater were probably on their way to about a thousand degrees.
 
 ## The people and the plan
 
@@ -60,7 +60,7 @@ You can see what the thermometer said in this chart. The middle line is the temp
   <figcaption>The night of March 27th to 28th 1970. The middle line is the temperature. When it goes flat, the tank is still getting hotter, but the gauge has run out of numbers. NASA, 1970. Public domain.</figcaption>
 </figure>
 
-The gauge had been made to show temperatures up to about 80 degrees, because the oxygen was never supposed to be hotter than that. And the switches were supposed to open at about 80 degrees. So the gauge stopped at just the place where the switches should have started to work. If the switches were working, the line would go up to about 80 and stay there. If the switches had melted shut, the line would go up to about 80 and stay there too. Nobody could tell the difference by looking at it.
+The gauge had been made to show temperatures up to about 80 degrees, because the oxygen was never supposed to be hotter than that. And the switches were supposed to open at about 80 degrees. So the gauge stopped at just the place where the switches should have started to work. If the switches were working, you might expect the line to go up to about 80 and stay there. If the switches had melted shut, the line would go up to about 80 and stay there too. Nobody could tell the difference by looking at it.
 
 There was another instrument that could have told them. On the panel that ran the heaters was a dial that showed how much electricity was flowing. If the switches had been opening and closing, that needle would have dropped to nothing and jumped back again and again. That night it must have stayed still. Nobody had been told to look at it.
 
@@ -68,7 +68,7 @@ The heaters stayed on for more than eight hours. At six in the morning the tank 
 
 ## Seven questions
 
-The people in charge were careful. That weekend they made a list of seven questions that had to be answered before the tank could fly. Most of them were about the loose piece of pipe. They tested the tank to see if it would fill, and it did. They worked out whether the loose piece could make a dangerous spark, and the spark would have been far too small. They took another tank apart to look at it. Changing the tank for a new one would have taken about two days of difficult work, and something else might have been broken.
+The people in charge were careful. That weekend they made a list of seven questions that had to be answered before the tank could fly. Most of them were about the loose piece of pipe. They tested the tank to see if it would fill, and it did. They tested whether the loose piece could make a dangerous spark, and the spark was far too small. They took another tank apart to look at it. Changing the tank for a new one would have taken about two days of difficult work, and something else might have been broken.
 
 But the two managers who led the work in Florida and in Houston were never told that the heaters had been on for eight hours. Some people in California did know. They had been told in a long telephone call. But nobody brought it up when the decision was being made. The managers were not told about the missed bolt either.
 
@@ -82,7 +82,7 @@ On the evening of April 13th, Houston asked the crew to switch on the fans and s
 
 Inside tank number two, a bare wire very probably touched metal and made a spark, and the plastic caught fire. The fire crept along the wires for about a minute and a half. Then it burned through the top of the tank. The oxygen burst out all at once and blew a whole panel off the side of the spacecraft.
 
-The crew heard a bang. "Houston," said Lovell, "we've had a problem." A few minutes later he looked out of a window and saw gas streaming away into space. It was the oxygen from the other tank. The explosion had made that one leak too.
+The crew heard a bang. "Houston," said Lovell, "we've had a problem." Thirteen minutes later he looked out of a window and saw gas streaming away into space. It was the oxygen from the other tank. The explosion had made that one leak too.
 
 They were about 200,000 miles from home, and soon they would have no electricity and no oxygen in the main part of their spacecraft. They climbed into the lunar module, the small lander that was meant to take two men down to the Moon. The three of them used it as a lifeboat. They went around the Moon without landing and came home. On April 17th 1970 they splashed down in the Pacific Ocean, all three alive.
 
@@ -104,7 +104,7 @@ After a little while the heater began to get just as hot as before. They stopped
   <figcaption>The inside of one of the switches after the test in Houston. The arm at the top and the post below should come apart. They have melted together. NASA, June 1970. Public domain.</figcaption>
 </figure>
 
-Even after the accident, the people looking for the cause had expected the switches to work.
+Even after the accident, some of the people looking for the cause had expected the switches to work.
 
 A report came out in June 1970. It did not blame any one person. The head of NASA, Thomas Paine, said that they would probably never find one person who could be called "the villain of Apollo 13." Many small things had gone wrong, one after another, and each of them had looked all right to the people who did it.
 
@@ -118,7 +118,7 @@ What does this story teach? A few plain things.
 
 **When a gauge stops, ask why.** A bathroom scale that goes up to 100 kilograms will say 100 for a big man and 100 for a horse. The gauge on the tank went up to 84. When it said 84, all it meant was "84 or more." A number at the very end of the scale is not an answer. It is the gauge telling you that it cannot see any further.
 
-**Look for the thing everybody believes.** They asked seven careful questions and got seven true answers. The question that mattered was not on the list, because everyone already knew the answer. The switches will protect it, they said. Nobody had ever checked.
+**Look for the thing everybody believes.** They asked seven careful questions and worked through every one. The question that mattered was not on the list, because everyone already knew the answer. The switches will protect it, they said. Nobody had ever checked.
 
 **A test only proves what it tests.** The switches passed a test with a lamp, and a test in an oven, and flew in space again and again. Those tests were real. But not one of them asked the switch to do the hard thing, which was to open at 65 volts.
 
