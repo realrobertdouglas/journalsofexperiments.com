@@ -13,7 +13,7 @@ The older chemist, Martin Fleischmann, did not want to say. "We really do not wi
   <figcaption>The question and the answer, as they were printed. "Light" water is ordinary water. United States House of Representatives, 1989, via archive.org; public domain.</figcaption>
 </figure>
 
-It was a good question. It may have been the best question anyone asked them. This is the story of why.
+It was a better question than it sounded. This is the story of why.
 
 ## Who ran it
 
@@ -63,13 +63,17 @@ People all over the world tried to copy the experiment. At a university in Calif
 
 On that very first day they set up two cells: one with heavy water, and one with ordinary water. The second one was their control.
 
+Other scientists soon asked Pons and Fleischmann whether they had a second flask like that. On March 31st, eight days after the announcement, Fleischmann gave a talk at a great laboratory in Switzerland called CERN. The head of the laboratory asked him: "Have you replaced deuterated water with ordinary water?" (Deuterated water is another name for heavy water.) They were doing it just now, Fleischmann said, and hoped to have the answer very soon. They had not done it before because it ruined the metal rods, and they did not have much money.
+
+It was a fair answer. So people waited to hear.
+
 In Utah, things moved fast. On April 7th, fifteen days after the announcement, the state voted to spend five million dollars on cold fusion. The university hoped the government in Washington would give 25 million more.
 
-But scientists kept asking about the ordinary water. The day after Mr Packard's question, a famous science magazine called *Nature* asked it too. If the two men had talked about their work with other scientists first, it said, somebody would surely have asked: "Have you tried it with ordinary water?"
+But scientists kept asking about the ordinary water. The day after Mr Packard's question, the editor of a famous science magazine called *Nature* wrote about it. If the two men had talked about their work with other scientists first, he said, somebody would surely have asked: "Have you tried it with ordinary water?"
 
-Harold Furth asked it as well, in front of the same committee, later on the same day as Mr Packard. If he were Sherlock Holmes, he said, he would call this "The Case of the Missing Control Experiment". He was careful to be fair. Perhaps they had done the control, he said. It just had not been "laid on the table".
+Harold Furth talked about it as well, in front of the same committee, later on the same day as Mr Packard. If he were Sherlock Holmes, he said, he would call this "The Case of the Missing Control Experiment". He was careful to be fair. Perhaps they had done the control, he said. It just had not been "laid on the table".
 
-In June, Fleischmann wrote a letter to the committee. They had tested other things, he said, such as platinum in place of palladium, and those gave no extra heat. But he was still not able to talk about ordinary water. He did not say why. Furth had wondered whether lawyers had told him to keep quiet, because of patents. A patent is a paper that says an invention belongs to you.
+In June, Fleischmann wrote a letter to the committee. They had tested other things, he said, such as platinum in place of palladium, and those gave no extra heat. But he was still not able to talk about ordinary water. This time he did not say why. Furth had wondered whether lawyers had told him to keep quiet, because of patents. A patent is a paper that says an invention belongs to you.
 
 ## What it looked like from inside
 
@@ -79,7 +83,7 @@ At Caltech, they wanted it to be true. "We believed in cold fusion 100 percent,"
 
 To make an exact copy of the Utah flask they used photographs from a newspaper. Pons was holding the flask in his hand. "We used Pons's finger for scale," one of them said. In their copy they put thermometers in several places. The places did not all have the same temperature.
 
-They looked for neutrons too, with a detector far better than the one in Utah. The physicists made bets with the chemists, for pennies, on what the counter would show next. One physicist always bet that there would be nothing new. He always won.
+They looked for neutrons too, with a detector far better than the one in Utah. One of the physicists made bets with the chemists, for pennies, on what the counter would show next. He always bet that there would be nothing new. He always won.
 
 ## What happened
 
@@ -90,13 +94,13 @@ Then came the most careful test of all. It was done in England, at a big laborat
 What do you think they found? The flasks of heavy water came out a tiny bit warm. The flasks of ordinary water came out a tiny bit cool. There was a difference!
 
 <figure>
-  <img src="/static/img/ordinary-water/sixteen-cells.jpg" alt="A chart of sixteen cells in eight pairs. Each pair has an orange dot for heavy water and a blue dot for ordinary water, with wide lines through both. The orange dots lie mostly a little to the right of zero, the blue mostly a little to the left, and nearly all the lines overlap">
-  <figcaption>Harwell's sixteen flasks. Each dot is one flask. The lines show how much its readings jumped about. The dots are different, but the lines are so wide that they nearly all overlap. Drawn for this entry from the team's report in <em>Nature</em>, 1989.</figcaption>
+  <img src="/static/img/ordinary-water/sixteen-cells.jpg" alt="A chart of sixteen cells in eight pairs. Each pair has an orange dot for heavy water and a blue dot for ordinary water, with wide lines through both. The orange dots lie mostly a little to the right of zero, the blue mostly a little to the left, and in every pair the two lines overlap">
+  <figcaption>Harwell's sixteen flasks. Each dot is one flask. The lines show how much its readings jumped about. The dots are different, but the lines are so wide that in every pair they overlap. Drawn for this entry from the team's report in <em>Nature</em>, 1989.</figcaption>
 </figure>
 
 They could have shouted that cold fusion was real. They did not. The difference was about as small as the mistakes that this kind of flask could make. So they measured again with better instruments that did not have the weak spots. The extra heat was not there.
 
-The United States government asked a group of scientists to look at everything. They visited six laboratories. In none of them did they see a flask that was making extra heat on that day. In November 1989 they wrote a report, with a table of everyone who had measured the heat. One column was for controls. Beside the first name on the list, the University of Utah, there was one word: "none".
+The United States government asked a group of scientists to look at everything. They visited six laboratories. In none of them did they see a flask that was making extra heat on that day. In November 1989 they wrote a report, with a table of the measurements of heat that had been published. One column was for controls. Beside the first name on the list, the University of Utah, there was one word: "none". When the group visited Utah, Pons had told them about a test with ordinary water, and said that he would send them the results. But there was nothing in print.
 
 <figure>
   <img src="/static/img/ordinary-water/controls-none.jpg" alt="A typed table headed Summary of Calorimetric Result, groups observing excess heat, with five rows. The controls column reads none for the University of Utah and H2O or Pt for the other four">
@@ -121,7 +125,7 @@ What does this story teach? A few plain things.
 
 **Do the boring test too.** The flask of ordinary water was the dull one. Nothing was supposed to happen in it. That is why it mattered. If you want to know what made something happen, try it again with that one thing left out.
 
-**Show people your test.** Perhaps Pons and Fleischmann had done it all along. But nobody else could tell, because they would not say. A test you keep to yourself cannot help anyone believe you.
+**Show people your test.** First Pons and Fleischmann said that the test was being done. Then they said that they could not talk about it. Nobody else could tell what it had shown. A test you keep to yourself cannot help anyone believe you.
 
 **A big surprise does not prove your reason for it.** They thought the heat was so great that it had to be fusion. But first they had to be sure that the heat was really there.
 
