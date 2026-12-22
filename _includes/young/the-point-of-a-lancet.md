@@ -83,7 +83,7 @@ Think about how hard that was. If he had the wart disease, he would almost certa
 
 The next day a doctor came with a microscope and counted the red cells in his blood. Red cells carry oxygen round the body. A healthy person has four or five million of them in a drop the size of a pinhead. Carrión had about one million.
 
-Here was the number that he had never been able to find.
+Here was the number that he had wished for in his notes.
 
 <figure>
   <img src="/static/img/the-point-of-a-lancet/page-46-1886.jpg" alt="A page of Spanish text numbered 46, from a book printed in 1886">
