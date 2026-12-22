@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1180" width="1600" height="1180" font-family="Georgia, 'Times New Roman', serif">
+<title>Two descents, February and April 1967</title>
+<rect width="1600" height="1180" fill="#fdfcf8"/>
+<defs><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b5452c"/></marker><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2b2b2b"/></marker></defs>
+<text x="800.0" y="58" font-size="52" fill="#2b2b2b" text-anchor="middle" font-weight="bold" font-style="normal">The same moment in two flights</text>
+<text x="800.0" y="108" font-size="35" fill="#6b6b6b" text-anchor="middle" font-weight="normal" font-style="normal">About 9.5 kilometres up. The lid is off, and the braking parachute is pulling.</text>
+<path d="M250 420 L550 420 C615 510 675 700 685 870 Q400 990 115 870 C125 700 185 510 250 420 Z" fill="#f3f6f8" stroke="#2b2b2b" stroke-width="7" stroke-linejoin="round"/>
+<path d="M325 420 L325 660 L475 660 L475 420 Z" fill="#f3f6f8" stroke="none"/>
+<path d="M325 420 L325 660 L475 660 L475 420" fill="none" stroke="#2b2b2b" stroke-width="5"/>
+<line x1="328" y1="420" x2="472" y2="420" stroke="#f3f6f8" stroke-width="9"/>
+<rect x="337" y="342" width="126" height="196" rx="14" fill="#e2b96a" stroke="#2b2b2b" stroke-width="3"/>
+<line x1="400" y1="342" x2="400" y2="262" stroke="#2b2b2b" stroke-width="3"/>
+<path d="M305 212 Q400 128 495 212 Q400 190 305 212 Z" fill="#ffffff" stroke="#2b2b2b" stroke-width="4"/>
+<line x1="305" y1="212" x2="400" y2="262" stroke="#2b2b2b" stroke-width="2"/>
+<line x1="352" y1="201" x2="400" y2="262" stroke="#2b2b2b" stroke-width="2"/>
+<line x1="448" y1="201" x2="400" y2="262" stroke="#2b2b2b" stroke-width="2"/>
+<line x1="495" y1="212" x2="400" y2="262" stroke="#2b2b2b" stroke-width="2"/>
+<text x="518" y="190" font-size="32" fill="#6b6b6b" text-anchor="start" font-weight="normal" font-style="normal">braking parachute</text>
+<path d="M348 916 L452 916 L440 946 L360 946 Z" fill="#fdfcf8" stroke="none"/>
+<path d="M348 912 L360 944 M452 912 L440 944" stroke="#2b2b2b" stroke-width="5" fill="none"/>
+<line x1="400" y1="880" x2="400" y2="985" stroke="#2b2b2b" stroke-width="4" marker-end="url(#k)"/>
+<path d="M1050 420 L1350 420 C1415 510 1475 700 1485 870 Q1200 990 915 870 C925 700 985 510 1050 420 Z" fill="#c9dcea" stroke="#2b2b2b" stroke-width="7" stroke-linejoin="round"/>
+<path d="M1125 420 C1159 500 1159 580 1133 660 Q1200 634 1267 660 C1241 580 1241 500 1275 420 Z" fill="#f3f6f8" stroke="none"/>
+<path d="M1125 420 C1159 500 1159 580 1133 660 Q1200 634 1267 660 C1241 580 1241 500 1275 420" fill="none" stroke="#2b2b2b" stroke-width="5"/>
+<line x1="1128" y1="420" x2="1272" y2="420" stroke="#f3f6f8" stroke-width="9"/>
+<path d="M1147 454 C1163 510 1163 580 1143 648 Q1200 628 1257 648 C1237 580 1237 510 1253 454 Z" fill="#e2b96a" stroke="#2b2b2b" stroke-width="3"/>
+<line x1="1200" y1="454" x2="1200" y2="262" stroke="#2b2b2b" stroke-width="3"/>
+<path d="M1105 212 Q1200 128 1295 212 Q1200 190 1105 212 Z" fill="#ffffff" stroke="#2b2b2b" stroke-width="4"/>
+<line x1="1105" y1="212" x2="1200" y2="262" stroke="#2b2b2b" stroke-width="2"/>
+<line x1="1152" y1="201" x2="1200" y2="262" stroke="#2b2b2b" stroke-width="2"/>
+<line x1="1248" y1="201" x2="1200" y2="262" stroke="#2b2b2b" stroke-width="2"/>
+<line x1="1295" y1="212" x2="1200" y2="262" stroke="#2b2b2b" stroke-width="2"/>
+<text x="1318" y="190" font-size="32" fill="#6b6b6b" text-anchor="start" font-weight="normal" font-style="normal">braking parachute</text>
+<line x1="1028" y1="490" x2="1138" y2="490" stroke="#b5452c" stroke-width="6" marker-end="url(#r)"/>
+<line x1="1372" y1="490" x2="1262" y2="490" stroke="#b5452c" stroke-width="6" marker-end="url(#r)"/>
+<line x1="1028" y1="545" x2="1138" y2="545" stroke="#b5452c" stroke-width="6" marker-end="url(#r)"/>
+<line x1="1372" y1="545" x2="1262" y2="545" stroke="#b5452c" stroke-width="6" marker-end="url(#r)"/>
+<line x1="1028" y1="600" x2="1138" y2="600" stroke="#b5452c" stroke-width="6" marker-end="url(#r)"/>
+<line x1="1372" y1="600" x2="1262" y2="600" stroke="#b5452c" stroke-width="6" marker-end="url(#r)"/>
+<line x1="1200" y1="712" x2="1200" y2="656" stroke="#b5452c" stroke-width="6" marker-end="url(#r)"/>
+<line x1="800" y1="140" x2="800" y2="1140" stroke="#cfcabb" stroke-width="2"/>
+<text x="400" y="760" font-size="40" fill="#2b2b2b" text-anchor="middle" font-weight="bold" font-style="normal">cabin: air gone</text>
+<text x="400" y="802" font-size="34" fill="#6b6b6b" text-anchor="middle">about the same</text>
+<text x="400" y="840" font-size="34" fill="#6b6b6b" text-anchor="middle">as outside</text>
+<text x="1200" y="760" font-size="40" fill="#2b2b2b" text-anchor="middle" font-weight="bold" font-style="normal">cabin: full of air</text>
+<text x="1200" y="802" font-size="34" fill="#b5452c" text-anchor="middle">0.67 atmosphere</text>
+<text x="1200" y="840" font-size="34" fill="#b5452c" text-anchor="middle">more than outside</text>
+<text x="560" y="370" font-size="32" fill="#6b6b6b" text-anchor="start" font-weight="normal" font-style="normal">main parachute</text>
+<text x="560" y="408" font-size="32" fill="#6b6b6b" text-anchor="start" font-weight="normal" font-style="normal">coming out</text>
+<text x="1360" y="370" font-size="32" fill="#6b6b6b" text-anchor="start" font-weight="normal" font-style="normal">main parachute</text>
+<text x="1360" y="408" font-size="32" fill="#b5452c" text-anchor="start" font-weight="normal" font-style="normal">held</text>
+<text x="470" y="1000" font-size="32" fill="#6b6b6b" text-anchor="start" font-weight="normal" font-style="normal">the hole</text>
+<text x="400" y="1072" font-size="44" fill="#2b2b2b" text-anchor="middle" font-weight="bold" font-style="normal">9 February 1967</text>
+<text x="400" y="1122" font-size="33" fill="#6b6b6b" text-anchor="middle" font-weight="normal" font-style="normal">third Soyuz (Kosmos 140), nobody aboard</text>
+<text x="1200" y="1072" font-size="44" fill="#2b2b2b" text-anchor="middle" font-weight="bold" font-style="normal">24 April 1967</text>
+<text x="1200" y="1122" font-size="33" fill="#6b6b6b" text-anchor="middle" font-weight="normal" font-style="normal">fourth Soyuz (Soyuz 1), the bottom mended</text>
+</svg>
