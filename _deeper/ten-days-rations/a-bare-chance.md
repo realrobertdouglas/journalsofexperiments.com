@@ -22,7 +22,7 @@ George Melville, an engineer of the Navy who had come out of the Arctic on foot 
 
 ## The answer
 
-The decision belonged to two Secretaries, Robert Lincoln of the War Department and William Chandler of the Navy. Schley and Soley say that they made it "after repeated consultations with the most competent and experienced advisers", and among those who advised against a voyage were men who had been in Smith Sound: George Tyson, who had drifted south on a floe from the *Polaris*, and the surgeon of an earlier relief expedition. On 15 September Mills sent two sentences to St John's. "Dispatches received. Expedition this year not considered advisable. Will ask for return of your party by naval vessel."
+The decision belonged to two Secretaries, Robert Lincoln of the War Department and William Chandler of the Navy. Schley and Soley say that they made it "after repeated consultations with the most competent and experienced advisers", and among those who advised against a voyage were men who had been in those waters: George Tyson, who had drifted south on a floe from the *Polaris*, and the surgeon of an earlier relief expedition. On 15 September Mills sent a short telegram to St John's. "Dispatches received. Expedition this year not considered advisable. Will ask for return of your party by naval vessel."
 
 Hazen went on telegraphing from the other side of the continent. His last message was dated 23 September. "What I want done requires no preparation," it said. "Time is more valuable than all else."
 
@@ -34,17 +34,17 @@ The case for the Secretaries came back with the relief ships in 1884. Schley had
 
 The case against them came from three directions.
 
-The first was the Danish weather office. Hazen's counsel obtained from Copenhagen the readings taken at Upernavik, one of the settlements that Schley had named. They gave a mean for October 1883 of 24.3 degrees above zero Fahrenheit, and for November of 15.8 above. Whatever had been said to Schley, the thermometer had not stood at 60 below that autumn.
+The first was the Danish weather office. Hazen's counsel obtained from Copenhagen the readings taken at Upernavik, one of the settlements that Schley had named. They were taken once a day, from October 1883 to April 1884. The mean for October was 24.3 degrees above zero Fahrenheit, and for November 15.8 above. In the whole table there is no reading as low as 40 below. Whatever had been said to Schley, the thermometer at Upernavik had not stood at 60 below for sixty days.
 
 The second was the sealing captains of St John's. Richard Pike had taken the *Proteus* up in 1881 and lost her in 1883, and had been thirty-five years in the ice. "I most unhesitatingly affirm," he stated in December 1884, that if a steamer such as the *Bear* or the *Neptune* had been sent "up to even September 20, Cape Sabine would have been reached without any trouble". Others from the port said the same. A ship could have been ready, they said, in forty-eight hours.
 
 The third was the evidence of the men who had been waiting for her. In the first days of November 1883 Sergeant Rice and Private Frederick stood on Cape Isabella, some miles south of the camp, and looked down Baffin Bay. They saw, Brainard wrote, "not a piece of ice capable of offering the slightest obstruction to a vessel".
 
-But Brainard did not say what Pike said. His letter, written for Hazen's side of the case, divides the question in two. "In my opinion a vessel would have encountered almost insuperable obstacles in endeavoring to attain our isolated position at Cape Sabine during the autumn of 1883." The ice there ran too fast and closed too often. What was practicable was Cape Isabella; there a ship could have come, and from there help could have reached them. He is the only one of them all who had stood in both places, and he is the only one who gives two answers.
+But Brainard did not say what Pike said. His letter, written for Hazen's side of the case, divides the question in two. "In my opinion a vessel would have encountered almost insuperable obstacles in endeavoring to attain our isolated position at Cape Sabine during the autumn of 1883." The ice there ran too fast and closed too often. What was practicable was Cape Isabella. A ship could have come there, he wrote, and so have given "efficient aid to our forlorn party". He had spent that autumn at Cape Sabine, and he gives two answers.
 
 ## Greely's sum
 
-Greely put his own view in 1886. "Had a stout sealer—and there were many available—left St. John, under a competent officer, within ten days after the return of the Yantic, the entire Lady Franklin Bay Expedition, in my opinion, would have safely returned." It was, he wrote, "a question of risking much and spending little to bring the party back safely that autumn, or venturing less and spending lavishly to return the dead the following year".
+Greely put his own view in 1886. "Had a stout sealer—and there were many available—left St. John, under a competent officer, within ten days after the return of the Yantic, the entire Lady Franklin Bay Expedition, in my opinion, would have safely returned." He had been more exact in December 1884, in a letter to Hazen: during October 1883 "young and constantly-forming ice" had ruled out a crossing from Littleton Island to Cape Sabine. The choice had been, he wrote in his book, "a question of risking much and spending little to bring the party back safely that autumn, or venturing less and spending lavishly to return the dead the following year".
 
 That is a judgment made with the end in view. In September 1883 the Secretaries had a bare chance in front of them, described as one by the officer who was willing to take it, and a second crew to lose.
 

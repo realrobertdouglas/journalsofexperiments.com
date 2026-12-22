@@ -27,17 +27,17 @@ This story is about a different question. How would they get home?
 
 ## The plan
 
-Greely thought about it as soon as he landed, in August 1881, and wrote the plan himself. It had two parts.
+The plan was made in Washington in June 1881, before they sailed, and Greely helped to make it. In August, when he had landed, he wrote two letters that filled in the rest. The plan had two parts.
 
-The first part was a ship. One would come in the summer of 1882, and if she could not get through the ice, another would come in 1883.
+The first part was a ship. One would come in the summer of 1882, and another in the summer of 1883.
 
-The second part was for the case that no ship came at all. Then the men would go south in boats, along the coast. The ships would have left small stores of food for them on the way. Each store would hold ten days' rations. A ration is one person's food for one day. The men would go from one store to the next, like stepping stones. At the end, near Littleton Island, there would be a house with people in it and enough food for the whole winter. The ship of 1883 was to bring that house.
+The second part was for the case that no ship got through the ice. Then the men would go south in boats, along the coast. The ships would have left small stores of food for them on the way. Each store would hold ten days' rations. A ration is one person's food for one day. The men would go from one store to the next, like stepping stones. At the end, near Littleton Island, there would be a house with people in it and enough food for the whole winter. The ship of 1883 was to bring that house.
 
 Greely's list was very careful. It gave the number of cans of milk and mutton and jam, and it said where each box should go. At the end he wrote that nobody should change anything. The people who came to help must do just what the letter said, because the men in the boats would be looking for the food in exactly those places.
 
-That was a good reason. But the letter had two holes in it. It did not say what a ship should do with the rest of her food if she had to turn back. And it did not say whether the ship with the house should unload it on the way north, before she went into the ice, or on the way home.
+That was a good reason. But the plan had two weak places. It did not say what a ship should do with the rest of her food if she had to turn back. And it said that the ship with the house should try to reach Greely first, and unload the house last, on her way home. The most important thing of all would be on board a ship in the ice for the whole summer.
 
-There was one more thing. The ice had been very easy in the summer of 1881. The *Proteus* had gone all the way up in eight days. A British expedition a few years before had needed twenty-eight days for the same water. Greely had seen one summer, and it was a lucky one.
+There was one more thing. The ice had been very easy in the summer of 1881. The *Proteus* had gone all the way up in eight days. A British expedition a few years before had needed twenty-eight days for the same water. The summer that Greely had seen was a lucky one.
 
 <figure>
   <img src="/static/img/ten-days-rations/smith-sound-map.jpg" alt="Map of Smith Sound, with Camp Clay and Cape Sabine at the upper left, Littleton Island and Life-Boat Cove at the right, and a dotted line marked Thetis and Bear joining them">
@@ -46,7 +46,7 @@ There was one more thing. The ice had been very easy in the summer of 1881. The 
 
 ## The first test
 
-In 1882 the first ship went north. She was the *Neptune*. At the end of July she met a wall of ice that reached from one side of the water to the other. She tried to get past it for forty days. She tried six times. The ice lifted her three feet into the air. She never came near Fort Conger.
+In 1882 the first ship went north. She was the *Neptune*. At the end of July she met a wall of ice that reached from one side of the water to the other. She tried to get past it six times in about forty days. The ice lifted her three feet into the air. She never came near Fort Conger.
 
 So the man in charge, William Beebe, did what his orders said. He left ten days' food at Cape Sabine and ten days' food on Littleton Island. He put the second store under a cover and stones, where it was hard to see. Then he went home.
 
@@ -54,7 +54,9 @@ The *Neptune* still had a great deal of food on board: about two thousand ration
 
 Nobody was hurt that summer. Greely still had plenty to eat. But the plan had been tested, and the test had given an answer. The ice was not always easy. A good ship could try for forty days and fail. If that could happen in 1882 it could happen in 1883, and then everything would depend on the food that was left on the shore.
 
-There were nine months to think about that. One person in the office did. A paper was written that said the next ship should unload the winter food at Littleton Island first, before she went into the ice. The officer in charge of the ship, Lieutenant Garlington, asked General Hazen about this paper. Hazen told him it was not part of his orders. Greely's letter was the plan, and Hazen did not think he had the right to change it.
+There were nine months to think about that. Some people in the office did. They told General Hazen that the next ship should unload the winter food at Littleton Island first, before she went into the ice. For a time Hazen agreed.
+
+Then he was given a second ship, to sail behind the first and help her. Hazen thought that the second ship would be like a store of food that floats. So he went back to the old plan. Greely had written it, and Hazen did not think he had the right to change it. Lieutenant Garlington, who was in charge of the relief party, was told to follow Greely's letter, and to use his own judgment when he got there.
 
 ## The second test
 
@@ -64,7 +66,7 @@ The next evening the ice crushed her and she sank.
 
 Her crew all got to land in their boats. They saved a little food and left about five hundred rations at the cape. A second ship, the *Yantic*, was sailing behind to help. She reached Littleton Island, heard about the wreck, and went off to look for the crew. She did not leave any food there either.
 
-A court added it up afterwards. In two summers the ships had carried at least fifty thousand rations to that part of the sea. About one thousand were on the shore.
+A court added it up afterwards. In two summers, it said, the ships had carried roughly fifty thousand rations or more to that part of the sea. About one thousand were on the shore.
 
 Could another ship have gone that autumn? People argued about it for years. There is a separate piece about it, [*A bare chance*](/deeper/ten-days-rations/a-bare-chance/#young).
 
@@ -74,7 +76,7 @@ At Fort Conger they had watched for a ship for two summers. None came. So on Aug
 
 At first the plan worked. They had a small steam launch and three boats. They found the food that had been left along the coast. Then the ice closed round them, and they drifted for a month. They had to leave the launch, and then two of the boats. On September 29th they reached the shore, a little south of Cape Sabine. They had come five hundred miles. Everybody was alive and well. They had even saved their notebooks and instruments.
 
-Ten days later Sergeant Rice came back from Cape Sabine with letters he had found there. Now they learned everything at once. One ship had come and gone home. The next had sunk. There were about a thousand rations at the cape. And Lieutenant Garlington had written that everything possible would be done to save them.
+Ten days later Sergeant Rice came back from Cape Sabine with letters he had found there. Now they learned everything at once. One ship had come and gone home. The next had sunk. There was some food at the cape, but not nearly enough for a winter. And Lieutenant Garlington had written that everything possible would be done to save them.
 
 The letter did not say that the winter house had gone down with the ship. So Greely had to choose. He could try to go on south in boats, over open water, which was very dangerous. Or he could wait at Cape Sabine, where help had been promised, and walk over the ice to Littleton Island when the sea froze. He chose to wait.
 
@@ -97,13 +99,13 @@ Most of them went on helping one another. One man, Joseph Elison, had lost his h
 
 In Washington that winter four officers made a new plan. They turned the old one round.
 
-They said there must be two ships, so that each could save the other. They said that the summer of 1881 had been unusually easy, and nobody should count on another like it. They said that the first thing to do was to put a year's food on Littleton Island, before going any farther. And they said that the captain must be allowed to think for himself.
+They said there must be two ships, so that each could save the other. They said that the summer of 1881 had been unusually easy, and nobody should count on another like it. They said that the first thing to do was to put a year's food on Littleton Island, before going any farther. And they wrote down that the captain must be free to decide things for himself.
 
 The two ships were the *Thetis* and the *Bear*. The *Bear* had a long life afterwards, and there is another story about her in [*Sixteen Reindeer*](/experiments/2026/10/18/sixteen-reindeer.html#young). The captain of the expedition was Commander Winfield Schley.
 
-This is why the *Thetis* was at Littleton Island in June. When the sailors had found the barrel, they put more food beside it. Then Schley did one more careful thing. Before going north into the ice, he took the ships across to Cape Sabine, to leave another big store there. It was not for Greely. It was for his own sailors, in case they lost their ships.
+This is why the *Thetis* was at Littleton Island in June. When the sailors had found the barrel, they put more food beside it. Then Schley did one more careful thing. Before going north into the ice, he took the ships across to Cape Sabine. He wanted to see if there was any message there, and to leave another big store of food. He did not expect to find anyone. The food was for his own sailors, in case they lost their ships.
 
-They got there on the evening of June 22nd. Men walked over the ice to look at the old piles of stones, and soon there was cheering. They had found Greely's letters. The last one said where his camp was, and that he had food for forty days. It was eight months old.
+They got there on the evening of June 22nd. Men walked over the ice to look at the old piles of stones, and soon there was cheering. They had found Greely's letters. The last one said where his camp was. It was eight months old.
 
 A small steamboat went round the cape at once. The officer in it, Lieutenant Colwell, saw a man on a hill, waving a flag. The man came down very slowly and fell twice.
 
@@ -130,12 +132,12 @@ What does this story teach? A few plain things.
 
 **One good day is not a rule.** The first ship had an easy trip. That showed that an easy trip could happen. It did not show that it would happen again.
 
-**When you test a plan, look at the answer.** The *Neptune* was the test. She came home safe, so it did not feel like a warning. But she had found out that a good ship could fail, and the next ship was sent with the same plan.
+**When you test a plan, look at the answer.** The *Neptune* was the test. She came home safe, so it did not feel like a warning. But she had found out that a good ship could fail. People saw that, and nearly changed the plan, and then sent the next ship with the old one.
 
 **Put the important thing down first.** The food was no use in a ship at the bottom of the sea. The new plan put it on the shore before anybody went into danger.
 
-**Let the person who is there think.** Greely asked people to follow his letter exactly, and they did. The letter did not say "leave the rest of the food", so nobody left it. A plan cannot know everything. Somebody has to be allowed to see what has changed.
+**A plan cannot know everything.** Greely asked people to follow his letter exactly, and they tried to. The letter was written before the first ship sailed, so it could not know what she would find. Somebody has to be allowed to see what has changed.
 
-**You can be wrong and say so.** Greely did not have to write that his plan was not good enough. He wrote it anyway, so that other people could learn from it.
+**You can be wrong and say so.** Greely did not have to write that his plan was not good enough. He wrote it in his own book, where everybody could read it.
 
 So the lesson is simple. A plan is a guess about what will happen. When the first try shows that the guess was wrong, change the plan, and do it before you need it.
