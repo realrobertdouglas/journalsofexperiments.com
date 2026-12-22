@@ -4,6 +4,12 @@ title:  "Six Inches of Water"
 subtitle: "The story of a steel tank on the Boston waterfront, 1915 to 1925: the test that was run in it before it was used, the seams that wept for three years, and the thirteen fillings that were offered as proof it was strong."
 date:   2026-12-21 01:00:00 +0000
 young: young/six-inches-of-water.md
+audio: https://audio.journalsofexperiments.com/six-inches-of-water.mp3
+audio_length: 15875122
+audio_duration: "33:04"
+audio_young: https://audio.journalsofexperiments.com/six-inches-of-water-young.mp3
+audio_young_length: 6639773
+audio_young_duration: "13:49"
 categories: [experiments]
 comments: false
 ---
