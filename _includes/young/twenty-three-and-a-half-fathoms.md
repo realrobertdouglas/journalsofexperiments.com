@@ -49,7 +49,7 @@ The other was a chronometer: a very exact clock. With a good clock, and the star
 
 On August 13th 1913 the ice closed around the ship, and it never let her go.
 
-In September Stefansson went off with five men and some dogs to hunt for fresh meat. He left a letter that said they would probably be back in ten days. Two days later there was a great storm. The ice broke away and took the ship with it. When the sky cleared, Stefansson stood on the beach and looked out to sea, and she was gone.
+In September Stefansson went off with five men and some dogs to hunt for fresh meat. He left a letter that said they would probably be back in ten days. Three days later there was a great storm. The ice broke away and took the ship with it. When the sky cleared, Stefansson stood on the beach and looked out to sea, and she was gone.
 
 <figure>
   <img src="/static/img/twenty-three-and-a-half-fathoms/leaving-the-karluk.jpg" alt="A man in a fur parka walks across the snow in front of a dog team and a ship">
@@ -70,7 +70,7 @@ And then there was what they could see. The land looked large. In the Arctic, la
 
 So the depth said Wrangel, and their eyes said Wrangel. Only the clock said Herald, and even Malloch did not trust the clock.
 
-Ten days later he changed his mind. He had done his sums again. The clock was hardly wrong at all, he said. The land was Herald Island. McKinlay and Mamen wrote down his new answer in their diaries, and neither of them believed it. Mamen's reason went like this: we have seen Wrangel Island, and if Malloch is right we were too far away to see it, so Malloch must be wrong.
+Ten days later he changed his mind. He had done his sums again. The clock was hardly wrong at all, he said. The land was Herald Island. McKinlay and Mamen wrote down his new answer in their diaries, and neither of them believed it. (Mamen wrote that Malloch soon found another mistake, and kept on working at it.) Mamen's reason went like this: we have seen Wrangel Island, and if Malloch is right we were too far away to see it, so Malloch must be wrong.
 
 Can you see what is the matter with that? He was using the very thing he was trying to prove.
 
@@ -85,23 +85,25 @@ On January 10th 1914 the ice broke through the side of the ship. They had been g
 
 He wrote down the depth where she sank: 38 fathoms. On the map, that number did not fit Wrangel Island. It fitted Herald Island. As far as we know, nobody noticed.
 
-Ten days later the captain sent four men ahead to get a place ready on the land. The leader was the first mate, Alexander Anderson. Mamen, Kuraluk and Kataktovik went too, to bring back the dogs. The captain gave Anderson a letter. "When you reach Berry Point, Wrangell Island," it said, and then it told him what to do. It did not say what to do if the land was the other island.
+Ten days later the captain sent four men ahead to get a place ready on the land. One of them was the first mate, Alexander Anderson. Mamen was to lead them there. Then he was to come back with Kuraluk, Kataktovik and the dogs, and Anderson would be in charge on the island. The captain gave Anderson a letter. "When you reach Berry Point, Wrangell Island," it said, and then it told him what to do. It did not say what to do if the land was the other island.
 
-They had been gone for six days when the sun came back. In the sunlight, the people in the camp had a proper look at the land at last. It was Herald Island.
+In a book he wrote later, the captain said that he knew the truth only six days after they left, when the sun came back. But the diaries written at the camp say something else. It took more than three weeks. On February 14th a second island came into sight, farther off than the first. That had to be Wrangel Island. So the first one was Herald Island, the rock.
 
 ## What it looked like from inside
 
 When Mamen's party got near, they found open water, and on the other side of it the cliffs of the little rock. Anderson thought about going back. But one of the sailors laughed at the idea, and Anderson did not want people to say that he was the first to give up. So the four men stayed on the ice, to wait until they could cross. Mamen and the two hunters turned back with the dogs.
 
-A search party went to look for the four soon afterwards. They looked at the island through strong glasses and saw nobody.
+Mamen told the captain that he thought it was Herald Island. The captain thought it might be a new island, one that nobody had ever found.
 
-Four more people, with the doctor, decided to go on their own. They pulled their sledge themselves. The search party met them on the way, cold and hurt and very tired, and offered to help. They said no, and went on. Nobody ever saw them again.
+A second party went to bring the four more food. The ice broke up under them, and they had to turn back. They looked at the island through strong glasses and saw nobody.
+
+Four more people, with the doctor, decided to go on their own. They pulled their sledge themselves. The map they were given was a map of Wrangel Island, so perhaps nobody had told them which island was in front of them. The second party met them on the way, cold and hurt and very tired, and begged them to turn back. They said no, and went on. Nobody ever saw them again.
 
 The other seventeen went last, all together. In their way was a wall of broken ice, as high as a house and in places much higher. They chopped a road through it with pickaxes. Kiruk carried Mugpi on her back the whole way. Helen, who was seven, walked. In March they reached the real Wrangel Island.
 
 Somebody had to go for help. Captain Bartlett and Kataktovik went on, over more moving ice, all the way to Siberia. It took them seventeen days. One evening the captain saw land, and Kataktovik did not believe it. He said his parents had told him of people who were carried away on the ice from Point Barrow, in Alaska, and never came back. That night, in their snow house, the captain got out the map and showed him where they were. This time the map was right.
 
-On the island, the others waited through the spring and the summer. There was not enough good food, and people became ill. Malloch and Mamen died in May. In June one of the crew was killed by an accident with a gun. Kuraluk hunted seals. Kiruk caught fish.
+On the island, the others waited through the spring and the summer. There was not enough good food, and people became ill. Malloch and Mamen died in May. In June one of the crew was killed by an accident with a gun, the captain wrote. Kuraluk hunted seals to feed them.
 
 <figure>
   <img src="/static/img/twenty-three-and-a-half-fathoms/making-the-kayak.jpg" alt="Two people in fur parkas on a stony beach, shaping the wooden frame of a small boat">
@@ -120,18 +122,18 @@ Twenty-five people had drifted away on the *Karluk*. Fourteen came home, and Kir
 
 <figure>
   <img src="/static/img/twenty-three-and-a-half-fathoms/survivors-on-the-bear.jpg" alt="A group of people in heavy coats and caps on the deck of a ship, with a small child in furs in front">
-  <figcaption>Some of the people of the <em>Karluk</em> after they were rescued. Mugpi is in front in her furs, beside her father. Photograph by Lomen Brothers, 1914. Public domain.</figcaption>
+  <figcaption>The people of the <em>Karluk</em> after they were rescued. Mugpi is standing in front in her furs. Her mother is behind her. Her sister Helen is low down in the shadow, and her father crouches at the right. Photograph by Lomen Brothers, 1914. Public domain.</figcaption>
 </figure>
 
 And Stefansson? While all this was going on, he walked out over the sea ice with two other men, six dogs and food for about a month. People said he would die. He was gone for ninety-six days before he reached land. They had lived on seals and polar bears. So his own idea was right.
 
-He tested Harris's idea too. Every forty or fifty miles he let down a wire, most of a mile long, and it never touched the bottom. That was a bad sign for anybody hoping for land.
+He tested Harris's idea too. Every forty or fifty miles he let down a wire, most of a mile long. Until he came near the islands on the far side, it never touched the bottom. That was a bad sign for anybody hoping for a new land.
 
 ## After
 
 Ten years later, in 1924, a ship sheltered from a storm beside Herald Island. The captain looked from the top of the mast and saw a sledge on a beach. Beside it was a tent that had fallen down. The four men who had been sent ahead were there. They had reached the island after all, and they had died there, it seems in their sleep. There was still food beside them.
 
-In 1927 one of Stefansson's men came down in an aeroplane on the ice, about five hundred miles from Alaska. He measured the depth there. It was more than three miles. There was no great land north of Alaska. There was only sea.
+In 1927 one of Stefansson's men came down in an aeroplane on the ice, about five hundred miles from Alaska. He measured the depth there and got more than three miles. That was wrong too! Later measurements say it is a little more than one mile. But it is still deep sea. There is no great land north of Alaska.
 
 ## What it teaches
 
@@ -139,12 +141,14 @@ What does this story teach? A few plain things.
 
 **A right answer can lead you wrong.** The sea really was twenty-three and a half fathoms deep that day. The mistake was in the map that they compared it with. When two things do not match, either one of them can be the wrong one.
 
-**Listen to the person who says "I might be wrong."** Malloch said that his clock might be off, and so people stopped trusting it. But he was also the one who went back and checked his work, and he got it right.
+**Listen to the person who says "I might be wrong."** Malloch said that his clock might be off, and so people stopped trusting it. But he was also the one who kept going back to check his work, and he was the one who had the right island.
 
 **Do not use your answer to prove your answer.** Mamen was sure it was Wrangel Island, and so he threw away the number that said it was not. A better question is: if I am wrong, what would I see?
+
+**Say it at the time.** In the book he wrote afterwards, the captain said that he had not been sure. If he had written that in the letter, the four men might have known what to do.
 
 **Make a plan for being wrong.** The letter said what to do on one island. It could have had one more line, for the other.
 
 **Finding nothing is still finding something.** The *Karluk* looked for an island on a map and it was not there. That is useful to know. But it is only useful if you know where you were when you looked.
 
-So the lesson is simple. When two ways of measuring disagree, do not just choose the one you like best. Wait for more light, if you can, and look again.
+So the lesson is simple. When two ways of measuring disagree, do not just choose the one you like best. Say out loud that you are not sure, and make a plan that works either way.
