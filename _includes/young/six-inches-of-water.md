@@ -14,7 +14,7 @@ This is the story of that test, and of all the other times the tank tried to say
 
 ## Who built it, and why
 
-The tank belonged to a company that made alcohol. This was not alcohol for drinking. It was used in factories, and during the First World War most of it went to factories that made ammunition. The alcohol was made from molasses, and the molasses came to Boston in ships. The company needed somewhere to put a whole shipload at once.
+The tank was put up by a company that made alcohol. This was not alcohol for drinking. It was used in factories, and during the First World War most of it went to factories that made ammunition. The alcohol was made from molasses, and the molasses came to Boston in ships. The company needed somewhere to put a whole shipload at once.
 
 The man who ordered the tank was called Arthur Jell. He was the company's treasurer, which means that he looked after its money. He was not an engineer. He chose a builder that had made smaller tanks for the company before, and he trusted it to know its job.
 
@@ -22,7 +22,7 @@ He did ask for one important thing. He asked for a factor of safety of three.
 
 A factor of safety is a margin, a bit of extra strength kept in hand. Suppose a rope will snap when you hang 300 pounds on it. If you never hang more than 100 pounds on it, your factor of safety is three. You need the extra because there are always things you do not know. The rope may have a worn place in it. Somebody may hang on something heavier than you planned.
 
-So the order said that the tank must be three times as strong as it needed to be. That was a good thing to ask for. But asking for something is not the same as getting it. Somebody had to check.
+So the order said that the tank must be three times as strong as it needed to be. That was a sensible thing to ask for, although the engineering books of the time advised four. But asking for something is not the same as getting it. Somebody had to check.
 
 ## How a tank holds together
 
@@ -57,7 +57,7 @@ The tank was put to work at the beginning of 1916, and it began to leak.
 
 It did not leak like a tap. Molasses crept out through the joints between the plates and ran slowly down the outside. People called it weeping. A writer named Stephen Puleo, who has read the thousands of pages from the court case, says that firemen saw it and city workmen saw it. Children came with pails and scooped up the molasses from the puddles at the bottom.
 
-One of the men who worked at the tank was so worried that he told Mr Jell about it several times. For some months he even slept there. Later he would get up in the middle of the night, go down to the tank and let a little molasses out, to make the load lighter. In the end he left and joined the army.
+One of the men who worked at the tank was so worried that he told Mr Jell about it several times. For some months he even slept there, until somebody telephoned one night and said that they were going to blow the tank up. After that he slept at home. But sometimes he got up in the middle of the night, went down to the tank and let a little molasses out, to make the load lighter. In the end he left and joined the army.
 
 The company did do something. More than once it sent men to caulk the tank, which means hammering the edges of the plates tight so that the leak stops. But think about what a leak at a joint may mean. It may mean that the joint is being pulled open. Hammering it shut stops the drips. It does not stop the pulling.
 
@@ -65,7 +65,7 @@ The tank was also painted. It had been grey, and now it was reddish brown, close
 
 All this time the tank was being filled and emptied and filled again. The company said later that it had been filled thirteen times. Eleven times it had held nearly two million gallons or more. Once it had stayed that full for twenty-five days. And every time, it had held.
 
-So people stopped worrying. It had always leaked, and it had always held.
+So the tank was telling people two things. It leaked, and it held. The company hammered the seams, and filled it again.
 
 ## January 15th 1919
 
@@ -82,7 +82,7 @@ Another train was coming, full of people. A fireman climbed up a ladder to the t
   <figcaption>What was left of the tank: its round floor, with the roof lying on it. The men are standing on the railway above the street. Underwood &amp; Underwood photograph in The Literary Digest, 1919, by way of Wikimedia Commons. No known copyright restrictions.</figcaption>
 </figure>
 
-Sailors from a training ship in the harbour got there first. They waded into the molasses up to their knees to pull people out. Firemen, police, soldiers and Red Cross workers followed. It took days to find everyone.
+Sailors from a training ship in the harbour got there first. They waded into the molasses up to their knees to pull people out. Firemen, police, soldiers and Red Cross workers followed. It was nearly four months before the last of the missing was found.
 
 ## Was it a bomb?
 
@@ -90,13 +90,13 @@ The newspapers said that the tank had exploded. The company said so too. It said
 
 More than a hundred people went to court to ask the company to pay for the harm that had been done. A lawyer named Hugh Ogden was chosen to listen to everybody and find out the facts. He listened for three years.
 
-The company brought in professors to say that the tank had been strong enough. They had worked it out, and the factor of safety was not three. It was a little over one and a half. But they had an argument that sounds very good. The tank had been filled thirteen times before, they said, and it had not broken. If it had been weak, it would have broken then. So something else must have broken it.
+The company brought in professors who said that the tank had been strong enough. They had worked it out, and the factor of safety was not three. It was a little over one and a half. But they had an argument that sounds very good. The tank had been filled thirteen times before, they said, and it had not broken. If it had been weak, it would have broken then. So something else must have broken it.
 
 Can you see what is wrong with that? Think of a chair with a cracked leg. You sit on it on Monday and it holds. You sit on it on Tuesday and it holds. By Saturday you have sat on it six times. Does that show that the leg is strong? No. It only shows that it has not broken yet.
 
-The company also did some experiments of its own. It built two smaller tanks, filled them with molasses and blew them up, to show that a bomb could do the same kind of damage. A few years earlier it had thought that a tankful of water cost too much.
+The company also did some experiments. It built two small tanks, only nine feet high, filled them with molasses and blew them up. It said that the damage looked the same as the damage in Boston.
 
-The people on the other side did experiments too. One of them made the simplest test of all. He took the kind of joint that held the tank's wall together, put it in a machine, and pulled until it broke. Then he worked out how much stronger the joint was than the pull it had to stand when the tank was full. It should have been three times as strong. It was not even one and a half times as strong.
+The people on the other side did experiments too. One of them made the simplest test of all. He took the kind of joint that held the tank's wall together and found out how hard it had to be pulled before it broke. Then he worked out how much more that was than the pull it had to stand when the tank was full. It should have been three times as strong. It was not even one and a half times as strong.
 
 ## What Mr Ogden decided
 
@@ -104,7 +104,9 @@ The experts did not agree about anything. Some of them said a thing proved there
 
 But slowly he sorted it out. In January 1925, six years after the tank burst, people heard what he had decided. There had been no bomb. The tank had been too weak for what was in it. The leaking joints had been a sign, he said, and a careful inspection would have shown the company that there was danger.
 
-The company had to pay. In Boston, anybody who wanted to build something like that now had to hand in the sums along with the drawings, and sign them. The state of Massachusetts made a law that nobody could use a big tank like this one without a permit. That law is still there today.
+The company had to pay.
+
+The city and the state had not waited for him. Within a few months of the flood, the city of Boston was asking for the sums as well as the drawings, and somebody had to sign them. That same summer the state of Massachusetts made a law that nobody could use a big tank like this one without a permit. There is still a law like that today.
 
 Almost a hundred years after the flood an engineer looked at the case again and noticed one more thing. The steel in the tank was of a kind that turns brittle in the cold, so that it cracks instead of stretching. In 1915 nobody tested steel for that. So part of the danger was something that the builders did not know about, and had no way to put in their plans.
 
@@ -116,11 +118,11 @@ What does this story teach? A few plain things.
 
 **A test has to be as big as the question.** They wanted to know if the tank could hold fifty feet of molasses. They tested whether it could hold six inches of water. It passed, but it had passed a different test. When somebody tells you that a thing has been tested, ask what the test was.
 
-**"It has not broken yet" does not mean "it is strong."** The tank held thirteen times. Each time, people felt a little safer. But the tank was not getting any stronger. Being lucky many times in a row feels just like being right.
+**"It has not broken yet" does not mean "it is strong."** The tank held thirteen times, and afterwards clever people said that this showed it was strong. But it only showed that the tank had not broken thirteen times. Being lucky many times in a row can feel just like being right.
 
-**Small signs are worth reading.** The leaks were a message from the weakest part of the tank. Everybody saw them. The company treated them as a mess to be tidied up, and not as something to be understood. If a thing keeps going wrong in the same place, find out why before you cover it over.
+**Small signs are worth reading.** The leaks were a message from the weakest part of the tank. Even the children saw them. The company hammered the seams shut and carried on. If a thing keeps going wrong in the same place, find out why before you cover it over.
 
-**Make sure that somebody is really checking.** The treasurer, the city, the engineer with the stamp and the builder each thought that another one had looked after the strength of the walls. Four people can each believe that someone else has checked. If you are not certain who did it, nobody may have done it.
+**Make sure that somebody is really checking.** The treasurer trusted the builder. The city trusted the stamp. The stamp was only about the ground. And nobody checked the builder. A lot of people can stand round a thing, and it may still not have been checked. Ask who did it, and what they looked at.
 
 **Leave room for what you do not know.** Nobody can think of everything. That is no reason to give up. It is the reason to make things stronger than they need to be, and then to measure whether they are.
 
