@@ -23,7 +23,7 @@ The new canal was going to run along the valley of that same river.
 
 Lesseps was the most famous builder in France, although he was not an engineer. An engineer is a person trained to work out how things can be built. Lesseps had started as a diplomat, a person who speaks for his country in other countries.
 
-He was famous for the Suez Canal, in Egypt. It opened in 1869. It is a long trench, 104 miles, dug through a desert, so that ships can pass from one sea to another. Many important people had said it could not be done. He had done it, and the people who put their money into it had done very well.
+He was famous for the Suez Canal, in Egypt. It opened in 1869. It is a long trench, about a hundred miles, dug through a desert, so that ships can pass from one sea to another. Many important people had said it could not be done. He had done it, and the people who put their money into it had done very well.
 
 So when he said he would build a canal at Panama too, people believed him.
 
@@ -60,13 +60,13 @@ They built a great deal. They bought the railway. They built workshops, houses a
   <figcaption>Digging at Culebra, the highest hill on the line, with a steam excavator filling wagons. From a book by Wolfred Nelson (1889).</figcaption>
 </figure>
 
-In 1883 the engineer in charge, Jules Dingler, went over the whole line and made a proper plan. He found that there was far more earth to dig than Lesseps had thought: 120 million cubic metres, not 75 million. (A cubic metre is a block one metre long, one metre wide and one metre high.) The people who had paid were told the new number. They were also told that the price would stay the same.
+In 1883 the engineer in charge, Jules Dingler, went over the whole line and made a proper plan. He found that there was far more earth to dig than Lesseps had thought: 120 million cubic metres, not 75 million. (A cubic metre is a block one metre long, one metre wide and one metre high.) The people who had paid were told the new number. The price was not changed.
 
-One important thing was never built. The canal's line crossed the river again and again, and the canal would lie far below it. If the river got in, it would pour down like a waterfall and fill the canal with mud and stones. So there had to be a dam to hold it back. Everyone agreed about that. The dam was studied, and studied again, and not begun.
+One important thing was never built. The canal's line crossed the river again and again, and the canal would lie far below it. If the river got in, it would pour down like a waterfall and fill the canal with mud and stones. So the plan was a dam to hold it back. The dam was studied, and studied again, and not begun.
 
-One young engineer saw the river for the first time in the dry season. He was surprised. It was only a strong brook! Later he saw it in the rains, tearing up old trees and carrying away houses. Then he changed his mind.
+One young engineer saw the river for the first time in the dry season. He looked at it from the train, and he was surprised. It was only a strong brook! Later he saw it in the rains, tearing up old trees and carrying away houses. Then he changed his mind.
 
-Meanwhile the company's newspaper came out twice a month. It told everyone how many cubic metres had been dug. The number always went up. But it did not say how much was left to do, or what the river would do next.
+Meanwhile the company's newspaper came out twice a month. It told everyone how many cubic metres had been dug. The number always went up. If you wanted to know how much was left, you had to work it out for yourself. Once the newspaper printed somebody else's sum. At this speed, it said, the canal would not be finished before the end of the century. But it also said that only the company's enemies counted like that. And no number in the newspaper could tell you what the river would do next.
 
 ## Fourteen feet of water
 
@@ -85,17 +85,17 @@ At about the same time, Lesseps wanted permission from the French government to 
 
 Rousseau spent eighteen days in Panama. He was fair. He thought that a canal could be made. But he wrote that the dam had not been started. And he wrote that he did not believe the canal could be finished with that much money in that much time, unless the plan was made simpler. He meant locks.
 
-A group in the French parliament asked the company for its papers. Lesseps did not wait. The very next day he took back his request for a lottery. "When they try to stop me, I march!" he wrote. He borrowed the money in another way, and he did not tell the lenders what Rousseau had said.
+A group in the French parliament asked the company for its papers. Lesseps did not wait. The very next day he took back his request for a lottery. "When they try to stop me, I march!" he wrote. He borrowed the money in another way, and the lenders were not told what Rousseau had said.
 
 ## What it looked like from inside
 
 For the people in Panama, the worst thing was not the river. It was sickness.
 
-There were two bad diseases, malaria and yellow fever. A person could be well on Monday and dead by the end of the week. Nobody knew how the diseases spread. Today we know that mosquitoes carry them. In the 1880s no one in the world had proved that, so nobody could be blamed for not knowing.
+There were two bad diseases, malaria and yellow fever. A person could be well on Monday and dead by the end of the week. Nobody in Panama knew how the diseases spread. Today we know that mosquitoes carry them. A doctor in Cuba, Carlos Finlay, had already said so about yellow fever in 1881. But when he tried to prove it, his test did not work, and it was about twenty years before anyone proved him right.
 
 Jules Dingler, the engineer in charge, had brought his family to live with him. His daughter, the young man she was going to marry, and his son all died within a few months. He went on working. Then his wife died too, on January 1st 1885. It was five years to the day since the box of earth.
 
-The company's hospital was one of the best of its time. But ants climbed onto the beds and ate the plants. To stop them, people stood the legs of the beds in bowls of water, and put rings of water around the plants. Ants cannot cross water. Mosquitoes lay their eggs in it. So the hospital was making the mosquitoes that made people ill, and nobody knew.
+The company's hospital was a good one, with doctors, nurses and clean water. But ants climbed onto the beds and ate the plants. To stop them, people stood the legs of the beds in bowls of water, and put rings of water around the plants. Ants cannot cross water. Mosquitoes lay their eggs in it. So the hospital was making the mosquitoes that made people ill, and nobody there knew.
 
 <figure>
   <img src="/static/img/a-box-of-earth/st-charles-ward.jpg" alt="A road curving past the long veranda of a wooden hospital building, with a bank of palms and shrubs">
@@ -108,9 +108,9 @@ At Culebra, the highest hill on the line, the ground itself would not stay still
 
 ## What happened
 
-In July 1887 Lesseps told the shareholders that some engineers wanted locks. "I will never consent," he said. By that autumn he had to. The company ran short of money, and it was plain to almost everyone that the trench could not be finished.
+In July 1887 Lesseps told the shareholders that some engineers wanted locks. He said he would never agree to have locks for good. But the company was running short of money, and it was plain to almost everyone that the trench could not be finished in time. That autumn he agreed to build locks first, and to go on digging down to the sea later.
 
-He was allowed to hold his lottery at last, in June 1888. He hoped to sell two million tickets. Fewer than half were bought. On the day of the sale a false message went all over France saying that Lesseps was dead. He was eighty-two, and very much alive. He asked everybody who had already helped to buy two more tickets each, and then, he said, "the Canal is made!" It was not enough.
+He was allowed to hold his lottery at last, in June 1888. He hoped to sell two million tickets. Fewer than half were bought. On the day of the sale a false message went all over France saying that Lesseps was dead. He was eighty-two, and very much alive. He asked everybody who had already helped to buy two tickets each, and then, he said, "the Canal is made!" It was not enough.
 
 In December it rained hard in Panama. The river rose for three days. It reached its highest point at nine o'clock at night on December 13th 1888. It cut the railway in four places and swept away one of the digging machines, and a man was drowned.
 
@@ -121,13 +121,13 @@ The next day, in Paris, the company told a court that it could not go on. A few 
   <figcaption>The works at Culebra in November 1888, one month before the end. From a book by Philippe Bunau-Varilla (1914).</figcaption>
 </figure>
 
-About 800,000 people had put money into the canal, and it was gone. Lesseps and his son Charles were taken to court. Both were sentenced to prison, but the father was too old and ill to be sent there, and the son's sentence was cancelled. A man who knew Lesseps well said he had always been honest, and had believed every word he said.
+About 800,000 people had put money into the canal, and it was gone. Lesseps and his son Charles were taken to court. Both were sentenced to prison, but the father was too old and ill to be sent there, and the son's was cancelled. An American who had met Lesseps in Panama thought that he had always been honest.
 
 How many people died? You will often read that it was twenty thousand. The truth is that nobody knows. The hospital counted about 5,500. The rest is guessing, because most of the men who died outside it were never written down.
 
 ## After
 
-In 1904 the United States bought the canal works and began again. By then doctors had proved that mosquitoes carry yellow fever. They got rid of the water where the mosquitoes bred, and by the end of 1905 the disease was gone from the city of Panama.
+In 1904 the United States bought the canal works and began again. By then doctors had proved that Carlos Finlay was right, and that mosquitoes carry yellow fever. They got rid of the water where the mosquitoes bred, and by the end of 1905 the disease was gone from the city of Panama.
 
 Then came the old question: a trench or locks? Thirteen engineers were asked. They had twenty years of measurements of the river to look at. Eight of the thirteen still said a trench! But the American parliament chose locks.
 
@@ -141,10 +141,10 @@ What does this story teach? A few plain things.
 
 **Being right once does not make you right the next time.** People had told Lesseps that Suez was impossible, and they were wrong. So when people warned him about Panama, he thought they must be wrong again. This is an easy mistake to make, and clever people make it.
 
-**A number can be true and still not tell you what you need to know.** The newspaper said how much had been dug. It did not say how much was left. If you are walking home, it is good to know how far you have come, but you also need to know how far there is to go.
+**A number can be true and still not tell you what you need to know.** The newspaper said how much had been dug. The people who read it wanted to know when the canal would be ready, and that was a different number. If you are walking home, it is good to know how far you have come, but you also need to know how far there is to go.
 
-**If you ask people to trust you, tell them the bad news too.** Rousseau's report said that the plan would not work without changes, and the company knew it. The families who were lending their savings were not told.
+**If you ask people to trust you, tell them the bad news too.** Rousseau's report doubted that the plan would work without changes, and the minister's questions to the company made that plain. The families who were lending their savings were not told.
 
-**Some things nobody can know yet.** No one could have stopped the fever in 1884, because no one had proved that mosquitoes carried it. That part was not anybody's fault. But the river had been measured, and the measurements were there to read.
+**Some things nobody can know yet.** The people in Panama could not stop the fever in 1884, because no one had proved yet that mosquitoes carried it. That part was not anybody's fault. But the river had been measured, and the measurements were there to read.
 
 So the lesson is simple. Before you do a thing the same way again, check that you are in the same place. And when the river tells you something, write it down, and tell everyone who is counting on you.
