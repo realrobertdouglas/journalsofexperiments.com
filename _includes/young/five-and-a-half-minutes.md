@@ -1,10 +1,10 @@
 This is the same story as the full entry, told more plainly. The button at the top switches back to the full version, which gives the sources for everything here.
 
-At four o'clock in the morning of April 18th 1952, the Missouri River was in flood. It ran between two American cities, Omaha on one side and Council Bluffs on the other. On a bridge between them was a gauge, a kind of ruler that shows how high a river is. It said 30.2 feet. The river had never been measured so high there.
+At four o'clock in the morning of April 18th 1952, the Missouri River was in flood. It ran between two American cities, Omaha on one side and Council Bluffs on the other. Under a bridge between them was a gauge, a kind of ruler that shows how high a river is. It said 30.2 feet. The river had never been measured so high there.
 
-At the same moment, a few miles upstream, the same river stood at 32.5 feet.
+A few miles upstream, the same river stood more than two feet higher than that.
 
-Both numbers were right. A river in flood is not flat like water in a bath. It piles up behind a narrow place, and then runs downhill through it. The gauge could only tell people how high the water was at the gauge.
+The gauge was not broken. A river in flood is not flat like water in a bath. It piles up behind a narrow place, and then runs downhill through it. The gauge could only tell people how high the water was at the gauge.
 
 About seven hundred miles away, in a field in Mississippi, there was another Missouri River. It was made of concrete. In places you could have stepped across it. A whole day on that river went by in about five and a half minutes. The people who had built it had been running the flood through it day and night, before the real water came, to see where it would be highest.
 
@@ -36,9 +36,9 @@ Nobody said anything about using it while a real flood was on its way.
 
 ## What they built
 
-It was the middle of the Second World War, and there were not enough workers. Reybold thought of the German soldiers who had just been captured in North Africa. The Corps built a camp for them at Clinton, Mississippi. The first 200 prisoners started work in August 1943, and by December there were about 1,800. They were paid 80 cents a day.
+It was the middle of the Second World War, and there were not enough workers. Reybold thought of using German soldiers who had been captured in North Africa. The Corps built a camp for them at Clinton, Mississippi. The first 200 prisoners started work in August 1943, and by December there were about 1,800. They were paid 80 cents a day.
 
-They dug the shape of half of America, with shovels and wheelbarrows. They moved about a million cubic yards of earth. At first they worked with a will. When it turned into nothing but digging, they slowed down, and the engineers had to give each man a set amount to move every day. In the spring of 1946 they were sent away, and in time they went home.
+At first with shovels and wheelbarrows, and later with machines, they made the shape of a huge part of America. They moved about a million cubic yards of earth. At first they worked with a will. When it turned into digging and pushing, they slowed down, and the engineers had to give each man a set amount to move every day. In the spring of 1946 they were sent away, and in time they went home.
 
 <figure>
   <img src="/static/img/five-and-a-half-minutes/prisoners-ditch.jpg" alt="Several dozen men in work clothes and hats, many with shovels, standing along the sloping bank of a wide new ditch half full of water, with bare woods behind them">
@@ -47,7 +47,7 @@ They dug the shape of half of America, with shovels and wheelbarrows. They moved
 
 Then the laboratory's own workers made the rivers out of concrete. Every foot along the model stood for 2,000 feet of real land. But if they had made the depth that small too, the rivers would have been thinner than a puddle, and the water would not have flowed properly. So for height, every foot stood for only 100 feet. That made all the hills twenty times too steep. A person made to the same scale would have been less than an inch tall and as thin as tissue paper.
 
-The whole model covered 200 acres, about as much as 150 football fields. Its rivers were nearly eight miles long.
+The whole model covered 200 acres, about as much as 150 football fields. Its rivers were planned to be nearly eight miles long.
 
 Water runs too easily over smooth concrete, so the builders made it rough. They scratched the concrete and put in little blocks of brass. Where there were woods in real life, they stood up strips of folded window screen, cut to the right height for trees.
 
@@ -58,7 +58,7 @@ Time was small as well. An hour on the real river took thirteen and a half secon
   <figcaption>Part of the finished model. The boxes on legs let the water in, and the small white cans measured its height. Look for the car at the top: it shows how big the model was. US Army Corps of Engineers. Public domain.</figcaption>
 </figure>
 
-The laboratory thought it would take about a year to make the concrete rivers. It took twenty. But one of its directors had made a clever choice. He had the model built in pieces, so that one river could be used while the others were still being made.
+The laboratory thought it would take about a year to make the concrete rivers. It took twenty. But one of its directors had made an important choice. He had the model built in pieces, so that one river could be used while the others were still being made.
 
 The Missouri was one of the first to be ready.
 
@@ -78,7 +78,9 @@ They ran it for sixteen days, all day and all night. The engineers in Omaha read
 
 The first tests said that the levees were not high enough. That was more than five days before the top of the flood arrived.
 
-The builders were already at work, because of what the weather office had said. But the weather office could give only one number, for the gauge at the bridge. The model could show the height of the water at every place along the levees. And it showed something important. North of Council Bluffs the river was miles wide. Then it had to go round a great bend and through a gap only a quarter of a mile across. So the water piled up, and it stood highest against the north levee.
+Work on the levees had begun on April 11th, after the weather office's warning. The laboratory's own history says that its warning came first. Nobody wrote down the hour, so we cannot be sure.
+
+But the weather office could give only one number, for the gauge at the bridge. The model could show the height of the water at every place along the levees. And it showed something important. North of Council Bluffs the river was miles wide. Then it had to go round a great bend and through a gap only a quarter of a mile across. So the water piled up, and it stood highest against the north levee.
 
 A newspaper said afterwards that this was why the north levee was raised by four feet, and not by two.
 
@@ -108,11 +110,11 @@ On Thursday April 17th the water at the north levee was sixteen feet higher than
 
 ## What happened
 
-The levees held. The river reached 30.2 feet at the bridge and went no higher. That evening a big drain burst in Omaha, and it took much of the night to block it. That was the only break. The people who had left their homes came back to them safely.
+The levees held. The river reached 30.2 feet at the bridge and went no higher. That evening a big drain burst in Omaha, and part of the city was flooded. It took much of the night to block it. That was the only break. The people who had left their homes came back to them safely.
 
 Outside the cities it was different. Almost the whole valley was under water, from the hills on one side to the hills on the other. But most of the farmers had been warned in time to move their animals and machines.
 
-The Corps in Omaha said the model was "one of the vital factors" in saving the cities. That means it was one of the things that mattered most. We should be a little careful here. The people who said so were from the same Corps that had built the model. Other people who wrote about the flood did not mention it at all. And nobody seems to have written down exactly what height the model promised, so we cannot check it against the real river. What we can say is that it pointed to the right place.
+The Corps in Omaha said the model was "one of the vital factors" in saving the cities. That means it was one of the things that mattered most. We should be a little careful here. The people who said so were from the same Corps that had built the model. Some of the other people who wrote about the flood did not mention it at all. But the man who was mayor of Omaha remembered it nearly fifty years later, and said it had helped. And nobody seems to have written down exactly what height the model promised, so we cannot check it against the real river. What we can say is that it pointed to the right place.
 
 There was also something the model could not know. The real river has a bed of sand and mud. As the flood rose, the water dug the bed about thirty feet deeper near the bridge. Then, as the flood went down, about half of the hole filled up again. The model's bed was concrete, so it could not dig. The engineers had only made it rough until the heights came out right. Did the digging help to stop the river from rising higher? Nobody knows.
 
@@ -122,7 +124,7 @@ The job the model had really been built for came later. From 1959 to 1969 the en
 
 In 1973 there was another great flood, on the lower Mississippi. A wall broke at an important dam, and a general needed answers fast. Only two people still worked full time on the model. They had it running in two days, and it ran day and night for three weeks.
 
-After that it was used less and less. In 1993 it was given to the city of Jackson, and leaves and soil filled the little rivers. Now some volunteers look after it, and visitors can go and see it in a park.
+It was used now and then after that. In 1993 it was given to the city of Jackson, and leaves and soil filled the little rivers. Now some volunteers look after it, and visitors can go and see it in a park.
 
 <figure>
   <img src="/static/img/five-and-a-half-minutes/model-aerial.jpg" alt="An aerial colour photograph of a broad grassy site with roads, sheds and a water tower, across which pale concrete rivers branch like the veins of a leaf">
@@ -137,8 +139,8 @@ What does this story teach? A few plain things.
 
 **A good answer comes in time, and helps someone decide what to do.** The model told people where to build higher, and where to move away, while there were still some days left.
 
-**It helps when somebody is asking.** The engineers in Omaha rang up more than a hundred times. They wanted to know, so they listened.
+**It helps when somebody is asking.** The engineers in Omaha had asked the question themselves. The telephone rang more than a hundred times. They wanted to know, so they listened.
 
-**A model always leaves something out.** This one had hills, bends, levees and even trees. It did not have a river bed that could move. The people who used it knew it was not perfect, and used it carefully.
+**A model always leaves something out.** This one had hills, bends, levees and even trees. It did not have a river bed that could move. The people who used it knew it was not perfect.
 
 So the lesson is simple. When you want to be heard, find out what people need to know, and tell them while they can still use it. And when you use a small copy of something big, remember to ask what the copy cannot show you.
