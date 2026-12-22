@@ -4,6 +4,12 @@ title:  "Seven Shillings"
 subtitle: "The story of the Tay Bridge, 1871 to 1880: the crossing that was tested with six locomotives and never with a wind, and the seven shillings' worth of iron that stopped its warning being heard."
 date:   2026-12-21 19:00:00 +0000
 young: young/seven-shillings.md
+audio: https://audio.journalsofexperiments.com/seven-shillings.mp3
+audio_length: 17787050
+audio_duration: "37:03"
+audio_young: https://audio.journalsofexperiments.com/seven-shillings-young.mp3
+audio_young_length: 6478677
+audio_young_duration: "13:29"
 categories: [experiments]
 comments: false
 ---
