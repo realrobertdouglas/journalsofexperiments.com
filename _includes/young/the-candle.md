@@ -36,7 +36,7 @@ The builders knew that the foam could burn. So they planned to cover it with a s
 
 But the real wall was not like the sample. New cables had to be added all the time. To get a cable through, workers poked a hole in the plug with a stick like a broom handle. Then they stuffed the gap with a different foam, a soft one like a seat cushion, which nobody had tested. The paste was meant to go on again afterwards. Often it never did.
 
-And the workers with candles were testing the plugs before the paste went on. They were holding a flame next to bare foam, in a draught.
+And the workers with candles were testing the plugs before the paste went on. Sometimes they were holding a flame next to bare foam, in a draught.
 
 <figure>
   <img src="/static/img/the-candle/penetration-exhibit-a3.jpg" alt="Drawing of the place where cables pass through the wall, seen from the front and from the side, as it was designed and as it was really built">
@@ -49,7 +49,7 @@ You may be wondering if anything had caught fire before. It had, many times.
 
 One worker said that he had started three or four small fires with the candle. Another said three to five. They were tiny. The workers pinched them out with their fingers, or put a cloth over them. Most of the time they did not tell anyone. One man said that he did not report it because everyone knew it would happen.
 
-Then came Thursday, March 20th 1975, two days before the big fire. That day there were at least three. One worker put his out with a gloved hand. An engineer put one out with his bare hands, and burned them. And late in the evening there was one that needed a fire extinguisher.
+Then came Thursday, March 20th 1975, two days before the big fire. That day there were at least three. One worker put his out with a gloved hand. An engineer put one out with his hands, and one of the workers said that he burned them. And late in the evening there was one that needed a fire extinguisher.
 
 The man in charge of that shift wrote it down in the station's logbook, which is a diary of everything that happens.
 
@@ -60,7 +60,7 @@ The man in charge of that shift wrote it down in the station's logbook, which is
 
 That night, four of the people who ran the reactors talked about it. They decided that using candles should be stopped. They were completely right.
 
-But they were not in charge of the candles. The candles belonged to the builders, who were a different group with a different boss. The builders' supervisor did not hear about that fire until after the big one. So on Saturday morning the engineer with the burned hands sent for a new box of candles. He warned the workers to be careful, and they went to work.
+But they were not in charge of the candles. The candles belonged to the builders, who were a different group with a different boss. The builders' supervisor did not hear about the fire in the logbook until after the big one. So on Saturday morning the same engineer sent for a box of candles. He warned the workers to be careful, and they went to work.
 
 ## The fire goes through the wall
 
@@ -82,7 +82,7 @@ Next he needed water, to keep the hot uranium covered. This was the part that wa
 
 But cables from both sets ran close to the fire. In a few minutes, almost all the emergency pumps for the first reactor stopped working.
 
-One small pump was left that could still push water in. It was made for a different job. It was not strong enough, and the water in the reactor was going down.
+One small pump was still pushing water in. It was made for a different job. It was not strong enough, and the water in the reactor was going down.
 
 There were bigger pumps, the everyday ones, and they still worked. But they were too weak to push water into a reactor full of high-pressure steam. It is like trying to blow into a balloon that is already very tight. So the operator had to let the steam out first. He had eleven valves for that, and seven were dead. Four still worked. Opening them would make the water drop even faster for a while, until the big pumps could push in.
 
@@ -100,7 +100,7 @@ Firefighters had come from the nearest town, Athens. Their chief looked at the f
 
 The head of the power station said no.
 
-He was not being silly. Water and electricity can be a dangerous mix. And he had a bigger worry. He knew that some of the wires near the fire might be the very ones that were keeping the reactor safe. The pumps and the four valves needed wires to work. If water spoiled those wires, he might lose them too. He did not know which wires were which. Neither did anyone else. He thought the fire was under control, so he decided to wait.
+He was not being silly. Water and electricity can be a dangerous mix. And he had a bigger worry. He knew that some of the wires near the fire might be the very ones that were keeping the reactor safe. The pumps and the four valves needed wires to work. If water spoiled those wires, he might lose them too. He did not know which wires were which. Neither did anyone else. He thought that the fire could be controlled, so he decided to wait.
 
 The chief asked again and again, all afternoon. At about six o'clock, while they were still waiting, the fire damaged a cable, and the four valves stopped working. It took nearly four hours to get them back. Luckily the uranium had cooled down a lot by then, and the one small pump was enough.
 
@@ -117,9 +117,9 @@ The uranium was never uncovered, and nothing dangerous got out. Some people had 
 
 The government checked the walls at the other nuclear power stations in the country. There were 51 more, and at 38 of them the fire barriers were not as good as they should have been.
 
-People argued about the water. The owners of Browns Ferry said that waiting was the right decision. The government's experts said that water should have been used sooner. But the leader of the experts was careful about blaming anyone. He said that it was easy to decide in a nice quiet room.
+People argued about the water. The owners of Browns Ferry said that waiting was the right decision. The government's experts said that water should have been used sooner. But the leader of the experts was careful about blaming anyone. He reminded people that they were sitting in a nice quiet room, not in a power station with a fire.
 
-Nobody argued about the candle. It was not used again.
+Nobody argued about the candle. The government's experts said that candles should not be used for this job any more.
 
 In 1980 the government wrote new rules. The two sets of cables must be kept properly apart, with a strong wall or a wide empty space between them. The plugs in the walls must be made of things that do not burn, and they must be tested. And there must always be a trained fire team, with a leader who knows how the reactor is kept safe.
 
@@ -137,8 +137,8 @@ What does this story teach? A few plain things.
 
 **Two of something is only safer if one accident cannot spoil both.** Browns Ferry had two sets of cables, and they ran too close to the same fire.
 
-**Waiting is a choice too.** The head of the station had a good reason to be afraid of water. But the fire did not wait while he was thinking. When you do not know what to do, remember that doing nothing can also cost something.
+**Waiting is a choice too.** The head of the station had a good reason to be afraid of water. But the fire went on burning while he waited. When you do not know what to do, remember that doing nothing can also cost something.
 
-**If you see a danger, tell somebody who can stop it.** Four people worked out on Thursday night that the candles were a bad idea. The fire was written down in the logbook, and that was not enough. The news did not reach the people who had the candles.
+**If you see a danger, tell somebody who can stop it.** Four people worked out on Thursday night that the candles were a bad idea. The fire was written down in the logbook, and that was not enough. What the four had decided did not reach the people who had the candles.
 
 So the lesson is simple. When something goes a little bit wrong again and again, do not just put it out and carry on. Stop, ask what it is trying to tell you, and make sure that the right person hears.
