@@ -22,24 +22,16 @@ Robin Warren did not work with ulcers. He was a pathologist, which is a doctor w
 
 Other doctors told him this could not be right. Everybody knew that nothing could live in the stomach, because of the acid. They also asked him a question. If the bacteria were really there, why had nobody seen them before? In fact people had seen them, again and again, for almost a hundred years. Each time they had decided that it did not matter.
 
-Warren went on looking by himself for two years. Then Barry Marshall came to see him. Marshall was learning to be a stomach doctor and needed a project. Warren had the slides. Marshall had the patients. They began to work together, and other people in the two hospitals helped them.
+Warren went on looking by himself for two years. Then Barry Marshall came to see him. Marshall was a young doctor still in training. He was spending six months with the stomach doctors, and he needed a project. Warren had the slides. Marshall had the patients. They began to work together, and other people in the two hospitals helped them.
 
 <figure>
   <img src="/static/img/day-ten/helicobacter-giemsa-biopsy.jpg" alt="A blue-stained microscope picture of a fold in the stomach lining, with rows of pale rounded cells and many small dark curved rods scattered through the space between them">
-  <figcaption>The bacteria Warren saw. They are the small dark curved rods in the pale space in the middle. The big rounded shapes are the cells of a stomach. The blue is a dye. Ed Uthman, 2011, via <a href="https://commons.wikimedia.org/wiki/File:Helicobacter_pylori,_Gastric_Biopsy,_Giemsa_Stain_(5517582111).jpg">Wikimedia Commons</a>, CC BY 2.0.</figcaption>
+  <figcaption>The same kind of bacteria that Warren saw. They are the small dark curved rods in the pale space in the middle. The big rounded shapes are the cells of a stomach. The blue is a dye. Ed Uthman, 2011, via <a href="https://commons.wikimedia.org/wiki/File:Helicobacter_pylori,_Gastric_Biopsy,_Giemsa_Stain_(5517582111).jpg">Wikimedia Commons</a>, CC BY 2.0.</figcaption>
 </figure>
 
 ## The plates that were thrown away
 
-They had an idea, and it was really two ideas.
-
-The first was that these bacteria make the inside of the stomach sore and swollen. Doctors call that gastritis.
-
-The second was that ulcers grow in a stomach that is sore in this way. So if you could get rid of the bacteria, the ulcer would go away and stay away.
-
-Many doctors thought it was the other way round. Your body is full of bacteria that do no harm at all. Perhaps these were just harmless lodgers that liked to move into a stomach that was already sore.
-
-First the two men looked at 100 patients. A doctor passed a long bendy tube down each patient's throat and took two tiny scraps of the stomach. One scrap went to Warren's microscope. The other went to the laboratory, where people tried to grow the bacteria on a plate of special food.
+They did not start by looking for the cause of ulcers. They only wanted to know what these bacteria were, and what they were doing there. So the two men looked at 100 patients. A doctor passed a long bendy tube down each patient's throat and took two tiny scraps of the stomach. One scrap went to Warren's microscope. The other went to the laboratory, where people tried to grow the bacteria on a plate of special food.
 
 Warren could see plenty of bacteria. But on the plates nothing grew. This went on for month after month.
 
@@ -47,9 +39,19 @@ Then came Easter 1982. The laboratory was very busy, and nobody had time to chec
 
 Now Marshall found out why it had taken so long. The laboratory had a rule. If nothing had grown after two days, the plate went in the bin. That was a good rule for the germs that live in throats, which grow fast. These bacteria grew slowly. They needed more time, and until that Easter nobody had given it to them.
 
-When all the results were put together, 58 of the 100 patients had the bacteria. Thirteen of the patients had ulcers just past the stomach, and all thirteen had the bacteria. That looked very strong. But there was a problem. Half of the people whose stomachs looked perfectly normal had the bacteria too.
+When all the results were put together, 58 of the 100 patients had the bacteria. Thirteen of the patients had ulcers just past the stomach, and all thirteen had the bacteria. That looked very strong.
 
-So the bacteria and the ulcers went together. That did not show that one caused the other. To find out, somebody would have to put the bacteria into a healthy stomach and see what happened.
+Now they had an idea, and it was really two ideas.
+
+The first was that these bacteria make the inside of the stomach sore and swollen. Doctors call that gastritis. Warren had thought so for some time.
+
+The second was new, and it was Marshall's. Perhaps ulcers grow in a stomach that is sore in this way. Then if you could get rid of the bacteria, the ulcer would go away and stay away.
+
+Other doctors thought it was the other way round. Your body is full of bacteria that do no harm at all. Perhaps these were just harmless lodgers that liked to move into a stomach that was already sore.
+
+And there was a problem. Half of the people whose stomachs looked perfectly normal had the bacteria too.
+
+The bacteria and the ulcers went together. That did not show that one caused the other. To find out, somebody would have to put the bacteria into a healthy stomach and see what happened.
 
 ## Four piglets
 
@@ -67,7 +69,7 @@ He had his own stomach checked before he started. Another doctor passed the tube
 
 He made sure there was a way out. The bacteria came from a patient whom he had already treated and cured. He knew that there was medicine that could kill them.
 
-And he knew what it would mean if he was wrong. If he drank the bacteria and nothing happened, then his big idea might be a mistake, and he would have to go and do some other job.
+And he knew, he said later, what it would mean if he was wrong. If he drank the bacteria and nothing happened, then his big idea might be a mistake, and he would have to go and do some other job.
 
 <figure>
   <img src="/static/img/day-ten/nobel-museum-jar.jpg" alt="A small empty glass jar with a metal screw cap lying on a pale surface, throwing a long shadow">
@@ -80,15 +82,15 @@ At first he felt fine. That was what he expected. He thought he might feel nothi
 
 Then one evening he ate a small plate of noodles and felt much too full. After about a week he started waking up at dawn and running to the bathroom to be sick. He was tired and sweaty. His wife told him that his breath smelled horrible. The people he worked with had noticed as well. They were too polite to say so, but they had moved to another room.
 
-He could not be sure what it meant. Was he really ill, or was he imagining it because he wanted it to be true? He could not tell from the inside. Somebody else had to look.
+He could not be sure what it meant. Was he really ill, or was he imagining it? He could not tell from the inside. Somebody else had to look.
 
 On the tenth day the other doctor passed the tube down again and took two scraps. Under the microscope they were full of bacteria. The inside of his stomach was sore and swollen. Before he drank, it had been healthy. So the bacteria could make a healthy person ill.
 
 Two scraps are not many. So on the fourteenth day they looked again, and this time they took eight.
 
-The bacteria were gone. There were none in any of the eight scraps. The soreness was healing by itself. His own body had cleared them out, and to this day he does not know how. He did take some medicine after that, but by then there was nothing left for it to kill.
+The bacteria were gone. There were none in any of the eight scraps. The soreness was healing by itself. His own body had cleared them out, and to this day he does not know how. He did take some medicine after that, but by then they could find nothing left for it to kill.
 
-Think about that for a moment. On day ten the answer was plain. On day fourteen it had almost vanished. If they had looked only once, and looked four days later, it would have seemed as if nothing much had happened, just as it had with the piglets.
+Think about that for a moment. On day ten the answer was plain. On day fourteen it had almost vanished. If they had looked only once, and looked four days later, he would have been a man who had felt ill for a while, with no germs to show for it.
 
 ## The people who caught it by accident
 
@@ -96,15 +98,15 @@ When Marshall wrote about his experiment, he remembered some old reports. One of
 
 Some American doctors had been measuring the acid in the stomachs of healthy people. While they were doing it, the acid in 17 of the 37 people almost stopped. Some of them had stomach pains. Their stomachs were very sore. The doctors guessed that it was some kind of infection. They looked for a germ and could not find one.
 
-It was the same illness that Marshall had. It had happened by accident, to more people, five years earlier. Something on the equipment had been passing the germ along.
+Marshall thought it was the same illness that he had. It had happened by accident, to more people, five years earlier. Something on the equipment, he thought, had been passing the germ along.
 
-One team in Dallas, in Texas, had kept samples of blood and stomach from cases like these. Many years later, in 2000, they tested them. In most of them they found signs of the same bacteria. They also asked the people to come back. After about twelve years, most of them still had the bacteria.
+One team in Dallas, in Texas, had kept samples of blood and stomach from cases like these. Years later they tested them for the right thing. In most of them they found signs of the same bacteria. They also asked the people to come back. After about twelve years, most of them still had the bacteria.
 
 So Marshall was unusual. His body got rid of the germs in less than two weeks. Most people's bodies do not. A doctor in New Zealand also swallowed the bacteria on purpose, and it took him years to get well.
 
 ## The experiment that settled it
 
-Marshall had shown that the bacteria could make a stomach sore. He had not shown that they cause ulcers. He had not had an ulcer. The report he wrote was careful to say so.
+Marshall had shown that the bacteria could make a stomach sore. He had not shown that they cause ulcers. He had not had an ulcer. The report he wrote only suggested that ulcers might come later, if the germs stayed.
 
 The second idea needed a slower kind of experiment. In 1985 he and Warren and others began a trial with 100 people who had both an ulcer and the bacteria. Some got medicine that would kill the bacteria. Some got medicine that only turned down the acid. Nobody was told who had which, not even Marshall. He was not allowed to talk to the patients, in case they gave it away.
 
@@ -131,7 +133,7 @@ What does this story teach? A few plain things.
 
 **When you look matters as much as how you look.** The plates showed nothing after two days and something after five. Marshall's stomach gave a clear answer on day ten and hardly any on day fourteen. The acid medicine looked good after six weeks and bad after a year. Nothing was broken. People were just looking at the wrong time. If you look and see nothing, ask whether you looked too soon or too late.
 
-**Decide what would prove you wrong.** Marshall knew before he drank that if nothing happened, his idea was in trouble. That is what makes it a test. In another story here, a professor drank [a glass of cholera germs](/experiments/2026/10/19/one-cubic-centimetre.html#young), and he had an excuse ready for every answer.
+**Decide what would prove you wrong.** Marshall has said that he knew before he drank: if nothing happened, his idea was in trouble. That is what makes it a test. In another story here, a professor drank [a glass of cholera germs](/experiments/2026/10/19/one-cubic-centimetre.html#young), and he had an explanation ready for every answer.
 
 **Check before, not only after.** If nobody had looked at his stomach first, nobody could have said that the germs had changed it.
 
