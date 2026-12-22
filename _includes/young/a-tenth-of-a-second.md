@@ -45,7 +45,7 @@ On January 18th a Patriot at Dhahran fired at something it took for a Scud, and 
 
 But at the time many people believed that the Patriot was nearly perfect. The President of the United States said that it had intercepted 41 Scuds out of 42. To intercept something is to catch it on its way.
 
-There was one more thing that nobody had tested. The Patriot had been designed to move about. It was meant to stop somewhere, run for a few hours, then pack up and drive off before an enemy could find it. In the desert it stayed in one place, and it might be left on for days. The people in Alabama did not think that anyone would do that.
+One more thing was being tested in the desert, and nobody had said so. The Patriot had been designed to move about. It was meant to stop somewhere, run for a few hours, then pack up and drive off before an enemy could find it. In the desert it stayed in one place, and it might be left on for days. The people in Alabama did not think that anyone would do that.
 
 ## The little window in the sky
 
