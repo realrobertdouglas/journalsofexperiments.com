@@ -28,7 +28,7 @@ We know very little about what he thought. No letter or notebook of his was foun
 
 Edison wanted to know two things. First, which chemical glows most brightly when X-rays hit it? With a bright enough screen, a doctor could look straight at a broken bone, and not have to wait for a photograph. Edison's workers tried more than 1,800 chemicals. The best was called calcium tungstate. Second, could something that glowed so brightly be made into a new kind of lamp?
 
-There was a third question. Do the rays do anything to the hand? A few people wondered. A doctor in Boston thought that rays strong enough to go through a body must do something to it, and he kept himself out of their way. But as far as we can tell, nobody in Edison's laboratory was asking that question in the spring of 1896. The rays went through, and the hand felt nothing.
+There was a third question. Do the rays do anything to the hand? A few people wondered. A doctor in Boston thought that rays strong enough to go through a body must do something to it, and he protected himself. But as far as we can tell, nobody in Edison's laboratory was asking that question in the spring of 1896. The rays went through, and the hand felt nothing.
 
 ## The hand that tested the tubes
 
@@ -38,7 +38,7 @@ The checking was done with a fluoroscope: a box you held up to your eyes, with a
 
 So that is what people did. Clarence Dally held the box in one hand and put the other hand in front of the tube. If the bones showed up well, the tube was good. It was quick, it was easy, and nearly everyone who worked with X-rays did it. His doctor said that he did it "continuously, day after day".
 
-It did not have to be a hand. A few years later a doctor named Carl Beck used the bones of a skeleton's hand, so that he could look at those and keep his own hand away.
+It did not have to be a hand. Later on a doctor named Carl Beck used the bones of a skeleton's hand, so that he could look at those and keep his own hand away.
 
 <figure>
   <img src="/static/img/the-other-hand/morton-1896.jpg" alt="A man bends to a hooded viewing box held in one hand and spreads the fingers of the other in front of a glass bulb, while a bearded man sits below him with his own hand on a photographic plate">
@@ -67,17 +67,17 @@ But the sore did not go away. So he began to test the tubes with his right hand.
 
 Think about what that means. If you have a ruler and it breaks, you get another ruler. That is sensible. Clarence Dally had been using his left hand as a measuring tool, and the tool had gone wrong, so he used the other one. The bones of the right hand made just as good a shadow. As far as the tubes were concerned, nothing had changed. But the right hand was in the same rays that had hurt the left.
 
-Some time later Edison had trouble with his eyes. He told one newspaper that he had warned Clarence Dally then that the tubes were dangerous. Another newspaper told it differently, and said that Edison had asked him to carry on alone for a while. We cannot tell which is right. Clarence Dally was away when the reporters came, and nobody printed his side.
+Some time later Edison had trouble with his eyes. He told one newspaper that he had warned Clarence Dally then that the tubes were dangerous. Another newspaper told it differently. It said that Edison had asked him to carry on alone for a while, and that this was before Clarence Dally had complained of anything. We cannot tell which is right. Clarence Dally was away when the reporters came, and nobody printed his side.
 
 Edison did give up the lamp. He said that the X-rays had made his assistant's hair fall out and had hurt his skin, and so he "dropped it."
 
 ## What the doctors counted
 
-Two men in Boston had an argument about it. William Rollins was a dentist who built X-ray machines in the evenings. In 1901 he put a guinea pig in a metal box and shone X-rays on it for two hours a day. It died after eleven days, without a burn on it anywhere. He tried again, and the second one died after eight. He said that every X-ray tube should have a box round it, to stop the rays from going everywhere.
+Two men in Boston had an argument about it. William Rollins was a dentist who built X-ray machines in the evenings. In 1901 he reported an experiment. He had put a guinea pig in a metal box and shone X-rays on it for two hours a day. It died after eleven days, without a burn on it anywhere. He tried again, and the second one died after eight. He said that every X-ray tube should have a box round it, to stop the rays from going everywhere.
 
 Ernest Codman was a surgeon. He answered that he had counted about ten thousand X-rays taken of patients, without one burn. In 1902 he went further, and collected every X-ray injury he could find in print. There were fewer than two hundred. Fifty-five of them had happened in 1896, and only one in 1901. He said that a patient's chance of being hurt was less than one in ten thousand.
 
-He was careful, and about patients he was probably right. A patient has an X-ray once or twice. But the people who made the tubes were in front of the rays every day, for years. Codman knew that they were getting sores on their hands. He said that many of them had probably never been counted, and that people who worked with the tubes all the time should have them shut in a box. Three of the workers on his list came from Thomson's letters. In the list they have no names.
+He was careful, and his numbers were about patients. A patient has an X-ray once or twice. But the people who made the tubes were in front of the rays every day, for years. Codman knew that they were getting sores on their hands. He said that many of them had probably never been counted, and that people who worked with the tubes all the time should have them shut in a box. Three of the workers on his list came from Thomson's letters. In the list they have no names.
 
 That same spring, doctors were trying to mend Clarence Dally's left wrist with skin from his leg. They used 144 small pieces. The new skin would not grow. Then they looked at a sore on his hand under a microscope, and found that it was cancer.
 
@@ -101,14 +101,14 @@ People took a long time to learn to be careful. In 1903 William Rollins complain
 
 What does this story teach? A few plain things.
 
-**An instrument can tell you more than one thing.** Clarence Dally's hand told him about the tube: good bones, good tube. It was also telling him about the rays, by getting sore. He looked at the first message many times a day, because that was his job. He saw the second one too, and he knew what it meant. But it was not what he was looking for, and so it did not stop him.
+**An instrument can tell you more than one thing.** Clarence Dally's hand told him about the tube: good bones, good tube. It was also telling him about the rays, by getting sore. He looked at the first message many times a day, because that was his job. He saw the second one too, and he knew what had caused it. But it was not what he was looking for, and so it did not stop him.
 
-**Knowing about a danger is not the same as doing something about it.** Three men were burned in 1896. Mr Hawks covered his hand. Mr Thomson risked one finger, to find something out, and wrote down what he learned. Clarence Dally used his other hand. That solved the problem of testing the tubes, but not the problem of the burns.
+**Knowing about a danger is not the same as doing something about it.** Three of the men in this story were burned in 1896. Mr Hawks covered his hand. Mr Thomson risked one finger, to find something out, and wrote down what he learned. Clarence Dally used his other hand. That solved the problem of testing the tubes, but not the problem of the burns.
 
 **Decide beforehand what would make you stop.** As far as we know, nobody in the laboratory ever said, "If a hand goes red, we stop using hands." When you are busy and enjoying your work, it is hard to make a rule like that. It is easier to make it before you begin.
 
 **Some dangers are slow.** A hot stove warns you straight away. X-rays did not. The burns took days, and the cancer took years.
 
-**Ask who has been left out of the count.** Dr Codman's numbers about patients were good numbers. But the people in the most danger were not patients. They were the workers, and he said so himself.
+**Ask who has been left out of the count.** Dr Codman's numbers about patients were good numbers. But the people in the most danger were not patients. They were the workers, and he said himself that many of them had not been counted.
 
 So the lesson is simple. When something goes wrong because of what you are doing, do not only change hands. Change what you are doing.
