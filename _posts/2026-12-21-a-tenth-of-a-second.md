@@ -4,8 +4,14 @@ title:  "A Tenth of a Second"
 subtitle: "The story of the Patriot battery at Dhahran, February 1991: the clock that lost a third of a second in a hundred hours, the data that showed it slipping, and the warning that did not say how long was too long."
 date:   2026-12-21 13:00:00 +0000
 young: young/a-tenth-of-a-second.md
+audio: https://audio.journalsofexperiments.com/a-tenth-of-a-second.mp3
+audio_length: 12909106
+audio_duration: "26:53"
 categories: [experiments]
 comments: false
+audio_young: https://audio.journalsofexperiments.com/a-tenth-of-a-second-young.mp3
+audio_young_length: 6915293
+audio_young_duration: "14:24"
 ---
 
 On the evening of February 25, 1991, at Dhahran on the Gulf coast of Saudi Arabia, a computer in a parked van had been counting for more than a hundred hours. It counted tenths of a second, in whole numbers, one after another, and it had not missed any. At the hundredth hour the count stood at 3,600,000.
