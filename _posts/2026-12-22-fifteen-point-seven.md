@@ -4,6 +4,12 @@ title:  "Fifteen Point Seven"
 subtitle: "The story of the tsunami calculation at Fukushima Daiichi, 2008 to 2011: the wave a computer put over the ground at 15.7 metres, the second opinion that was asked for, and the other wave that came first."
 date:   2026-12-22 06:15:00 +0000
 young: young/fifteen-point-seven.md
+audio: https://audio.journalsofexperiments.com/fifteen-point-seven.mp3
+audio_length: 15715378
+audio_duration: "32:44"
+audio_young: https://audio.journalsofexperiments.com/fifteen-point-seven-young.mp3
+audio_young_length: 6947549
+audio_young_duration: "14:28"
 categories: [experiments]
 comments: false
 ---
