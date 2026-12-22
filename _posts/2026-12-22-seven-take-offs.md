@@ -4,6 +4,12 @@ title:  "Seven Take-Offs"
 subtitle: "The story of the Orteig Prize, 1919 to 1927: the twenty-five thousand dollars for one flight across the Atlantic, the six men who died before anyone made it, and the curve that ran out of measurements at 4,200 pounds."
 date:   2026-12-22 06:30:00 +0000
 young: young/seven-take-offs.md
+audio: https://audio.journalsofexperiments.com/seven-take-offs.mp3
+audio_length: 17107946
+audio_duration: "35:38"
+audio_young: https://audio.journalsofexperiments.com/seven-take-offs-young.mp3
+audio_young_length: 7622229
+audio_young_duration: "15:52"
 categories: [experiments]
 comments: false
 ---
