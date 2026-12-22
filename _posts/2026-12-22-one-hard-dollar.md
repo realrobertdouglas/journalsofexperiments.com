@@ -4,6 +4,12 @@ title:  "One Hard Dollar"
 subtitle: "The story of Poyais and the Mosquito Shore, 1820 to 1824: the country that was issued on paper before it was built, and the banknote that could be cashed only in a town that was not there."
 date:   2026-12-22 06:10:00 +0000
 young: young/one-hard-dollar.md
+audio: https://audio.journalsofexperiments.com/one-hard-dollar.mp3
+audio_length: 18107306
+audio_duration: "37:43"
+audio_young: https://audio.journalsofexperiments.com/one-hard-dollar-young.mp3
+audio_young_length: 6275733
+audio_young_duration: "13:04"
 categories: [experiments]
 comments: false
 ---
