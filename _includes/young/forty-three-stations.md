@@ -92,7 +92,7 @@ This was a very good idea. Think about how simple it is. Count the red dishes be
 
 As far as the records show, nobody ever did it. Camp Detrick made a different rule. It said the red germ must not be used where the cloud could get into a hospital. That was a kind rule, because it kept sick people safer. But it also meant that nobody would find out the answer.
 
-The tests went on in other places for years. Then hospitals all over the country, a long way from any test, began to find the red germ in patients who were weak or very ill. By about 1970 the big medical magazines were warning that it was not harmless after all. It hardly ever hurts a healthy person. It can be very dangerous to somebody who is old, or very young, or getting over an operation. In November 1969 President Nixon stopped America's work on germ weapons.
+The tests went on for years. Then hospitals all over the country, a long way from any test, began to find the red germ in patients who were weak or very ill. By about 1970 the big medical magazines were warning that it was not harmless after all. It hardly ever hurts a healthy person. It can be very dangerous to somebody who is old, or very young, or getting over an operation. In November 1969 President Nixon stopped America's work on germ weapons.
 
 ## How the secret came out
 
