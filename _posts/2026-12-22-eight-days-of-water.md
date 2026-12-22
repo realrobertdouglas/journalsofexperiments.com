@@ -4,6 +4,12 @@ title:  "Eight Days of Water"
 subtitle: "The story of the Lunar-Mars Life Support Test Project, 1995 to 1997: the four people who lived for 91 days on the same eight days of water, and the reading that came from the crew instead of the machine."
 date:   2026-12-22 00:00:00 +0000
 young: young/eight-days-of-water.md
+audio: https://audio.journalsofexperiments.com/eight-days-of-water.mp3
+audio_length: 15121138
+audio_duration: "31:30"
+audio_young: https://audio.journalsofexperiments.com/eight-days-of-water-young.mp3
+audio_young_length: 6254621
+audio_young_duration: "13:01"
 categories: [experiments]
 comments: false
 ---
