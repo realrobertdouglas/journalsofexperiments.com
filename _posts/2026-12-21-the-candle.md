@@ -4,6 +4,12 @@ title:  "The Candle"
 subtitle: "The story of the leak tests and the fire at the Browns Ferry nuclear plant, 1973 to 1981: the flame that showed which way the air was going, the small fires it lit that were pinched out by hand, and the one that went through the wall and burned for seven hours."
 date:   2026-12-21 18:00:00 +0000
 young: young/the-candle.md
+audio: https://audio.journalsofexperiments.com/the-candle.mp3
+audio_length: 17856160
+audio_duration: "37:11"
+audio_young: https://audio.journalsofexperiments.com/the-candle-young.mp3
+audio_young_length: 6641291
+audio_young_duration: "13:50"
 categories: [experiments]
 comments: false
 ---
