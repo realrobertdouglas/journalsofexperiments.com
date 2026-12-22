@@ -4,6 +4,12 @@ title:  "Eighty-Four Degrees"
 subtitle: "The story of Apollo 13's oxygen tank no. 2, 1962 to 1971: the tank that would not empty, the switches everyone believed would protect it, and the gauge that stopped at the end of its scale and was taken to mean that all was well."
 date:   2026-12-21 09:00:00 +0000
 young: young/eighty-four-degrees.md
+audio: https://audio.journalsofexperiments.com/eighty-four-degrees.mp3
+audio_length: 14872882
+audio_duration: "30:58"
+audio_young: https://audio.journalsofexperiments.com/eighty-four-degrees-young.mp3
+audio_young_length: 7065245
+audio_young_duration: "14:43"
 categories: [experiments]
 comments: false
 ---
