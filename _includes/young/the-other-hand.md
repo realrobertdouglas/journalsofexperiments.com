@@ -93,7 +93,7 @@ But the illness had not stopped. There were two more operations that autumn, and
 
 In 1936 a Boston doctor named Percy Brown wrote a book about twenty-eight Americans who had died because of their work with X-rays. Clarence Dally came first.
 
-His brother Charles, who had worked beside him on the same tubes, was still alive then. His hands and face had been hurt as well, and after nearly forty years the trouble had never stopped. But Mr Hawks, the young man with the tin foil, wrote to say that his hand had got better. He had given up working with X-rays. It had scars, and the nails were a little brittle.
+His brother Charles, who had worked beside him on the same tubes, was still alive then. His hands and face had been hurt as well, and after nearly forty years the trouble had never stopped. But Mr Hawks, the young man with the tin foil, had given up working with X-rays, and he wrote to say that his hand had got better. It had scars, and the nails were a little brittle.
 
 People took a long time to learn to be careful. In 1903 William Rollins complained that the pictures in the makers' catalogues still showed X-ray tubes with nothing round them.
 
