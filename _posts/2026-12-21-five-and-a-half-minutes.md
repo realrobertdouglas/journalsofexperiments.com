@@ -4,6 +4,12 @@ title:  "Five and a Half Minutes"
 subtitle: "The story of the Mississippi Basin Model, 1943 to 1993: a river cast in concrete to plan two hundred reservoirs, and the sixteen days when it was asked something else and somebody was on the telephone to hear the answer."
 date:   2026-12-21 04:00:00 +0000
 young: young/five-and-a-half-minutes.md
+audio: https://audio.journalsofexperiments.com/five-and-a-half-minutes.mp3
+audio_length: 13950138
+audio_duration: "29:03"
+audio_young: https://audio.journalsofexperiments.com/five-and-a-half-minutes-young.mp3
+audio_young_length: 6885733
+audio_young_duration: "14:20"
 categories: [experiments]
 comments: false
 ---
