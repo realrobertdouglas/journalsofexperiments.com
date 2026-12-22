@@ -4,7 +4,7 @@ This is the same story as the full entry, told more plainly. The button at the t
 
 On September 23rd 1999, at two in the morning, a group of people in California were listening to a sound from Mars. It was a single radio note, and it came from a spacecraft called the Mars Climate Orbiter. It had been flying for nine months, and now it was arriving.
 
-An orbiter is a spacecraft that goes round and round a planet. To get into orbit it has to slow down at exactly the right place, so that the planet's gravity can catch it. The orbiter's engine had just started. It would burn for sixteen minutes.
+An orbiter is a spacecraft that goes round and round a planet. To get into orbit it has to slow down at exactly the right place, so that the planet's gravity can catch it. They had just heard that the orbiter's engine had started. It would burn for sixteen minutes.
 
 About five minutes after the engine started, the orbiter would fly behind Mars, and the note would stop. That was supposed to happen. Twenty-one minutes after that, the orbiter would come out on the other side, and the note would start again. The people who steered it had worked out the time to the very second.
 
@@ -66,7 +66,7 @@ There were three chances to find the mistake before the launch. People met to re
 
 ## The e-mail
 
-The orbiter was launched on December 11th 1998. At first the navigators could not read the file at all, because it was laid out wrongly. It took four months to put that right. During those months they worked out the nudges for themselves as well as they could. They did not use the wrong numbers, because they could not read them.
+The orbiter was launched on December 11th 1998. At first the navigators could not use the file, because it was laid out wrongly. It took four months to put that right. During those months they worked out the nudges for themselves as well as they could. They did not steer by the wrong numbers, because they were not using the file.
 
 In April 1999 the file was mended. Now the navigators could check it.
 
@@ -86,19 +86,19 @@ The navigators had a difficulty too. Their way of measuring only worked for move
 
 All summer there were more clues.
 
-In July the navigators planned a change of course, and it had to be nearly four times as big as the last one. On the same day the orbiter's solar wing had a fault. It was a frightening one, and for six weeks the team in Denver worked hard to deal with it. They did. But it took all their attention.
+In July the navigators planned a change of course, and it had to be nearly four times as big as the last one. On the day the change was made, the orbiter's solar wing had a fault. It might have spoiled the arrival at Mars, and for six weeks the team in Denver worked hard to deal with it. They did. But it took all their attention.
 
 In August the navigators worked out the path in three different ways and got three different answers. That is a sign that something is wrong. They asked to aim higher, to be safe. The managers chose a height that was not so high. They said that if there was trouble, the path could be changed one more time at the end.
 
 In September there was a big meeting to ask if everything was ready. The navigators said that they had no concerns.
 
-Eight days before the orbiter arrived, they changed its course for the fourth time, and it came out lower than it should have. A fifth change was written and tested, just in case. But the managers thought that the orbiter was still high enough, and that firing the engines so close to Mars might cause a new problem. They decided not to do it. They decided at a meeting on a Saturday, and the navigators were not invited. When the navigators were told, they agreed.
+Eight days before the orbiter arrived, they changed its course for the fourth time, and it came out lower than it should have. A fifth change was written and tested, just in case. But the managers thought that the orbiter was still high enough, and that firing the engines so close to Mars might cause a new problem. They decided not to do it. They decided at a meeting on a Saturday, and the navigators were not invited. Two groups of experts wrote reports about it afterwards. One report says that when the navigators were told, they agreed. The other says that somebody did ask for the fifth change, but it was not made.
 
 Then, in the last few hours, Mars began to pull on the orbiter, and the sums changed. First it looked as if the orbiter would pass at 150 kilometres. Then it was 110. After the note had stopped, it was 57.
 
 ## Finding out
 
-The next day JPL chose eleven people to find out what had gone wrong. Most of them had been in charge of steering spacecraft in earlier years.
+The next day JPL chose eleven people to find out what had gone wrong. Many of them had been in charge of steering spacecraft, or of planning their paths, in earlier years.
 
 They made a list of everything that could have put the orbiter in the wrong place. Was Mars where they thought it was? Yes. Were the big radio dishes working? Yes. Was there a leak? No. They crossed things off until there was only one left: the nudges.
 
@@ -106,7 +106,7 @@ On September 28th they talked to the team in Denver on the telephone and asked f
 
 It had taken one day.
 
-Then they tried it out. They took the navigators' sums, made every nudge 4.45 times bigger, changed nothing else, and did the sums again. The new answer was 160 kilometres closer to Mars. That was the mistake.
+Then they tried it out. They asked the navigators to take their old sums, make every nudge 4.45 times bigger, change nothing else, and do the sums again. The new answer was 160 kilometres closer to Mars. That was the mistake.
 
 <figure>
   <img src="/static/img/forty-nine-seconds/encounter-diagram.jpg" alt="A drawing of two paths curving round a circle marked Mars. The upper, estimated path has short downward arrows and passes at 226 km; the lower, actual path has long downward arrows and passes at 57 km">
@@ -119,9 +119,9 @@ A man called Edward Weiler, who was in charge of space science at NASA, spoke ab
 
 The Mars Polar Lander, the other half of the mission, reached Mars on December 3rd 1999. It was lost too, for a different reason. Its computer was probably fooled by a bump when its legs unfolded, thought that it had landed, and turned the engines off too soon.
 
-NASA changed a lot of things after that. For the next orbiter, Mars Odyssey, the papers that went between the two teams listed both kinds of unit. There were more people and more checks, and there was a second way of measuring where the spacecraft was. In October 2001 it reached Mars and passed within one kilometre of the place it was aimed at.
+NASA changed a lot of things after that. For the next orbiter, Mars Odyssey, the papers handed from one group to another listed both kinds of unit. There were more people and more checks, and there was a second way of measuring where the spacecraft was. In October 2001 it reached Mars and passed within one kilometre of the place it was aimed at.
 
-The weather instrument had to wait. It had been lost once before, on a spacecraft in 1993, and now it was lost again. The same team built a third one. It reached Mars in 2006, and that one worked.
+The weather instrument had to wait. It had been lost once before, on a spacecraft in 1993, and now it was lost again. The same team built a third one. In March 2006 it was going round Mars and looking at it.
 
 ## What it teaches
 
@@ -135,6 +135,6 @@ What does this story teach? A few plain things.
 
 **Say how sure you are.** The navigators knew that something was wrong, but they did not tell the managers how worried they ought to be. If there is something you cannot explain, say so out loud, and say that your answer might be a long way out.
 
-**Everybody's job can turn into nobody's job.** Both teams knew about the question. Both teams were kind and clever and busy. But nobody was told, "This one is yours, and we need the answer by Friday."
+**Everybody's job can turn into nobody's job.** Both teams knew about the question. Both teams were busy. But nobody was told, "This one is yours, and we need the answer by Friday."
 
 So the lesson is simple. When you ask an important question, do not just send it and hope. Keep asking until somebody answers.
