@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Half a Walnut Shell"
-subtitle: "The story of the smallpox experiment at Newgate prison, 1721 to 1724: the six prisoners who let a surgeon put the disease into their arms in exchange for their freedom, the one of them it could not touch, and the six servants nobody had thought to ask about."
+subtitle: "The story of the smallpox experiment at Newgate prison, 1721 to 1724: the six prisoners who let a surgeon put the disease into their arms in exchange for their freedom, the one of them it could not touch, and the six servants the experiment had not asked about."
 date:   2026-12-21 14:00:00 +0000
 young: young/half-a-walnut-shell.md
 categories: [experiments]
@@ -30,6 +30,8 @@ Charles Maitland had learned the operation in Turkey. In 1717 he was surgeon to 
 She described how it was done: "the old woman comes with a nut-shell full of the matter of the best sort of small-pox, and asks what vein you please to have opened." The woman opened the vein with a large needle, put in as much matter as would lie on the needle's head, "and after that binds up the little wound with a hollow bit of shell." The fever came on the eighth day, she wrote, and kept people in bed for two days. "There is no example of any one that has died in it." She was "patriot enough to take pains to bring this useful invention into fashion in England."
 
 In March 1718 she had it done to her small son at Pera, outside Constantinople. Maitland found the matter and an old Greek woman held the needle. She went to work, he wrote, "so awkwardly by the shaking of her Hand, and put the Child to so much Torture with her blunt and rusty Needle, that I pitied his Cries." He did the boy's other arm himself.
+
+Five days later, on March 23, Lady Mary wrote to her husband that the boy was "singing and playing, very impatient for his supper." There was a baby daughter as well, and she would have to wait. "I cannot engraft the girl; her nurse has not had the small-pox." The letter does not say why that mattered.
 
 <figure>
   <img src="/static/img/half-a-walnut-shell/lady-mary.jpg" alt="An oval engraved portrait of a young woman in a dark fur-edged gown and a turban-like headdress with a jewel and a feather">
@@ -64,6 +66,8 @@ The first was that the operation was safe. By a reckoning made soon afterwards, 
 He had asked in Constantinople, and everyone he asked had said yes. But he had wondered "not a little" that although accounts of the practice had been sent to England more than once, "there had never been hitherto any fair and full Trial made of it."
 
 There was a fourth question. It is not on Maitland's list, and he admitted afterwards that it had not crossed his mind. It was whether a person who had been given smallpox through a cut could pass it to somebody else.
+
+It may have crossed Lady Mary's. The plain reading of her letter is that she would not have the baby inoculated because the nurse might catch smallpox from her. That is a reading and not a fact: she gave no reason, and Maitland's book does not mention it.
 
 ## What they built
 
@@ -140,7 +144,7 @@ Five recovered. One of the maids died. Maitland says of her that she "would not 
 
 The child's mother, Ann Batt, signed a certificate too. She believed that the servants had caught it from "carrying about and frequently conversing with my said Daughter," because in all that time they had had nothing to do with anyone else who was ill. Ten days after Mary Batt, Maitland inoculated two brothers in Hertford named Heath, and it happened again. Their mother nursed them with a baby of about four months at her breast, all in the same bed, and the baby caught smallpox too, and recovered.
 
-Nothing written down at Newgate could have warned them. Maitland's journal follows six bodies from day to day, and says nothing about whether anyone else in the prison fell sick, one way or the other. The question had not been asked, so there is no blank on the page where the answer is missing. Maitland did not hide any of it. He printed the story of the Batts' servants in full, with the mother's certificate and the marks of two of the servants who lived. He also saw what it was worth to him. The sceptics said that inoculated smallpox was not real smallpox, and here were six grown people who had caught the real thing from a child, and a baby besides. "What stronger Proof can reasonably be desired of the genuine Small Pox?" he wrote. It was the answer to the second claim, and a better one than Newgate had given. Then, summing up, he used the same cases to show that the practice, prudently managed, "is always Safe and Useful, and the Issue ever Certain and Salutary." The maid had been entered in the account as evidence, on the side in favour.
+Nothing written down at Newgate could have warned them. Maitland's journal follows six bodies from day to day, and says nothing about whether anyone else in the prison fell sick, one way or the other. The question had not been asked there, so there is no blank on the page where the answer is missing. Maitland did not hide any of it. He printed the story of the Batts' servants in full, with the mother's certificate and the marks of two of the servants who lived. He also saw what it was worth to him. The sceptics said that inoculated smallpox was not real smallpox, and here were six grown people who had caught the real thing from a child, and a baby besides. "What stronger Proof can reasonably be desired of the genuine Small Pox?" he wrote. It was the answer to the second claim, and a better one than Newgate had given. Then, summing up, he used the same cases to show that the practice, prudently managed, "is always Safe and Useful, and the Issue ever Certain and Salutary." The maid had been entered in the account as evidence, on the side in favour.
 
 In his second pamphlet, pressed by Wagstaffe, he was less sure. It "seem'd probable," he wrote, that the servants had caught it from the child, but there had been smallpox in the villages round Hertford for months before anyone was inoculated there.
 
@@ -188,6 +192,8 @@ The strong evidence came from two people. One was Richard Evans, whose presence 
 
 The other lesson is about edges. The men in that ward were careful observers. They counted the pustules, they dated the fevers, they argued over the length of a cut, and they invited their opponents in to look. All of it was directed at what lay under the shell. The person in the experiment was the person with the wound, and the harm they were looking for was harm to him or her. A disease does not keep to that rule. The first death on Jurin's list of nine was in April 1722. The maid at the Batts' house had died the autumn before. She is not among the nine, because she had not been inoculated. She had picked up a child.
 
+The question could have been asked. If Lady Mary's line about the nurse means what it seems to mean, she had asked it three years before Newgate, about one woman in her own house, and her answer was to wait.
+
 Nothing was hidden. Maitland printed it himself, and used it to prove that the smallpox was real. He did not set the maid's death against the word safe. Two years after that, when Jurin asked every inoculator in the country for the name and the age, the place, the manner, the days and the event, for each person who was cut, he left no line for whoever else was at home.
 
 ## Sources
@@ -200,7 +206,7 @@ Nothing was hidden. Maitland printed it himself, and used it to prove that the s
 - Richard Mead, *A Discourse on the Small Pox and Measles*, London, 1748, pages 88 and 89. The Chinese method and the girl of eighteen. He counts the prisoners as seven. [archive.org](https://archive.org/details/bim_eighteenth-century_a-discourse-on-the-small_mead-richard_1748)
 - James Jurin, *An Account of the Success of Inoculating the Small Pox in Great Britain*, second edition, London, 1724. The two questions, the 14,823 and the 2,412, the 477 and the nine, the deaths of William Spencer and Lord Bathurst's servant, the table by age, the answer about contagion, and the notice to inoculators. [archive.org](https://archive.org/details/b30361230)
 - Edmund Massey, *A Letter to Mr. Maitland, in Vindication of the Sermon against Inoculation*, London, 1722, pages 19 and 20. Lives forfeit to the law. [archive.org](https://archive.org/details/b30365119)
-- *The Letters and Works of Lady Mary Wortley Montagu*, edited by Lord Wharncliffe, London, 1837, volume 1. The letter from Adrianople on ingrafting, and the introduction on her brother and her eyelashes. [archive.org](https://archive.org/details/lettersworksofla01mont)
+- *The Letters and Works of Lady Mary Wortley Montagu*, edited by Lord Wharncliffe, London, 1837, volume 1. The letter from Adrianople on ingrafting, the letter of March 23, 1718, about the nurse (page xxii, in the memoir by James Dallaway), and the introduction on her brother and her eyelashes. [archive.org](https://archive.org/details/lettersworksofla01mont)
 - *The Proceedings of the Old Bailey*, January, March and October 1720, March, April, May and December 1721, and the *Ordinary of Newgate's Accounts* for April 3, May 12 and September 11, 1721. The crimes, verdicts and sentences of the six, Ruth Jones and John Meff; the reprieves of May 1721; Mary North on the plantations; Alcock's second trial. Read in the Old Bailey Online project's open data set, University of Sheffield. [data set](https://orda.shef.ac.uk/articles/dataset/Old_Bailey_Online_XML_Data/4775434), [Mary North's second trial](https://www.oldbaileyonline.org/record/t17210301-61)
 - *The London Journal*, July 29, August 5, August 19, August 26 and September 2, 1721. The bargain, the convict ships, the man known to have had smallpox, the lady's son, and the seventh prisoner. It puts the operation on a Tuesday; Maitland and Boretius put it on Wednesday, August 9. The archive files these issues under 1720. [July 29](https://archive.org/details/sim_london-journal_1720-07-29_105), [August 5](https://archive.org/details/sim_london-journal_1720-08-05_106), [August 19](https://archive.org/details/sim_london-journal_1720-08-19_108), [August 26](https://archive.org/details/sim_london-journal_1720-08-26_109), [September 2](https://archive.org/details/sim_london-journal_1720-09-02_110)
 - *The Weekly Journal, or Saturday's Post*, August 19, September 9 and November 4, 1721. The gingerbread and the file, the seven names, the warrant for John Meff, and Alcock's return to Newgate. [Google Books](https://books.google.com/books?id=67_4_A_tOOQC)

@@ -23,7 +23,11 @@ The idea came from Turkey. A few years earlier an Englishwoman named Lady Mary W
 
 In Turkey she saw something that surprised her. An old woman would come to people's houses with a nutshell full of pus from a person who had smallpox lightly. She opened a vein with a needle, put in a tiny drop, and tied a bit of shell over the place. The person had a fever for a couple of days and a few spots, and got better. Lady Mary wrote home that in Turkey smallpox did no harm any more.
 
-This was called inoculation: giving somebody a small dose of a disease on purpose, so that they will not catch it badly later. Lady Mary had it done to her little boy. Maitland was the family's surgeon, and he helped. In April 1721, back in London, he did it to her small daughter as well, and doctors came to look at her. She was playing happily about the room.
+This was called inoculation: giving somebody a small dose of a disease on purpose, so that they will not catch it badly later. Lady Mary had it done to her little boy. Maitland was the family's surgeon, and he helped.
+
+She had a baby girl too, but the baby had to wait. Lady Mary wrote to her husband: "I cannot engraft the girl; her nurse has not had the small-pox." Engraft was her word for inoculate. She did not say why the nurse mattered. What do you think the reason was?
+
+In April 1721, back in London, Maitland inoculated the girl as well, and doctors came to look at her. She was playing happily about the room.
 
 <figure>
   <img src="/static/img/half-a-walnut-shell/lady-mary.jpg" alt="An oval picture of a young woman wearing a dark gown and a turban with a jewel and a feather">
@@ -54,7 +58,7 @@ Was it really smallpox? Some doctors said the spots might be only chickenpox, or
 
 Did it protect you? After having it this way, could you ever catch smallpox again? Maitland thought this was the most important question of the three.
 
-There was a fourth question, and nobody thought of it. Remember that. It comes back.
+There was a fourth question, and it was not on their list. Remember that, and remember the nurse. They come back.
 
 ## What happened to Evans
 
@@ -93,15 +97,17 @@ She did not catch smallpox.
 
 That was a very good test, because it could have come out the other way. But it was hard on Elizabeth Harrison, and it was only one person.
 
-## The question nobody asked
+## The question that was not on the list
 
 Then, in October 1721, Maitland inoculated a little girl near Hertford. Her name was Mary Batt and she was two and a half. She had about twenty spots and was soon well.
 
-While she had the spots, the servants in her house picked her up and hugged her, as they always did. There were six of them, four men and two women. Nobody told them not to. Nobody knew that there was any danger, and Maitland did not know either.
+While she had the spots, the servants in her house picked her up and hugged her, as they always did. There were six of them, four men and two women. They did not know that there was any danger, and Maitland did not know either.
 
 All six caught smallpox, the ordinary, dangerous kind. Five got better. One of the maids died.
 
-This was the fourth question. Can a person who has been inoculated give smallpox to somebody else? The answer was yes. In Newgate the doctors had looked very hard at the six prisoners. They had counted spots and written down fevers. But they never wrote down whether anybody else in the prison fell ill, because they had not thought to look.
+This was the fourth question. Can a person who has been inoculated give smallpox to somebody else? The answer was yes. In Newgate the doctors had looked very hard at the six prisoners. They had counted spots and written down fevers. But they never wrote down whether anybody else in the prison fell ill.
+
+Now think of Lady Mary's nurse, who had never had smallpox. Perhaps Lady Mary was afraid that the nurse would catch it from the baby. We cannot be sure, because she did not say. But if that was the reason, she had thought of the fourth question three years before the doctors did.
 
 Maitland was surprised, and he did not hide it. He printed the whole story in his book. He even used it. Some doctors said that inoculation did not give people real smallpox, and here was the proof that it did. But a few pages later he still wrote that inoculation was "always Safe and Useful." He did not tell us the maid's name.
 
