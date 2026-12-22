@@ -141,7 +141,7 @@ On the water, the two sides never agreed. "Even in retrospect and in the light o
 
 On the candle there was nothing left to dispute. "Has there been a recommendation that we eliminate the inspection of these types of leaks by candles?" Representative Frank Horton asked. "Yes," said the chairman of the Commission. "Yes," said his director of inspection.
 
-### After
+## After
 
 A bulletin had gone to every operating reactor in the country on the Monday after the fire. Inspectors then went to look at the walls of the other 51 plants. At 38 of them they found the fire barriers short of what had been promised: missing, or made of the wrong thing, or opened for some reason and never closed.
 
