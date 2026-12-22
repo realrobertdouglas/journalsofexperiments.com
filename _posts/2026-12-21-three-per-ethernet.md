@@ -4,6 +4,12 @@ title:  "Three per Ethernet"
 subtitle: "The story of the Morris worm, October and November 1988: the program that was meant to live unnoticed on about three machines in every local network, the one-in-seven rule that helped to fill them instead, and the count that nobody made."
 date:   2026-12-21 15:00:00 +0000
 young: young/three-per-ethernet.md
+audio: https://audio.journalsofexperiments.com/three-per-ethernet.mp3
+audio_length: 16770416
+audio_duration: "34:56"
+audio_young: https://audio.journalsofexperiments.com/three-per-ethernet-young.mp3
+audio_young_length: 7579035
+audio_young_duration: "15:47"
 categories: [experiments]
 comments: false
 ---
