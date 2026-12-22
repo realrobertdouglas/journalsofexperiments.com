@@ -1,7 +1,7 @@
 This is the same story as the full entry, told more plainly. The button at the top switches back to the full version, which gives the sources for everything here.
 
 <figure>
-  <img src="/static/img/a-pulse-of-seventy-six/title-page-1804.jpg" alt="The printed title page of a small 1804 book, reading A Treatise on Malignant Fever, with an attempt to prove its non-contagious nature, by Stubbins Ffirth, a native of Salem, New Jersey, house surgeon of the Philadelphia Dispensary, with a library stamp across the lower right corner">
+  <img src="/static/img/a-pulse-of-seventy-six/title-page-1804.jpg" alt="The printed title page of a small 1804 book, reading A Treatise on Malignant Fever, with an attempt to prove its non-contagious nature, by Stubbins Ffirth, a native of Salem, New Jersey, house surgeon of the Philadelphia Dispensary, with an oval library stamp of the Surgeon General's Office printed over the right-hand side, beside the epigraph">
   <figcaption>The title page of the book Stubbins Ffirth wrote in 1804. National Library of Medicine copy, via archive.org; public domain.</figcaption>
 </figure>
 
@@ -35,26 +35,26 @@ A contagious disease, he said, is one that spreads from the sick to the well "in
 
 Stop and look at that for a moment, because it decided everything. Everybody in the argument agreed that yellow fever stops when the first frost comes. So, by the meaning of the word that Ffirth had just written down, yellow fever could not possibly be contagious. The question was answered before he did a single experiment.
 
-He did not do this to cheat. That really was what the word meant to doctors in 1804, and he set his meaning out honestly in print, where everyone could see it. That is usually how it happens.
+He did not do this to cheat. He wrote the meaning down in print, where everyone could see it, and he said why he was writing it: that people use words that are "unintelligible, or not properly defined," so he would say what he meant by each one. He was being careful. He just did not notice that the meaning he had chosen answered the question for him. That is usually how it happens.
 
 <figure>
-  <img src="/static/img/a-pulse-of-seventy-six/to-the-inhabitants-1804.jpg" alt="A printed dedication page headed To the Inhabitants of Philadelphia, beginning Fellow Citizens, you who have felt, who have seen, and who have trembled at the dire progress of a malignant epidemic">
+  <img src="/static/img/a-pulse-of-seventy-six/to-the-inhabitants-1804.jpg" alt="A printed page headed To the Inhabitants of Philadelphia, beginning Fellow Citizens, you who have felt, who have seen, and who have trembled at the dire progress of a malignant epidemic">
   <figcaption>The page where Ffirth addressed the people of Philadelphia. National Library of Medicine copy, via archive.org; public domain.</figcaption>
 </figure>
 
 ## The experiments
 
-Another Philadelphia doctor, Isaac Cathrall, had already tried something similar. Starting in 1794 he had fed the black vomit to three cats, a dog and two fowls, and none of them became ill. Ffirth read that work, said it deserved great credit, and decided to take it much further.
+Another Philadelphia doctor, Isaac Cathrall, had already tried something similar. He put it on his own tongue in October 1794, and in October 1799 he put it on his skin and fed it to three cats, a dog and two fowls. None of them became ill. Ffirth read that work, said it deserved great credit, and decided to take it much further.
 
-He numbered his experiments from one to fifteen. The first few were on animals: a dog fed on the black vomit for a week, a cat for five days. Neither became ill.
+He numbered his experiments from one to fifteen. The first two were on animals that ate it: a dog fed on the black vomit for a week, a cat for five days. Neither became ill. The third one is worth remembering. He opened the skin on a dog's back, poured the black vomit into the gap and sewed it shut. The wound healed, the fluid was soaked up by the body, and the dog stayed perfectly well. That was the only time he put the stuff deep under an animal's skin.
 
 The fourth and fifth experiments are the pair worth remembering. He put an ounce of the black vomit straight into a vein of a dog, and the dog died within ten minutes. That looked dramatic. But instead of stopping there, Ffirth did exactly the same thing again with plain water, and that dog died too. So he wrote one short sentence saying that water put into a blood vessel kills in the same way, and that the first result therefore meant nothing.
 
 That second test with water is called a **control**. A control is a copy of your experiment with the important thing left out, so that you can see what would have happened anyway. Ffirth understood controls perfectly well. Remember that, because it matters at the end.
 
-Then he started on himself. On October 4th 1802 he made a small cut in his left arm and put the black vomit of a dying patient into it. Nothing happened. Four days later he did it again in the other arm. He repeated the two experiments, he wrote, "above twenty times on various parts of my body," through the outbreak of 1802 and the one of 1803. He put the fluid in his eye. He heated it and breathed the steam. Finally he swallowed it, first mixed with water and later on its own.
+Then he started on himself. On October 4th 1802 he made a small cut in his left arm and put the black vomit of a dying patient into it. The cut went a little red, and in three days that had gone and the wound had healed. Four days later he did it again in the other arm. He repeated the two experiments, he wrote, "above twenty times on various parts of my body," through the outbreak of 1802 and the one of 1803. He put the fluid in his eye. He heated it and breathed the steam. Finally he swallowed it, first mixed with water and later on its own.
 
-Doctors did this kind of thing to themselves in those days because there was no other way they could think of to ask the question, and because they did not want to put anyone else at risk. It is not how the question was finally answered.
+This is not how the question was finally answered.
 
 While he swallowed it, Ffirth measured the only thing he could measure: his own pulse. It was, he wrote, "beating seventy-six in a minute, moderately strong and full," and it "was not altered either in force or frequency."
 
@@ -72,11 +72,11 @@ He could not find that out, and his experiment had no way of showing it to him.
 
 ## The four drops
 
-Near the end of the book comes the fourteenth experiment. It is four sentences long and almost nobody notices it.
+Near the end of the book comes the fourteenth experiment. It is three sentences long and almost nobody notices it.
 
 The black vomit comes at the very end of the illness. But this time Ffirth used something different: the clear part of the **blood** of a patient in the first stage of the fever, in the first day or two of being ill. Doctors then treated the fever by bleeding patients, so this was easy for him to get.
 
-He took four drops of it, put them into a cut in his left leg, closed the cut, and let it heal. Nothing happened. He tried it again several times. Nothing happened then either.
+He took four drops of it, put them into a cut in his left leg and closed the cut. A little inflammation came up, and then the wound healed. He tried it again several times, and the same thing happened each time. He did not catch yellow fever.
 
 <figure>
   <img src="/static/img/a-pulse-of-seventy-six/page-fifty-six-1804.jpg" alt="A printed page numbered 56 from the 1804 thesis, ending with a paragraph that begins Ex. 14, The serum of the blood drawn from a patient in the first or inflammatory stage of the malignant fever, was taken, and four drops of it inserted in my left leg">
@@ -85,13 +85,13 @@ He took four drops of it, put them into a cut in his left leg, closed the cut, a
 
 A hundred years later, scientists in Cuba and Brazil worked out what that fluid actually contains.
 
-An American army team in Cuba in 1900 injected a small amount of blood, taken from a patient on the first or second day of the fever, under the skin of volunteers who had been kept inside a fenced camp so that nothing else could have made them ill. Three out of four of them caught yellow fever.
+An American army team in Cuba in 1900 injected a small amount of blood, taken from a patient on the first or second day of the fever, under the skin of volunteers who had been kept in a camp nobody was allowed to enter or leave, so that nothing else could have made them ill. Three out of four of them caught yellow fever.
 
 A French team in Rio de Janeiro in Brazil finished the picture by 1903. Their report lists their findings in short numbered lines. The blood of a patient is dangerous on the third day of the illness. By the fourth day there is nothing left in it. A tenth of a cubic centimetre under the skin — about two drops — is enough to give somebody the disease. And: the same stuff laid on a scraped patch of skin gives nobody anything.
 
 <figure>
   <img src="/static/img/a-pulse-of-seventy-six/conclusions-1903.jpg" alt="A printed page in French numbered 728, headed Annales de l'Institut Pasteur, with a heading Conclusions and four numbered conclusions beginning Le sérum d'un malade au 3e jour de la maladie est virulent">
-  <figcaption>The French team's conclusions, printed in Paris in 1903. Via archive.org; public domain.</figcaption>
+  <figcaption>The French team's conclusions, printed in Paris in 1903. Wellcome Collection copy, via archive.org; public domain.</figcaption>
 </figure>
 
 So look again at Ffirth's fourteenth experiment. He had the right fluid, from the right days of the illness. He used four drops, which is about twice as much as the French team needed. The thing he did differently was how he got it in: they used a needle under the skin, and he laid his drops in a cut and closed it up.
@@ -108,9 +108,9 @@ Benjamin Rush, the most famous doctor in America, put Ffirth's results into his 
 
 In 1818 a doctor in Baltimore wrote that Ffirth's experiments had settled the matter for good.
 
-Then, in 1855, a doctor called René La Roche wrote a huge two-volume work about yellow fever. He agreed with Ffirth's answer. But he was the first person to say clearly what the experiments were actually worth: "Such experiments only show the harmlessness of these fluids, whether used in one way or another, and nothing more."
+Then, in 1855, a doctor called René La Roche wrote a huge two-volume work about yellow fever. He agreed with Ffirth's answer. But he said clearly, as nobody before him had, what the experiments were actually worth: "Such experiments only show the harmlessness of these fluids, whether used in one way or another, and nothing more."
 
-In other words: you could do exactly the same thing with the fluids of people ill with measles, or smallpox, or any other disease that definitely does spread from person to person, and you would get exactly the same nothing. A test that would come out blank for every disease in the world tells you nothing about this one.
+In other words: you could do exactly the same thing, La Roche said, with the fluids of people ill with whooping cough, scarlet fever, typhus, plague or smallpox, and you would get exactly the same nothing. A test that would come out blank for every disease in the world tells you nothing about this one.
 
 That was fifty-one years after the book came out.
 
@@ -118,9 +118,9 @@ That was fifty-one years after the book came out.
 
 In 1881 a Cuban doctor named Carlos Finlay said that a mosquito carried the disease from the sick to the well. For nineteen years nobody believed him.
 
-In 1900 an American army team in Cuba built a camp where volunteers lived behind a fence, with their temperatures taken three times a day, so that no mosquito could reach them unless the doctors allowed it. The men who were bitten by infected mosquitoes caught yellow fever. Seven men who slept for sixty-three nights in the filthy bedding of people who had died of it stayed perfectly well.
+In 1900 an American army team in Cuba built a camp that was kept strictly shut off, so that nobody could come or go, and took every man's temperature three times a day. That way, if somebody fell ill, the doctors knew the illness had come from the experiment and from nothing else. The men who were bitten by infected mosquitoes caught yellow fever. In one small building, over sixty-three nights, seven men slept in the beds and the nightshirts of yellow fever patients, and every one of them stayed perfectly well.
 
-And then the army team did the clever thing. They worried that those seven men might simply have been people who could not catch yellow fever. So afterwards they infected two of them another way, and both fell ill. That proved the seven could have caught it, which is what made the result mean something.
+And then the army team did the clever thing. They worried that those seven men might simply have been people who could not catch yellow fever. So afterwards they infected four of those seven another way, and all four fell ill. That proved the men could have caught it, which is what made the result mean something.
 
 That is the exact test Ffirth's experiment never had.
 
@@ -142,6 +142,6 @@ What does this story teach? A few plain things.
 
 **What you test with decides what you can find out.** He chose the fluid that was plentiful and frightening, and it comes at the very end of the illness. The thing he was hunting was in the blood of the first days — and he had that too, and used four drops of it, once, in the one experiment he did not think was important.
 
-**Being right is not the same as proving it.** This is the strange part. Ffirth's answer was mostly correct. Yellow fever really does not pass from person to person. The quarantines really were useless. The fear really did kill people. He was arguing for something kind and something true — and his evidence for it was worth nothing, and because people treated it as proof, nobody asked the question properly for another fifty years.
+**Being right is not the same as proving it.** This is the strange part. Ffirth's answer was mostly correct. Yellow fever really does not pass from person to person. The quarantines really were useless. The fear really did kill people. He was arguing for something kind and something true — and his evidence for it was worth nothing, people treated it as proof, and the question was not put to a proper test for another hundred years.
 
 So the lesson is simple. Getting the right answer is not the same as finding it out. If your test could never have told you that you were wrong, then it did not tell you that you were right either, and the only honest thing to do is go and build a better one.
