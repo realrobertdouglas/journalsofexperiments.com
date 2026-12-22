@@ -4,6 +4,12 @@ title:  "Twenty-Three and a Half Fathoms"
 subtitle: "The story of the Karluk and the land that was supposed to lie north of Alaska, 1913 to 1924: two instruments gave two positions, and four men were sent to one island with orders for another."
 date:   2026-12-22 06:40:00 +0000
 young: young/twenty-three-and-a-half-fathoms.md
+audio: https://audio.journalsofexperiments.com/twenty-three-and-a-half-fathoms.mp3
+audio_length: 17549578
+audio_duration: "36:33"
+audio_young: https://audio.journalsofexperiments.com/twenty-three-and-a-half-fathoms-young.mp3
+audio_young_length: 7315637
+audio_young_duration: "15:14"
 categories: [experiments]
 comments: false
 ---
