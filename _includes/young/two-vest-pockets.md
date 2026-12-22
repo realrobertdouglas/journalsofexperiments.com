@@ -115,24 +115,26 @@ It gave a reading no bigger than it had given for one of the women.
 
 Think about what that means. Perhaps the box could not notice the radium in his pockets. Then it could not notice radium in the women either, and the test was no use. Or perhaps the box did notice it. Then it had noticed just as much in one of the women. Either way, nobody could say that the test had shown there was no radium in them.
 
-He had done exactly the right check, and it had given a clear answer. But it came after they had tested the women, when it should have come before. Dr Martland, who wrote it all down, does not say that anybody changed their mind that day.
+He had done exactly the right check, and it had given a clear answer. But a check only helps if you listen to the answer. Dr Martland, who wrote it all down, does not say that anybody changed their mind that day.
 
 A little later, Dr von Sochocky had an idea. Mrs Hughes made some small screens coated with clean zinc sulphide, the powder that shines when radiation hits it. She looked at them in the dark through a microscope, to be sure that they were not sparkling already. Then each of the five women breathed on a screen.
 
 All five screens sparkled.
 
-## Turning the chair round
+The company's experts did not trust the sparkling screens. But in November the test with the box was done once more, with another scientist helping. This time he said that all five women had radium in them.
 
-The company's experts did not trust the sparkling screens. But they did something useful. They went back to their own test and made it better.
+## The box behind the back
 
-They tried the box in different places. In the end they turned the chair round, so that the person sat with her back to the table, and the box was right behind her backbone. Then they did what had been done with the vest pockets, over and over again. They took people who had no radium in them, put small amounts in their pockets, and wrote down what the box said each time. Now they knew what it could see.
+The next year the company's experts wrote a report about their own way of testing. In it, the person sits with her back to the table, and the box is right behind her backbone, as close to the bones as it can get.
+
+They had checked it in two ways. They had measured one very ill person, and after that person died they had found out how much radium was really in the bones. And they had done what was done with the vest pockets, over and over again. They took people who had no radium in them, put small amounts in their pockets, and wrote down what the box said each time.
+
+Done like that, the test worked. It could find even less radium than the man had carried in his two pockets.
 
 <figure>
   <img src="/static/img/two-vest-pockets/gamma-test-1929.jpg" alt="A woman with bobbed hair sits on a chair with her back against the edge of a table, on which a small electroscope stands almost touching her spine">
-  <figcaption>The test after the chair had been turned round. The box is right behind the woman's back. From the experts' own report, April 1929; public domain, via archive.org.</figcaption>
+  <figcaption>The test as the experts described it in 1929. The box is right behind the woman's back. From the experts' own report, April 1929; public domain, via archive.org.</figcaption>
 </figure>
-
-In November 1928 the same kind of test was done again on the five women. This time it found radium in all of them.
 
 ## Afterwards
 
@@ -146,7 +148,7 @@ In 1941 there was another big war, and thousands of glowing dials were needed ag
 
 What does this story teach? A few plain things.
 
-**When a test finds nothing, ask what it could have found.** The box by the chair seemed to say that there was no radium. But nobody had found out first what it could see. Before you believe a "no", try the test on something where you already know that the answer is "yes".
+**When a test finds nothing, ask what it could have found.** The box by the chair seemed to say that there was no radium. But nobody had shown what it could see from there. Before you believe a "no", try the test on something where you already know that the answer is "yes".
 
 **Check the people you are comparing with.** People pointed at the healthy chemists. Nobody had tested them for radium. When somebody did, the first ones had it in them too.
 
