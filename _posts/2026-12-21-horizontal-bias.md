@@ -4,6 +4,12 @@ title:  "Horizontal Bias"
 subtitle: "The story of Ariane flight 501, 1987 to 2000: the new rocket, the two identical computers that were there to cover for each other, and the sum with no purpose in flight that stopped them both."
 date:   2026-12-21 03:00:00 +0000
 young: young/horizontal-bias.md
+audio: https://audio.journalsofexperiments.com/horizontal-bias.mp3
+audio_length: 14810858
+audio_duration: "30:51"
+audio_young: https://audio.journalsofexperiments.com/horizontal-bias-young.mp3
+audio_young_length: 7201941
+audio_young_duration: "15:00"
 categories: [experiments]
 comments: false
 ---
