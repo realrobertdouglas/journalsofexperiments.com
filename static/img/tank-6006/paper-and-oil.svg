@@ -38,7 +38,7 @@
   <path d="M1249.0,800 V232.4 Q1249.0,228.4 1253.0,228.4 H1357.0 Q1361.0,228.4 1361.0,232.4 V800 Z" fill="#a8a8a8" stroke="#a8a8a8" stroke-width="3"/>
   <text x="1305.0" y="214.4" font-size="34" fill="#222222" text-anchor="middle">937</text>
   <path d="M1373.0,800 V720.4 Q1373.0,716.4 1377.0,716.4 H1481.0 Q1485.0,716.4 1485.0,720.4 V800 Z" fill="#222222" stroke="#222222" stroke-width="3"/>
-  <text x="1429.0" y="702.4" font-size="34" fill="#222222" text-anchor="middle">137</text>
+  <text x="1429.0" y="702.4" font-size="27" fill="#222222" text-anchor="middle">about 137</text>
   <text x="1305.0" y="850" font-size="36" fill="#222222" text-anchor="middle">27 September 1963</text>
   <text x="1305.0" y="892" font-size="28" fill="#555555" text-anchor="middle">country: 1 October 1963</text>
   <line x1="130" y1="800" x2="1540" y2="800" stroke="#222222" stroke-width="3"/>
