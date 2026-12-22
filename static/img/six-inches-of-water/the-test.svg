@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 820" width="1600" height="820" font-family="Roboto Condensed, Helvetica Neue, Arial, sans-serif">
+<rect width="1600" height="820" fill="#ffffff"/><rect x="0.5" y="0.5" width="1599" height="819" fill="none" stroke="#bbbbbb"/>
+<rect x="90.0" y="596.3" width="666.0" height="3.7" fill="#2f7fb5"/>
+<path d="M87.0 230.0 V603 H759.0 V230.0" fill="none" stroke="#222222" stroke-width="5"/>
+<path d="M90.0 230.0 L423.0 184.0 L756.0 230.0" fill="none" stroke="#222222" stroke-width="3"/>
+<text x="423.0" y="140.0" font-size="44" font-weight="bold" text-anchor="middle" fill="#222222">The test</text>
+<text x="423.0" y="658" font-size="40" text-anchor="middle" fill="#222222">6 inches of water</text>
+<text x="423.0" y="706" font-size="32" text-anchor="middle" fill="#444444">0.2 pounds on each square inch</text>
+<text x="423.0" y="746" font-size="32" text-anchor="middle" fill="#444444">of the wall at the bottom</text>
+<rect x="834.0" y="239.2" width="666.0" height="360.8" fill="#8a5a2b"/>
+<path d="M831.0 230.0 V603 H1503.0 V230.0" fill="none" stroke="#222222" stroke-width="5"/>
+<path d="M834.0 230.0 L1167.0 184.0 L1500.0 230.0" fill="none" stroke="#222222" stroke-width="3"/>
+<text x="1167.0" y="140.0" font-size="44" font-weight="bold" text-anchor="middle" fill="#222222">The load, 15 January 1919</text>
+<text x="1167.0" y="658" font-size="40" text-anchor="middle" fill="#222222">48 feet 9 inches of molasses</text>
+<text x="1167.0" y="706" font-size="32" text-anchor="middle" fill="#444444">29.8 pounds on each square inch</text>
+<text x="1167.0" y="746" font-size="32" text-anchor="middle" fill="#444444">of the wall at the bottom</text>
+<path d="M785.0 230.0 H805.0 M795.0 230.0 V600 M785.0 600 H805.0" stroke="#666666" stroke-width="2" fill="none"/>
+<rect x="771.0" y="391.0" width="48" height="44" fill="#ffffff"/><text x="795.0" y="424.0" font-size="28" text-anchor="middle" fill="#444444">50 ft</text>
+<text x="423.0" y="574" font-size="28" text-anchor="middle" fill="#666666">90 ft across</text>
+</svg>
