@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Roboto Condensed, Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1600" height="900" fill="#ffffff"/>
+  <rect x="0.5" y="0.5" width="1599" height="899" fill="none" stroke="#bbbbbb"/>
+  <!-- midnight Thursday to noon Saturday, 60 hours, 23.33 px an hour, x 100 to 1500 -->
+  <text x="100" y="80" font-size="40" font-weight="bold" fill="#222222">The warning</text>
+  <rect x="188.3" y="190" width="1087.5" height="60" fill="#8a8a8a"/>
+  <rect x="1275.8" y="190" width="83.9" height="60" fill="#222222"/>
+  <text x="732" y="230" font-size="34" fill="#ffffff" text-anchor="middle">waiting at one relay machine, 46 hours 36 minutes</text>
+  <g stroke="#222222" stroke-width="3">
+    <line x1="183.5" y1="150" x2="183.5" y2="250"/>
+    <line x1="1275.8" y1="150" x2="1275.8" y2="250"/>
+    <line x1="1359.7" y1="250" x2="1359.7" y2="290"/>
+  </g>
+  <g font-size="33" fill="#222222">
+    <text x="183.3" y="138" text-anchor="start">posted, 3:34 a.m. Thursday</text>
+    <text x="1275.8" y="138" text-anchor="end">reaches the mailing list, 2:23 a.m. Saturday</text>
+    <text x="1359.7" y="328" text-anchor="middle">reaches MIT, 5:59 a.m.</text>
+  </g>
+  <!-- time axis -->
+  <g stroke="#222222" stroke-width="3">
+    <line x1="100" y1="430" x2="1500" y2="430"/>
+    <line x1="100" y1="418" x2="100" y2="442"/>
+    <line x1="380" y1="418" x2="380" y2="442"/>
+    <line x1="660" y1="418" x2="660" y2="442"/>
+    <line x1="940" y1="418" x2="940" y2="442"/>
+    <line x1="1220" y1="418" x2="1220" y2="442"/>
+    <line x1="1500" y1="418" x2="1500" y2="442"/>
+  </g>
+  <g font-size="32" fill="#555555" text-anchor="middle">
+    <text x="100" y="404">midnight</text>
+    <text x="380" y="404">noon</text>
+    <text x="660" y="404">midnight</text>
+    <text x="940" y="404">noon</text>
+    <text x="1220" y="404">midnight</text>
+    <text x="1500" y="404">noon</text>
+  </g>
+  <g font-size="33" fill="#222222" text-anchor="middle">
+    <text x="245" y="478">Thursday 3 November</text>
+    <text x="940" y="478">Friday 4 November</text>
+    <text x="1390" y="478">Saturday 5 November</text>
+  </g>
+  <!-- events -->
+  <text x="100" y="545" font-size="40" font-weight="bold" fill="#222222">Meanwhile</text>
+  <g fill="#222222">
+    <circle cx="239.2" cy="590" r="11"/>
+    <circle cx="368.3" cy="640" r="11"/>
+    <circle cx="620.3" cy="690" r="11"/>
+    <circle cx="940" cy="740" r="11"/>
+    <circle cx="1161.7" cy="790" r="11"/>
+  </g>
+  <g font-size="33" fill="#222222">
+    <text x="265" y="600">5:58 a.m., Berkeley posts the first repair, for the mail route</text>
+    <text x="394" y="650">11:30 a.m., the military network is cut off from the Arpanet</text>
+    <text x="646" y="700">10:18 p.m., Berkeley posts the repair for the finger route</text>
+    <text x="914" y="750" text-anchor="end">noon, MIT explains the program to the press</text>
+    <text x="1135" y="800" text-anchor="end">9:30 p.m., a newspaper telephones Cornell with the author's name</text>
+  </g>
+  <text x="800" y="865" font-size="33" fill="#222222" text-anchor="middle">Eastern time. From Eichin and Rochlis and the Cornell report</text>
+</svg>
