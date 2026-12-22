@@ -12,7 +12,7 @@ He did not have a meter with him, so he borrowed one. It came from an office tha
 
 On the way he switched it on. It went straight to the top of its scale. He pointed it another way, and it stayed at the top. He pointed it another way again. It was the same in every direction.
 
-"This meter is broken," he thought. It was a sensible thing to think. He went back to get another one.
+He thought the meter must be broken. It was a sensible thing to think. He went back to get another one.
 
 The meter was not broken, as far as anybody knows. It was telling the truth.
 
@@ -26,13 +26,13 @@ There was not much of it. It weighed 93 grams, a little less than a bar of choco
 
 So the machine was built to keep it in. The capsule sat in a heavy wheel made of lead and steel. When the wheel was turned one way, the beam came out through a hole. When it was turned back, the hole was blocked.
 
-The caesium was in the form of a salt. Like the salt in a kitchen, it could crumble into powder, and it could dissolve in water. Nobody was worried about that, because it was sealed up in two layers of steel.
+The caesium was in the form of a salt. It could crumble into powder, and like the salt in a kitchen it could dissolve in water. It was sealed up in two layers of steel.
 
 ## Who was looking after it
 
 There were rules about the machine. In Rio de Janeiro, more than a thousand kilometres away, there was an office of the government called the National Nuclear Energy Commission. Its short name is CNEN. It gave the clinic permission to have the caesium, and it made a rule: if anything about the machine changed, the clinic had to tell CNEN.
 
-This is how such things are looked after in most places. The government cannot put a guard next to every dangerous machine. So it trusts the people who keep the machine to say when something changes.
+The government cannot put a guard next to every dangerous machine. So it trusts the people who keep the machine to say when something changes.
 
 Nobody called this an experiment. But it was a kind of test, and the idea being tested was this: if we hear nothing, nothing is wrong.
 
@@ -75,7 +75,7 @@ Today we know that nobody should touch a thing like that. They did not know, and
 
 People began to fall ill. The wife of the junkyard owner was one of the first. At the hospital they told her that something she had eaten did not agree with her. Other people were told that they had a tropical disease, an illness that you can catch in hot countries.
 
-The doctors were not foolish. When somebody is being sick, bad food is nearly always the reason. It is very hard to find the right answer if nobody knows what question to ask.
+The doctors were not foolish. Bad food is a common reason for being sick. It is very hard to find the right answer if nobody knows what question to ask.
 
 But the junkyard owner's wife thought about it, and she decided that the blue powder was making everybody ill. She had no meter. On September 28th she went with one of the junkyard's workers to fetch what was left of the capsule. They put it in a bag and took it on a bus to the public health department. She told a doctor there that it was killing her family.
 
@@ -91,13 +91,13 @@ Later that night other scientists measured the radiation one step away from the 
 
 He came just in time. The fire brigade had been called, and the firemen were going to throw the bag into a river. The powder would have dissolved in the water.
 
-Ferreira got everybody out of the building. Then he went to the people in charge of health in the state. At first they did not believe him. It sounded too bad to be true. They thought about him what he had thought about the first meter. But he did not give up, and in the afternoon CNEN was told at last.
+Ferreira got everybody out of the building. Then he went to the people in charge of health in the state. At first they could hardly believe what he told them. It sounded too bad to be true. But he did not give up, and in the afternoon CNEN was told at last.
 
 ## What happened to the people
 
 Scientists and doctors flew to Goiânia that night and in the days that followed. They used a football stadium as a place to check people. A lot of people in the city were frightened, and about 112,000 were measured to see if they had any of the powder on them. Almost all of them were fine. The meters found it on 249 people, and 129 of those had some of it inside their bodies.
 
-Twenty people had to stay in hospital. Many were given a medicine called Prussian blue. It is a blue colouring that catches caesium in the belly and carries it out of the body. It worked well, and doctors learned a lot about how to use it.
+Twenty people were so ill that they needed special care in hospital. Dozens were given a medicine called Prussian blue. It is a blue colouring that catches caesium in the belly and carries it out of the body. It worked well, and doctors learned a lot about how to use it.
 
 Four people could not be saved. On October 23rd the junkyard owner's wife died, the woman who had carried the news to the health department. Her niece, who was six years old, died on the same day. A few days later two young men who had worked at the junkyard died as well.
 
@@ -114,7 +114,7 @@ The powder had gone everywhere that people had gone. It was on shoes, on money, 
 
 The meters clicked when they found something, and the clicking scared people, so the workers turned the sound off. When people wanted to know if their house was really clean, they offered the workers a cup of coffee. If the workers drank it, they believed them.
 
-Seven houses had to be pulled down. Toys and photographs were thrown away, and even the workers found that hard to watch.
+Seven houses had to be pulled down. Toys and photographs were piled up in the yards, and nobody knew yet which of them could be cleaned and kept. Even the workers found that hard to watch.
 
 All of it was put in drums and boxes. The caesium itself would have fitted in a cup. The rubbish made 275 lorry loads. Today it lies under two green hills outside the city.
 
@@ -123,7 +123,7 @@ All of it was put in drums and boxes. The caesium itself would have fitted in a 
   <figcaption>The two green hills, in October 2007. Photograph by Kirstie Hansen, IAEA, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-Four people from the clinic, and later a fifth, were found guilty by a court of being careless with something dangerous. The judge said that the court did not want revenge. It wanted to use the law fairly.
+Four people from the clinic, and later a fifth, were found guilty by a court of being careless with something dangerous. One of the judges wrote that this was not about revenge. It was about using the law in a civilised way. Later the first four were pardoned, which means that the rest of their punishment was called off.
 
 ## Two good ideas
 
