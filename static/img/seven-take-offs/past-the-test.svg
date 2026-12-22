@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 960" width="1600" height="960" font-family="Roboto Condensed, Helvetica Neue, Arial, sans-serif">
+<rect width="1600" height="960" fill="#ffffff"/><rect x="0.5" y="0.5" width="1599" height="959" fill="none" stroke="#bbbbbb"/>
+<text x="60" y="82" font-size="42" font-weight="700" fill="#0b0b0b">How far past its heaviest trial each aeroplane was loaded</text>
+<rect x="60" y="116" width="30" height="24" fill="#8a8983"/><text x="102" y="138" font-size="28" fill="#333330">heaviest weight it had lifted in a trial (set equal for all five)</text>
+<rect x="850" y="116" width="30" height="24" fill="#eb6834"/><text x="892" y="138" font-size="28" fill="#333330">weight added for the long flight</text>
+<text x="60" y="226" font-size="34" font-weight="700" fill="#0b0b0b">Sikorsky S-35</text>
+<text x="60" y="260" font-size="25" fill="#52514e">21 September 1926:</text><text x="60" y="290" font-size="25" fill="#52514e">burned at Roosevelt Field</text>
+<rect x="600" y="200" width="610" height="56" fill="#8a8983"/>
+<path d="M1213 200h237.0a4 4 0 0 1 4 4v48a4 4 0 0 1 -4 4h-237.0z" fill="#eb6834"/>
+<text x="618" y="239" font-size="32" fill="#ffffff" font-weight="700">20,000 lb</text>
+<text x="1221" y="290" font-size="28" fill="#0b0b0b">+8,000 lb, 40 per cent</text>
+<text x="60" y="372" font-size="34" font-weight="700" fill="#0b0b0b">American Legion</text>
+<text x="60" y="406" font-size="25" fill="#52514e">26 April 1927:</text><text x="60" y="436" font-size="25" fill="#52514e">came down in a marsh near Langley Field</text>
+<rect x="600" y="346" width="610" height="56" fill="#8a8983"/>
+<path d="M1213 346h180.7a4 4 0 0 1 4 4v48a4 4 0 0 1 -4 4h-180.7z" fill="#eb6834"/>
+<text x="618" y="385" font-size="32" fill="#ffffff" font-weight="700">13,000 lb</text>
+<text x="1221" y="436" font-size="28" fill="#0b0b0b">+4,000 lb, 31 per cent</text>
+<text x="60" y="518" font-size="34" font-weight="700" fill="#0b0b0b">White Bird</text>
+<text x="60" y="552" font-size="25" fill="#52514e">8 May 1927:</text><text x="60" y="582" font-size="25" fill="#52514e">lost after leaving France</text>
+<rect x="600" y="492" width="610" height="56" fill="#8a8983"/>
+<path d="M1213 492h248.3a4 4 0 0 1 4 4v48a4 4 0 0 1 -4 4h-248.3z" fill="#eb6834"/>
+<text x="618" y="531" font-size="32" fill="#ffffff" font-weight="700">3,500 kg</text>
+<text x="1221" y="582" font-size="28" fill="#0b0b0b">+1,465 kg, 42 per cent</text>
+<text x="60" y="664" font-size="34" font-weight="700" fill="#0b0b0b">Spirit of St. Louis</text>
+<text x="60" y="698" font-size="25" fill="#52514e">20 May 1927:</text><text x="60" y="728" font-size="25" fill="#52514e">reached Paris</text>
+<rect x="600" y="638" width="610" height="56" fill="#8a8983"/>
+<path d="M1213 638h145.5a4 4 0 0 1 4 4v48a4 4 0 0 1 -4 4h-145.5z" fill="#eb6834"/>
+<text x="618" y="677" font-size="32" fill="#ffffff" font-weight="700">4,200 lb</text>
+<text x="1221" y="728" font-size="28" fill="#0b0b0b">+1,050 lb, 25 per cent</text>
+<text x="60" y="810" font-size="34" font-weight="700" fill="#0b0b0b">Columbia</text>
+<text x="60" y="844" font-size="25" fill="#52514e">4 June 1927:</text><text x="60" y="874" font-size="25" fill="#52514e">reached Germany</text>
+<rect x="600" y="784" width="610" height="56" fill="#8a8983"/>
+<path d="M1213 784h41.4a4 4 0 0 1 4 4v48a4 4 0 0 1 -4 4h-41.4z" fill="#eb6834"/>
+<text x="618" y="823" font-size="32" fill="#ffffff" font-weight="700">5,020 lb</text>
+<text x="1221" y="874" font-size="28" fill="#0b0b0b">+398 lb, 8 per cent</text>
+<line x1="600" y1="184" x2="600" y2="880" stroke="#222222" stroke-width="2"/>
+<line x1="1211.5" y1="184" x2="1211.5" y2="880" stroke="#222222" stroke-width="2" stroke-dasharray="4 6"/>
+</svg>
