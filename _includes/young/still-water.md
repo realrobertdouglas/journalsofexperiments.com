@@ -58,7 +58,7 @@ They wrote the number down, and they went back to the first idea. The main cause
 
 They finished on March 11th 1943.
 
-Eighteen days later, one of the ships from that other yard was sailing out of New York on a clear day. Her name was the Esso Manhattan. There was a loud bang, and she broke in two.
+Eighteen days later, one of the ships from that other yard was at sea just outside New York on a clear day. Her name was the Esso Manhattan. There was a loud bang, and she broke in two.
 
 <figure>
   <img src="/static/img/still-water/esso-manhattan.jpg" alt="An aerial view of a tanker broken in the middle in open water, with a small vessel beside her">
