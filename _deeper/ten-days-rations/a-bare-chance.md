@@ -4,6 +4,9 @@ subtitle: "September 1883: whether a second ship could still have reached Cape S
 parent: ten-days-rations
 order: 1
 date:   2026-12-21 07:00:00 +0000
+audio: https://audio.journalsofexperiments.com/ten-days-rations-a-bare-chance.mp3
+audio_length: 4152589
+audio_duration: "8:38"
 ---
 
 The entry says that no second ship was sent in the autumn of 1883, and leaves it there. The decision was made on two days' telegrams. The people who made it could not see the ice, and the people who afterwards said that it was wrong, or right, had each seen a different piece of it. This is what was asked, what was answered, and what was known later.

@@ -4,6 +4,12 @@ title:  "Ten Days' Rations"
 subtitle: "The story of the plan for bringing home the Lady Franklin Bay Expedition, 1881 to 1884: the depots it asked for, the ship that tested it in its first summer, and the food that was carried back to port because nobody had ordered it left."
 date:   2026-12-21 07:00:00 +0000
 young: young/ten-days-rations.md
+audio: https://audio.journalsofexperiments.com/ten-days-rations.mp3
+audio_length: 17587182
+audio_duration: "36:38"
+audio_young: https://audio.journalsofexperiments.com/ten-days-rations-young.mp3
+audio_young_length: 7071001
+audio_young_duration: "14:43"
 categories: [experiments]
 comments: false
 ---
