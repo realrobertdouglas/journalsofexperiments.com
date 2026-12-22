@@ -14,7 +14,7 @@ This is the story of that test, and of all the other times the tank tried to say
 
 ## Who built it, and why
 
-The tank was put up by a company that made alcohol. This was not alcohol for drinking. It was used in factories, and during the First World War most of it went to factories that made ammunition. The alcohol was made from molasses, and the molasses came to Boston in ships. The company needed somewhere to put a whole shipload at once.
+The tank was put up by a company that made alcohol. This was not alcohol for drinking. It was used in factories, and during the First World War most of it went to factories that made ammunition. The alcohol was made from molasses, and the molasses came to Boston in ships. The tank was a place to put it when a ship came in.
 
 The man who ordered the tank was called Arthur Jell. He was the company's treasurer, which means that he looked after its money. He was not an engineer. He chose a builder that had made smaller tanks for the company before, and he trusted it to know its job.
 
