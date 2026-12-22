@@ -30,9 +30,9 @@ He had measured newborn babies, and they did not have it. It appeared slowly, ov
 
 If that was true, then a grown-up could learn a different day. All you would have to do was live on it for long enough.
 
-He had already tried this in Chicago. Six men lived for a month on a day of 28 hours. One of them changed over easily. The other five could not do it. Kleitman was one of the five, and so was Richardson.
+He had already tried this in Chicago. Some of his students could change, but he could not. In one test six men lived for a month on a day of 28 hours. One of them changed over easily. The other five could not do it. Kleitman was one of the five, and so was Richardson.
 
-Kleitman thought he knew why. There was street noise in Chicago. Daylight came in at the windows. The real day kept getting into the room and reminding everybody what time it was. He needed a place where the real day could not get in.
+Kleitman thought he knew why. There was street noise in Chicago. Daylight got in. The real day kept getting into the room and reminding everybody what time it was. He needed a place where the real day could not get in.
 
 The number 28 is a clever one. A week has 168 hours in it. That is seven days of 24 hours. It is also exactly six days of 28 hours. So if you drew a man's temperature for a whole week, you could simply count the waves. If his body had learned the new day, there would be six peaks. If it had kept the old one, there would be seven.
 
@@ -43,8 +43,8 @@ Kleitman's first idea was to go to the Arctic in summer, where the sun does not 
 Mammoth Cave is huge. People went there on tours, and there was a hotel at the top. The two men were given a big chamber away from the tourists. It was perfectly dark. It was silent. And it was always 54 degrees Fahrenheit, about 12 degrees Celsius, day and night, summer and winter.
 
 <figure>
-  <img src="/static/img/seven-peaks/beds.jpg" alt="A wide dark cave chamber under a flat rock ceiling, with two high iron beds and a small lamplit table between them on the floor">
-  <figcaption>The two beds in the cave, with a lamp on the table between them, summer 1938. National Park Service photograph, public domain.</figcaption>
+  <img src="/static/img/seven-peaks/beds.jpg" alt="A wide dark cave chamber under a flat rock ceiling, with two high iron beds standing in metal pails and, between them, a man in a white hood in a rocking chair at a table with two bright lamps">
+  <figcaption>The two beds in the cave. Between them one of the men sits in a rocking chair at the table, summer 1938. National Park Service photograph, public domain.</figcaption>
 </figure>
 
 There were rats in the cave. So the beds were made very tall, almost five feet off the ground, and each leg had a tin guard on it that a rat could not climb past.
@@ -56,7 +56,7 @@ The hotel sent meals down to fit the timetable, so breakfast might come at five 
 Every two hours they took their temperatures with a thermometer. If they were asleep, an alarm clock woke them up to do it. Beside each bed was a machine that made a mark on a paper tape whenever the sleeper moved.
 
 <figure>
-  <img src="/static/img/seven-peaks/recorder.jpg" alt="A bearded man in a pale jacket stands at a small instrument clamped to the side of a high iron bed in which another man lies asleep under a quilt">
+  <img src="/static/img/seven-peaks/recorder.jpg" alt="A bearded man in a pale hooded sweatshirt stands at a small instrument clamped to the side of a high iron bed in which another man lies asleep under a quilt">
   <figcaption>Kleitman works on the machine that recorded movements while Richardson sleeps. National Park Service photograph, 1938, public domain.</figcaption>
 </figure>
 
@@ -106,7 +106,7 @@ Kleitman thought this meant that some people can change their day easily and oth
 
 He wrote a famous book about sleep the next year. In it he said that the 24-hour day comes mostly from how we live.
 
-But think about what his own body had done. For a month everything around him ran on 28 hours: the light, the meals, the work, the bedtimes. If his wave had been only a habit, it should have faded, or got mixed up, or begun to follow the new day. It did none of those things. It went on making one peak for every real day, down there in the dark. Habits do not usually behave like that.
+But think about what his own body had done. For a month everything around him ran on 28 hours: the light, the meals, the work, the bedtimes. If his wave had been only a habit, it should have begun to follow the new day. It did not. It did move a little: the peak came later than it had in Chicago, at about six in the evening instead of about two in the afternoon. But the wave stayed the same length. It went on making one peak for every real day, down there in the dark. Habits do not usually behave like that.
 
 There was one more clue. When Richardson came out of the cave, his temperature quickly went back to 24 hours.
 
@@ -122,19 +122,19 @@ The answer was Kleitman's strange day. If you live on 28 hours, your inside cloc
 
 At the end of the century, scientists in Boston did just that. They asked 24 people to live for about a month with no way to tell the time, going to bed four hours later every day. Some were young men of about 24. Some were older people of about 67. The result was printed on June 25th 1999. The clocks inside them ran at about 24 hours and 11 minutes. And the young ones and the old ones were the same.
 
-So Kleitman's age was probably not the reason. His body had done what human bodies do.
+So the clock runs at about the same speed in young people and old people. His age may still have made the strange bedtimes harder for him. But the seven peaks were not odd. His body had done what human bodies do.
 
-That leaves Richardson and his six peaks. Nobody knows for certain what happened there. His inside clock may have been running on 24 hours all the time, hidden underneath the effects of his meals and his walks and his long sleeps. A thermometer cannot tell those things apart. The scientists who wrote about it later said only that he "appeared to adapt". That means it looked that way.
+That leaves Richardson and his six peaks. Nobody knows for certain what happened there. One idea is that his inside clock was running on 24 hours all the time, hidden underneath the effects of his meals and his walks and his long sleeps. A thermometer cannot tell those things apart. The scientists who wrote about it later said only that he "appeared to adapt". That means it looked that way.
 
 ## What it teaches
 
 What does this story teach? A few plain things.
 
-**The result you did not want is still a result.** Kleitman hoped his body would change. It did not, and to most people that looked like a failure. But a thing that will not change, however hard you push it, is telling you something important.
+**The result you did not want is still a result.** Kleitman tried for a month to change his body's day. It would not change, and to most people that looked like a failure. But a thing that will not change, however hard you push it, is telling you something important.
 
-**Be careful what question you ask.** He asked, "Who can change?" So he saw one man who could and one who could not. If he had asked, "What is it that refuses to change?", he might have seen the clock.
+**Be careful what question you ask.** He asked how easy it was for a person to change. So he saw one man who could and one who could not. If he had asked what it was that refused to change, he might have seen the clock.
 
-**Count, and write it down.** He did not trust how he felt. He took his temperature every two hours and made a drawing. Because he did, other people could look at his seven peaks long afterwards and understand them better than he had.
+**Count, and write it down.** He did not go only by how he felt. He took his temperature every two hours and made a drawing. Because he did, other people could look at his seven peaks long afterwards and understand them better than he had.
 
 **A wrong idea can still lead to a good experiment.** Kleitman thought that a day was only a habit. That is why he invented a 28-hour day and went to live in it. Scientists still use it, and they still call it his.
 
