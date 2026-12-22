@@ -10,11 +10,11 @@ Six prisoners were waiting for him. Three days earlier he had made small cuts in
 
 But nothing much had happened. Maitland thought the pus had been too old. So he had found some fresh, and now he made new cuts and did it again. He did five of the prisoners. Then the pus ran out. The sixth man, Richard Evans, got none.
 
-Evans was nineteen. He had already had smallpox, in that same prison, the year before. He was not supposed to be in the experiment at all. He turned out to be one of the most useful people in it.
+Evans was nineteen. He had already had smallpox, in that same prison, the year before. Nobody ever explained why he was in the experiment. He turned out to be one of the most useful people in it.
 
 <figure>
   <img src="/static/img/half-a-walnut-shell/newgate.jpg" alt="An old picture of a heavy stone prison built over a gateway, with statues on the front and a small windmill on the roof">
-  <figcaption>Newgate prison, from a book printed in 1873. The little windmill was added after this story. It blew fresh air into the prison.</figcaption>
+  <figcaption>Newgate prison, from a book printed in 1873. The little windmill was added after this story. It drew the bad air out of the prison.</figcaption>
 </figure>
 
 ## An idea from Turkey
@@ -40,7 +40,7 @@ Mary North was thirty-six. She had stolen some cloth from a shop. She was sent a
 
 In those days you could be hanged for stealing from a shop. People often say that these six were about to be hanged, and that the experiment saved their lives. The court's papers tell a different story. John Cawthery was never going to be hanged. Elizabeth Harrison had been, but the King had spared her life three months before. Most of them were really waiting for a ship. They were going to be sent to America and sold to work there for years.
 
-Mary North had been there, and she knew what it was like. She said that people like her were made to walk into the sea in winter, up to the middle, to look for oysters.
+Mary North had been there, and she knew what it was like. Another prisoner said that if you asked her, she would tell you: people like her were made to walk into the sea in winter, up to the middle, to look for oysters.
 
 So this was the choice. They could let a surgeon give them smallpox and then go home, or they could go on the ship. They said yes to the surgeon.
 
@@ -60,13 +60,13 @@ There was a fourth question, and nobody thought of it. Remember that. It comes b
 
 The day after Maitland's second visit, the five prisoners he had cut again said that their arms hurt. The odd thing was that the old cuts had gone red and sore, the ones he had given up on. So perhaps the old pus had been working after all, only slowly. Now each of them had had two doses, and nobody could be sure which one had done it. That is what happens when you change something in the middle of an experiment.
 
-Over the next days all five felt shivery and hot, and had headaches. Then spots came. John Alcock had the most, about sixty. The others had only a few.
+Over the next days red spots came up on all five. One doctor who was watching said that they were shivery and hot and had headaches. Maitland said that they were hardly ill at all. John Alcock had the most, about sixty. The others had only a few.
 
 And Evans? Nothing. His cuts did not hurt. They did not go red. They dried up and healed, as if he had scratched himself on a nail.
 
 Think about what that means. Evans had been cut on the same morning as the others, by the same surgeon, with the same pus. He lived in the same room and ate the same food. The one difference anybody knew of was that he had already had smallpox. People who have had smallpox hardly ever catch it again. So if the pus did nothing to him and something to everybody else, that was a good clue that it really was smallpox.
 
-Scientists today do this on purpose. They call it a control: somebody who is the same as the others in every way but one, so that you can see what that one thing does. Maitland got his control by mistake. He wrote one sentence about it and moved on.
+Scientists today do this on purpose. They call it a control: somebody who is the same as the others in every way but one, so that you can see what that one thing does. In Newgate nobody seems to have planned it, and nobody wrote down that this was what Evans was for. Maitland gave him one sentence and moved on.
 
 <figure>
   <img src="/static/img/half-a-walnut-shell/maitland-journal.jpg" alt="An old printed page with a list of six names and ages, and notes for several days in August 1721">
@@ -75,7 +75,7 @@ Scientists today do this on purpose. They call it a control: somebody who is the
 
 ## Inside the prison
 
-Doctors came to look at the prisoners again and again. Some were for inoculation and some were against it. One who was against it was William Wagstaffe. He noticed that when he asked the prisoners how they had felt, they all told him the same story. One of the women had forgotten her part of it, until Mary North reminded her.
+Doctors came to look at the prisoners again and again. Some were for inoculation and some were against it. One who was against it was William Wagstaffe. On the Monday nearly all the prisoners told him that they felt very well. On the Wednesday they all told him that they had been ill, and they all told it in the same way. One of the women had forgotten her part of it, until Mary North reminded her.
 
 He had a good point. The prisoners had been promised their freedom if the experiment went ahead. If somebody promises you a prize, and then asks whether you feel ill in the way they are hoping for, you may well say yes.
 
@@ -87,7 +87,7 @@ On September 6th 1721 all seven walked out of Newgate. Everybody had lived. Mait
 
 Five days later a man named John Meff was hanged. His crime was coming back from America when he was not allowed to. It was just what Mary North had done.
 
-One question was still open. Did it protect you? To find out, two royal doctors paid Elizabeth Harrison to go to a town called Hertford, where many people had smallpox. She nursed a sick servant. Then a boy of about ten fell ill, and she was made to sleep in the same bed with him every night, for six weeks. She had had fewer spots than any of the others, so if it had not worked on anyone, it would show on her.
+One question was still open. Did it protect you? To find out, two royal doctors paid Elizabeth Harrison to go to a town called Hertford, where many people had smallpox. She nursed a sick servant. Then a boy of about ten fell ill, and she was made to sleep in the same bed with him every night until his illness was over. She was there for weeks.
 
 She did not catch smallpox.
 
@@ -103,13 +103,13 @@ All six caught smallpox, the ordinary, dangerous kind. Five got better. One of t
 
 This was the fourth question. Can a person who has been inoculated give smallpox to somebody else? The answer was yes. In Newgate the doctors had looked very hard at the six prisoners. They had counted spots and written down fevers. But they never wrote down whether anybody else in the prison fell ill, because they had not thought to look.
 
-Maitland was surprised, and he was honest. He printed the whole story in his book. But a few pages later he still wrote that inoculation was "always Safe and Useful." He did not tell us the maid's name.
+Maitland was surprised, and he did not hide it. He printed the whole story in his book. He even used it. Some doctors said that inoculation did not give people real smallpox, and here was the proof that it did. But a few pages later he still wrote that inoculation was "always Safe and Useful." He did not tell us the maid's name.
 
 ## The Princess decides
 
 Princess Caroline was careful. She had it tried again, on six more people, and anybody who was curious could go to a house in London and look at them. They were very likely the six poor children, looked after by a church, that her doctor wrote about later. It worked on all but one. That girl had already had smallpox, just like Evans. She had kept quiet about it, because she wanted the reward.
 
-Then the Princess asked her doctor about her own daughters. He said that he could not promise it was safe. On April 17th 1722 two of the princesses were inoculated, and they got better.
+Then the Princess asked her doctor about her own daughters. He said that it seemed a good way to protect people, but that he could not promise it was safe, and he would not tell her to do it. He would not tell her not to, either. On April 17th 1722 two of the princesses were inoculated, and they got better.
 
 That same spring a boy of about three and a servant of nineteen were inoculated too, and both of them died.
 
@@ -134,7 +134,7 @@ Jurin's numbers show something else too. Suppose five people catch ordinary smal
 
 Jurin asked every doctor to keep a list. They should write down each person's name and age, what was done, and what happened. It was a good list. But it did not ask whether anybody else in the house had fallen ill. The maid was not one of his nine, because she had never been inoculated.
 
-And what became of the prisoners? We know about one of them. John Alcock, the one with sixty spots, was free for seven weeks. Then he stole a wig from a barber. He was caught, and the court ordered him to be put on the ship to America after all.
+And what became of the prisoners? We know for certain about one of them. John Alcock, the one with sixty spots, was free for seven weeks. Then he stole a wig from a barber. He was caught, and the court ordered him to be put on the ship to America after all.
 
 ## What it teaches
 
