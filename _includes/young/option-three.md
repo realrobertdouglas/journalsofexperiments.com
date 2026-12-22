@@ -21,8 +21,8 @@ A little later Sherick's deputy explained what was normal. Officials did not alw
 By that morning the Army had already ordered nearly 150 of the guns. It had a deal to order over a hundred more at a fixed price. But the deal ran out on November 4th 1984, which was 37 days away.
 
 <figure>
-  <img src="/static/img/option-three/sergeant-york-museum.jpg" alt="A tracked armoured vehicle painted in sand and brown camouflage, standing in a museum hall behind a chain. A large angular turret carries two long gun barrels side by side">
-  <figcaption>A Sergeant York that survives in a museum, photographed in 2009. Photograph by Ryan Crierie, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/static/img/option-three/sergeant-york-museum.jpg" alt="A tracked armoured vehicle painted in patches of sand, brown and pale grey, standing in a museum hall behind a chain. A large angular turret carries two long gun barrels side by side">
+  <figcaption>A Sergeant York in a museum, photographed in 2009. Photograph by Ryan Crierie, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 ## What the gun was for
@@ -63,7 +63,7 @@ Each option had a date. If the Army let the date go by, it lost the good price. 
 
 <figure>
   <img src="/static/img/option-three/gao-schedule-table.jpg" alt="A printed table of the programme's events in two columns of dates, headed Actual or projected schedule and Original schedule. Many rows, most of them tests, have no date in the second column">
-  <figcaption>The plan and what really happened, from a government report of May 1986. The right-hand column is the first plan. Where it is blank, the test was not in the plan at all. US General Accounting Office, GAO/NSIAD-86-89, Table I.1, page 22.</figcaption>
+  <figcaption>The programme's timetable, from a government report of May 1986. The left-hand column shows what happened, or what was still expected when the gun was cancelled. The right-hand column is the first plan. Where the right-hand column is blank, the test was not in the plan at all. US General Accounting Office, GAO/NSIAD-86-89, Table I.1, page 22.</figcaption>
 </figure>
 
 ## Two kinds of test
@@ -74,7 +74,7 @@ A development test checks a machine against its specification. It is done in car
 
 An operational test asks a harder question. Can ordinary soldiers use the thing, and keep it running, when everything is as messy as a real battle?
 
-A machine can pass the first kind and fail the second. And Ford's warranty covered only the first kind. The company promised that the gun would match the list. It did not promise that the gun would do its job in a battle. No contract could promise that. Only an operational test could show it.
+A machine can pass the first kind and fail the second. And Ford's warranty covered only the first kind. The company promised that the gun would match the list. It did not promise that the gun would do its job in a battle. Only an operational test could show that.
 
 ## The meeting on May 4th
 
@@ -96,11 +96,11 @@ At the Senate, one senator summed it up. The guns had not been good enough to te
 
 ## Why they did it
 
-It is easy to think that these people were careless. They were not. They had reasons, and the reasons were good ones.
+It is easy to think that these people were careless. They were not. They had reasons.
 
 The plan had been agreed by everybody, including Congress. The parts really were proven. The old gun really was not good enough, and soldiers needed a better one. The price really might go up if they waited. And they always meant to keep testing and fixing the gun after the factory started. "We always planned on testing it, fixing it," the general said.
 
-Nobody lied, either. Sherick looked hard and found no lie. The Army had not hidden the missing results. It had not finished them, and nobody had made it wait. In Sherick's words, "nobody asked the right questions."
+Sherick looked for a lie and did not find one. The missing results had not been finished, and nobody had made the Army wait for them. In Sherick's words, "nobody asked the right questions."
 
 The soldiers who used the gun liked it. "I believe in Sergeant York," one sergeant told the senators.
 
@@ -122,7 +122,7 @@ In the development test it was checked against 163 items on the list. It passed 
 
 The operational test ran from April to June 1985. For the first time, soldiers tried the gun in something like a real battle. This was eight years after the project began, and three years after the factory started.
 
-Then something odd happened. Four different groups studied the same results, and they did not agree. One Army group said that the gun had not done its job. A second Army group said that it had passed. The Army's top office said that it was clearly better than the old gun. But a new office, which worked directly for the Secretary of Defense, said that the gun did not protect the soldiers well enough. It also said that the gun was out of action too often. It was supposed to be ready to use 90 times out of 100. In the test it was ready no more than 64 times out of 100.
+Then something odd happened. Four different groups studied the same results, and they did not agree. One Army group said that the gun had not done its job. A second Army group said that it had passed, but that it was out of action too often. It was supposed to be ready to use 90 times out of 100. In the test it was ready no more than 64 times out of 100. The Army's top office said that it was a good deal better than the old gun, though it still had faults to fix. But a new office, which worked directly for the Secretary of Defense, said that the gun did not protect the soldiers well enough, and that it was not ready for use often enough.
 
 Weinberger accepted what the fourth group said. On August 27th 1985 he cancelled the Sergeant York. "The independent operational tests demonstrated that the system's performance does not effectively meet the military threat," he said.
 
@@ -146,8 +146,8 @@ What does this story teach? A few plain things.
 
 **Do not let the calendar decide.** Each option had a date. Each test was ready when it was ready. Twice the date came first, and the Army bought guns without the answer. Nobody had to choose to ignore the test. They only had to let the date arrive.
 
-**Good people with good reasons can still skip the check.** Nobody lied. Everyone was in a hurry for an honest reason. There was even a rule that said to test first. "We ignored our own rules," Sherick said. A rule is easy to keep until keeping it costs something.
+**Careful people with reasons can still skip the check.** Sherick found no lie. Everyone was in a hurry for a reason. There was even a rule that said to test first. "We ignored our own rules," Sherick said. A rule is easy to keep until keeping it costs something.
 
-**A test needs a reader who does not mind what the answer is.** When the real test came, four groups read it in four ways. That is why the new law gave the job of reading tests to someone who did not work for the people building the weapon.
+**A test needs a reader who does not mind what the answer is.** When the real test came, four groups read it and did not agree. That is why the new law gave the job of reading tests to someone who did not work for the people building the weapon.
 
 So the lesson is simple. Before you buy something big, find out whether it works, and do not let a good price hurry you past the test. If the only thing making you decide today is the date, wait for the answer.
