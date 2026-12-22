@@ -224,7 +224,7 @@ There is another entry here about an aeroplane that flew as a model, was built f
 
 ## Sources
 
-- *New York Times*, "Puts Up $25,000 for Paris Flight", 30 May 1919, page 1. Orteig's letter of 22 May, the bank's guarantee, the distance and the five years. [archive.org](https://archive.org/details/sim_new-york-times_1919-05-30_68_22406)
+- *New York Times*, "Puts Up $25,000 for Paris Flight", 30 May 1919, page 1. Orteig's letter of 22 May, how he came to care about flying, the distance and the five years. [archive.org](https://archive.org/details/sim_new-york-times_1919-05-30_68_22406)
 - *New York Times*, "Feel Paris Flight Will Soon Be Made", 31 May 1919, page 2. The barograph, the absence of any other restriction, and the Aero Club's belief that unsuccessful attempts would be useful. [archive.org](https://archive.org/details/sim_new-york-times_1919-05-31_68_22407)
 - *New York Times*, 11 June 1925. The first offer had expired without an attempt, and was renewed. [archive.org](https://archive.org/details/sim_new-york-times_1925-06-11_74_24610)
 - *New York Times*, 9 February 1927, page 2. The rules of 1925: the sixty days, the $250, the five years from 1 June 1925. [archive.org](https://archive.org/details/sim_new-york-times_1927-02-09_76_25218)
