@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 960" width="1600" height="960" font-family="Roboto Condensed, Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1600" height="960" fill="#ffffff"/>
+  <rect x="0.5" y="0.5" width="1599" height="959" fill="none" stroke="#bbbbbb"/>
+  <text x="130" y="60" font-size="34" fill="#222222">Millions of pounds</text>
+  <rect x="131.5" y="90" width="30" height="30" rx="4" fill="#ffffff" stroke="#555555" stroke-width="3"/>
+  <text x="176" y="117" font-size="32" fill="#222222">Soybean oil in the whole country</text>
+  <rect x="691.5" y="90" width="30" height="30" rx="4" fill="#a8a8a8" stroke="#a8a8a8" stroke-width="3"/>
+  <text x="736" y="117" font-size="32" fill="#222222">American Express receipts</text>
+  <rect x="1161.5" y="90" width="30" height="30" rx="4" fill="#222222" stroke="#222222" stroke-width="3"/>
+  <text x="1206" y="117" font-size="32" fill="#222222">Oil in the tanks</text>
+  <text x="112" y="810.0" font-size="28" fill="#555555" text-anchor="end">0</text>
+  <line x1="130" y1="647.5" x2="1540" y2="647.5" stroke="#e4e4e4" stroke-width="2"/>
+  <text x="112" y="657.5" font-size="28" fill="#555555" text-anchor="end">250</text>
+  <line x1="130" y1="495.0" x2="1540" y2="495.0" stroke="#e4e4e4" stroke-width="2"/>
+  <text x="112" y="505.0" font-size="28" fill="#555555" text-anchor="end">500</text>
+  <line x1="130" y1="342.5" x2="1540" y2="342.5" stroke="#e4e4e4" stroke-width="2"/>
+  <text x="112" y="352.5" font-size="28" fill="#555555" text-anchor="end">750</text>
+  <line x1="130" y1="190.0" x2="1540" y2="190.0" stroke="#e4e4e4" stroke-width="2"/>
+  <text x="112" y="200.0" font-size="28" fill="#555555" text-anchor="end">1,000</text>
+  <path d="M185.0,800 V314.8 Q185.0,310.8 189.0,310.8 H293.0 Q297.0,310.8 297.0,314.8 V800 Z" fill="#ffffff" stroke="#555555" stroke-width="3"/>
+  <text x="241.0" y="296.8" font-size="34" fill="#222222" text-anchor="middle">802</text>
+  <path d="M309.0,800 V708.2 Q309.0,704.2 313.0,704.2 H417.0 Q421.0,704.2 421.0,708.2 V800 Z" fill="#a8a8a8" stroke="#a8a8a8" stroke-width="3"/>
+  <text x="365.0" y="690.2" font-size="34" fill="#222222" text-anchor="middle">157</text>
+  <path d="M433.0,800 V766.2 Q433.0,762.2 437.0,762.2 H541.0 Q545.0,762.2 545.0,766.2 V800 Z" fill="#222222" stroke="#222222" stroke-width="3"/>
+  <text x="489.0" y="748.2" font-size="34" fill="#222222" text-anchor="middle">62</text>
+  <text x="365.0" y="850" font-size="36" fill="#222222" text-anchor="middle">End of 1961</text>
+  <text x="365.0" y="892" font-size="28" fill="#555555" text-anchor="middle">country: 1 December 1961</text>
+  <path d="M655.0,800 V413.6 Q655.0,409.6 659.0,409.6 H763.0 Q767.0,409.6 767.0,413.6 V800 Z" fill="#ffffff" stroke="#555555" stroke-width="3"/>
+  <text x="711.0" y="395.6" font-size="34" fill="#222222" text-anchor="middle">640</text>
+  <path d="M779.0,800 V511.2 Q779.0,507.2 783.0,507.2 H887.0 Q891.0,507.2 891.0,511.2 V800 Z" fill="#a8a8a8" stroke="#a8a8a8" stroke-width="3"/>
+  <text x="835.0" y="493.2" font-size="34" fill="#222222" text-anchor="middle">480</text>
+  <path d="M903.0,800 V720.4 Q903.0,716.4 907.0,716.4 H1011.0 Q1015.0,716.4 1015.0,720.4 V800 Z" fill="#222222" stroke="#222222" stroke-width="3"/>
+  <text x="959.0" y="702.4" font-size="34" fill="#222222" text-anchor="middle">137</text>
+  <text x="835.0" y="850" font-size="36" fill="#222222" text-anchor="middle">End of 1962</text>
+  <text x="835.0" y="892" font-size="28" fill="#555555" text-anchor="middle">country: 1 December 1962</text>
+  <path d="M1125.0,800 V242.8 Q1125.0,238.8 1129.0,238.8 H1233.0 Q1237.0,238.8 1237.0,242.8 V800 Z" fill="#ffffff" stroke="#555555" stroke-width="3"/>
+  <text x="1181.0" y="224.8" font-size="34" fill="#222222" text-anchor="middle">920</text>
+  <path d="M1249.0,800 V232.4 Q1249.0,228.4 1253.0,228.4 H1357.0 Q1361.0,228.4 1361.0,232.4 V800 Z" fill="#a8a8a8" stroke="#a8a8a8" stroke-width="3"/>
+  <text x="1305.0" y="214.4" font-size="34" fill="#222222" text-anchor="middle">937</text>
+  <path d="M1373.0,800 V720.4 Q1373.0,716.4 1377.0,716.4 H1481.0 Q1485.0,716.4 1485.0,720.4 V800 Z" fill="#222222" stroke="#222222" stroke-width="3"/>
+  <text x="1429.0" y="702.4" font-size="34" fill="#222222" text-anchor="middle">137</text>
+  <text x="1305.0" y="850" font-size="36" fill="#222222" text-anchor="middle">27 September 1963</text>
+  <text x="1305.0" y="892" font-size="28" fill="#555555" text-anchor="middle">country: 1 October 1963</text>
+  <line x1="130" y1="800" x2="1540" y2="800" stroke="#222222" stroke-width="3"/>
+</svg>
