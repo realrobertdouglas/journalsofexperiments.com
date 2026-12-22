@@ -19,7 +19,7 @@
   <line x1="973.6" y1="740" x2="973.6" y2="750" stroke="#222222" stroke-width="3"/>
   <line x1="1340.0" y1="740" x2="1340.0" y2="750" stroke="#222222" stroke-width="3"/>
   <text x="755.0" y="840" font-size="30" fill="#222222" text-anchor="middle">Days in the chamber</text>
-  <text x="62" y="415.0" font-size="28" fill="#222222" text-anchor="middle" transform="rotate(-90 62 415.0)">Thyroid-stimulating hormone, µIU/L</text>
+  <text x="62" y="415.0" font-size="28" fill="#222222" text-anchor="middle" transform="rotate(-90 62 415.0)">Thyroid-stimulating hormone, µIU/mL</text>
   <text x="186" y="233.2" font-size="26" fill="#555555">Shaded: normal range, 0.47 to 5.01</text>
   <line x1="678.2" y1="38" x2="678.2" y2="740" stroke="#222222" stroke-width="3" stroke-dasharray="10 9"/>
   <text x="692.2" y="66" font-size="28" fill="#222222">Day 35: iodine taken out of the drinking water</text>

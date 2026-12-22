@@ -70,9 +70,9 @@ The crew were taking in at least fifty times as much iodine as a body needs. On 
 
 ## What it was like inside
 
-It was noisy. Fans and pumps ran all day and all night. After a while the crew knew the sounds so well that they often heard a pump going wrong before the computers noticed. Once the power failed for about fifteen minutes and everything stopped. Laura Supra wrote that they were not scared, but that the silence was "a little eerie".
+It was noisy. Fans and pumps ran all day and all night. The crew came to know the sounds so well that they often heard a pump going wrong before the computers noticed. Once the power failed for about fifteen minutes and everything stopped. Laura Supra wrote that they were not scared, but that the silence was "a little eerie".
 
-It was small. Nothing was ever more than six metres away. When Nigel Packham came out, it took some hours for his eyes to get used to looking at things that were further off. A shower was about six litres of water, which is less than a bucket.
+It was small. Nothing was ever more than six metres away. When they came out, it took some hours for several of them to get used to looking at things that were further off. A shower was about six litres of water, which is less than a bucket.
 
 Things broke, and they had expected that. When the machine that made oxygen stopped, they gave up exercise until it was mended, because people breathe harder when they exercise. They baked bread with flour from their own wheat. John Lewis's wife was going to have a baby, and the others held a surprise party for the two of them, with John inside the wall and his wife outside it.
 
@@ -89,9 +89,9 @@ One visitor to the page asked whether it was cheating to have fresh fruit passed
 
 The four came out on December 19th 1997, after 91 days. The water that was enough for eight days had gone round ten times, and no more had been added. The wheat had made about a quarter of their oxygen, though less than a twentieth of their food.
 
-After the iodine was taken out of the drinking water, the number came down in three of the four people. In the fourth it stayed where it was. And there was a puzzle. All four still had more iodine in their bodies than their food could explain, until the day they left. It was getting in from somewhere. The doctors wondered about the clothes dryer, the dishes and the shower. They never found out.
+After the iodine was taken out of the drinking water, the number came down in three of the four people. In the fourth it stayed where it was. And there was a puzzle. Until they left, there was still more iodine in the crew's bodies than their food could explain. It was getting in from somewhere. The doctors wondered about the clothes dryer, the dishes and the shower. They never found out.
 
-There was another surprise. The doctors had also been testing how well the crew's bodies recognised germs, by pressing harmless samples into the skin of the arm. Normally a small red bump comes up. By day 90 none of the four had any bump at all. Four people living outside, tested on the same days, had not changed. A month after the crew came out, they were almost back to normal. Nobody had become ill.
+There was another surprise. The doctors had also been testing how well the crew's bodies recognised germs, by pressing harmless samples into the skin of the arm. Normally a small red bump comes up. By day 90 none of the four had any bump at all. Four people living outside were tested on the same days, and as a group they had not changed. A month after the crew came out, they were almost back to normal. The report does not say that anyone caught an illness because of it.
 
 ## After
 
@@ -103,7 +103,7 @@ NASA changed its water. The new space station was given a cartridge to take the 
 
 There is still a worry, and the report says so. The iodine was there for a reason. With less of it in the water, there is less to stop germs.
 
-NASA planned a bigger test, with five chambers joined together, where people would grow most of their own food. It was stopped in the middle of the 2000s and never finished. Later a crew of four in China lived for a year in a sealed base that made its own air, water and food.
+NASA planned a bigger test, with five chambers joined together, where people would grow most of their own food. It was stopped in the middle of the 2000s and never finished. Later, in China, two crews of four took turns living for a year in a sealed base that made its own air and water and some of its food.
 
 ## What it teaches
 
@@ -115,6 +115,6 @@ What does this story teach? A few plain things.
 
 **Something that protects you can still add up.** Iodine kept the water safe from germs. A little of it for a week did no lasting harm. The same amount every day for a month was different. When you are shut in with a thing, small amounts count.
 
-**The loudest sign is not always in the right place.** The person whose number hardly moved at first was the one whose number did the strangest thing later. The doctors found out because they kept on checking everybody.
+**The loudest sign is not always in the right place.** The person whose number hardly moved at first was the one whose number did the strangest thing later. The doctors found out because they went on checking after the test was over.
 
 So the lesson is simple. Measure at the start, before anything is wrong, and keep comparing. And when you test a machine that people will live in, listen to the people too.
