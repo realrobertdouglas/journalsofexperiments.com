@@ -4,6 +4,12 @@ title:  "Forty-Nine Seconds"
 subtitle: "The story of the Mars Climate Orbiter, 1998 to 1999: the small push written down in the wrong unit twice a day, the right figure the spacecraft sent home every time, and the signal that stopped too soon."
 date:   2026-12-21 17:00:00 +0000
 young: young/forty-nine-seconds.md
+audio: https://audio.journalsofexperiments.com/forty-nine-seconds.mp3
+audio_length: 16424816
+audio_duration: "34:12"
+audio_young: https://audio.journalsofexperiments.com/forty-nine-seconds-young.mp3
+audio_young_length: 6899355
+audio_young_duration: "14:22"
 categories: [experiments]
 comments: false
 ---
