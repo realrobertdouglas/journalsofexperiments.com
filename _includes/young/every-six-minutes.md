@@ -54,7 +54,7 @@ NASA also had a team write down, in plain words, what happened on the evenings o
 
 On another evening No. 4 asked what was for supper and got a beer, which was not allowed, and the watcher wrote that "a very few cans of beer have found their way somehow to the habitat." On another, No. 1 pointed the camera at his crewmates and said they should put on plays: "I'm serious, we'll call ourselves the Tektite II players." On the eleventh day he said, "I'm going to go up and party, No. 4. I can't stand it any more," and then, "I don't know how those guys could have stood it for 60 days on Tektite I. I would have gone bananas, and they didn't even dive that much, either. NASA is running out of cassettes."
 
-Once a hurricane came near, and one crew was brought up to the surface early, through the whole slow decompression. Within an hour or two of the end of it the storm turned away, and they were sent straight back down, the report says, "with hardly a chance for a cigarette."
+Once there was a hurricane alert, and one crew was brought up to the surface early, through the whole slow decompression. Within an hour or two of the end of it the storm turned away, and they were sent straight back down, the report says, "with hardly a chance for a cigarette."
 
 ## What the cards found
 
