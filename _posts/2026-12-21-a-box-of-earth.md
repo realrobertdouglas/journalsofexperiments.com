@@ -10,7 +10,7 @@ comments: false
 
 <figure>
   <img src="/static/img/a-box-of-earth/lesseps-family.jpg" alt="An old photograph of a white-haired man seated among nine children in black and white clothes, one holding a hoop, with his wife behind him holding the youngest">
-  <figcaption>Ferdinand de Lesseps, his wife and their nine children, about the time of his first visit to Panama, 1879 to 1880. He took his wife and three of the children with him, and offered their good health as evidence about the climate. From Tracy Robinson, <em>Panama: A Personal Record of Forty-six Years</em> (1907).</figcaption>
+  <figcaption>Ferdinand de Lesseps, his wife and their nine children, in an undated photograph. On his first visit to Panama, in 1879 and 1880, he took his wife and three of the children with him, and offered their good health as evidence about the climate. From Tracy Robinson, <em>Panama: A Personal Record of Forty-six Years</em> (1907).</figcaption>
 </figure>
 
 On 1 January 1880, in the Bay of Panama, a steamboat hired for a ceremony stopped two miles short of it. The boat was carrying a party to the mouth of the Rio Grande, where the Pacific end of a ship canal was to be begun that day with one blow of a pickaxe. The pickaxe and a shovel had been brought from France. Speeches had been written, and a bishop had come to bless the work. But there had been toasts on board before the boat left, and the tide in that bay rises and falls about twenty-one feet, and by the time the party was under way the water had gone.
@@ -145,7 +145,7 @@ The United States bought the works in 1904 for 40,000,000 dollars. In 1905 it di
 
 In that same month a board of thirteen consulting engineers met in Washington to say what kind of canal it should be. They had twenty years of the gauge at Gamboa to read, and one of them, Abbot, had made it his study. They had been to the isthmus in October and gone over the line. On 18 November 1905, twenty-six years to the day after the great flood, they voted eight to five for a canal at the level of the sea. Abbot was one of the five. The Senate chose locks in June 1906, by 36 votes to 31.
 
-What was built was close to what Godin de Lépinay had described. The Chagres was dammed at Gatún, near the Atlantic, and its valley filled to about eighty-five feet. The old railway, for most of its length, went under the water. Ships are lifted to the lake by locks, cross most of the isthmus on the surface of the river, and are let down on the other side; and every one that goes through is raised and lowered on the rain.
+What was built was close to what Godin de Lépinay had described. The Chagres was dammed at Gatún, near the Atlantic, and its valley filled to about eighty-five feet. The old railway had to be abandoned, and a new one built. Ships are lifted to the lake by locks, cross most of the isthmus on the surface of the river, and are let down on the other side; and every one that goes through is raised and lowered on the rain.
 
 ## What it taught
 

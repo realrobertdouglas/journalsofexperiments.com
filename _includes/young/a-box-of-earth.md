@@ -2,7 +2,7 @@ This is the same story as the full entry, told more plainly. The button at the t
 
 <figure>
   <img src="/static/img/a-box-of-earth/lesseps-family.jpg" alt="An old photograph of a white-haired man seated among nine children, one holding a hoop, with his wife behind him holding the youngest">
-  <figcaption>Ferdinand de Lesseps with his wife and their nine children, about 1880. From a book by Tracy Robinson (1907).</figcaption>
+  <figcaption>Ferdinand de Lesseps with his wife and their nine children. From a book by Tracy Robinson (1907).</figcaption>
 </figure>
 
 On January 1st 1880, a small steamboat stopped in the Bay of Panama, two miles from where it was meant to be.
@@ -131,7 +131,7 @@ In 1904 the United States bought the canal works and began again. By then doctor
 
 Then came the old question: a trench or locks? Thirteen engineers were asked. They had twenty years of measurements of the river to look at. Eight of the thirteen still said a trench! But the American parliament chose locks.
 
-So the river was dammed, and its valley became a great lake. The old railway line went under the water. Today a ship is lifted up to the lake by locks, sails across it, and is let down on the other side. That is almost exactly what Godin de Lépinay had suggested in Paris, when hardly anybody listened. The river that had spoiled the first canal is what carries the ships over in the second.
+So the river was dammed, and its valley became a great lake. The old railway line had to be given up, and a new one was built. Today a ship is lifted up to the lake by locks, sails across it, and is let down on the other side. That is almost exactly what Godin de Lépinay had suggested in Paris, when hardly anybody listened. The river that had spoiled the first canal is what carries the ships over in the second.
 
 ## What it teaches
 
