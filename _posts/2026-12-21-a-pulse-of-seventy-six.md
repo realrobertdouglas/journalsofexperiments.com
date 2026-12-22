@@ -4,6 +4,12 @@ title:  "A Pulse of Seventy-Six"
 subtitle: "The story of Stubbins Ffirth and the black vomit in Philadelphia, 1802 to 1804: the pulse he counted to prove that yellow fever could not be caught, and the four drops that could have told him otherwise."
 date:   2026-12-21 21:00:00 +0000
 young: young/a-pulse-of-seventy-six.md
+audio: https://audio.journalsofexperiments.com/a-pulse-of-seventy-six.mp3
+audio_length: 18467704
+audio_duration: "38:28"
+audio_young: https://audio.journalsofexperiments.com/a-pulse-of-seventy-six-young.mp3
+audio_young_length: 7662179
+audio_young_duration: "15:57"
 categories: [experiments]
 comments: false
 ---
