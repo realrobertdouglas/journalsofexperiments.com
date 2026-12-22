@@ -4,6 +4,12 @@ title:  "The Seventh Calf"
 subtitle: "The story of the first artificial heart put into a person, Houston, 1969 to 1974: the pump that kept a man alive for sixty-four hours, the calf that was the evidence for it, and the part of its story that he was not told."
 date:   2026-12-22 06:45:00 +0000
 young: young/the-seventh-calf.md
+audio: https://audio.journalsofexperiments.com/the-seventh-calf.mp3
+audio_length: 14494444
+audio_duration: "30:11"
+audio_young: https://audio.journalsofexperiments.com/the-seventh-calf-young.mp3
+audio_young_length: 5958551
+audio_young_duration: "12:24"
 categories: [experiments]
 comments: false
 ---
